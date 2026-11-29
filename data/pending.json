@@ -1,5 +1,41 @@
 [
   {
+    "id": 2660498,
+    "sourceHash": "cc55b34c1e371de08744a9ae13952c2a72d78387e31d0fa39823f86f84c32683",
+    "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498"
+  },
+  {
+    "id": 2660488,
+    "sourceHash": "e9196eea89d95c3512651f314871b635822f8d4198ab112e345e2954fd47a716",
+    "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660488"
+  },
+  {
+    "id": 2660487,
+    "sourceHash": "225e7fa0d7206cfd2966b602fcf9a4e5592f29720d5c456a29e6026a51ee9287",
+    "ementa": "Institui a Política Nacional Juventude Negra Viva, de enfrentamento à violência contra a juventude negra e de promoção de seus direitos.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660487"
+  },
+  {
+    "id": 2660486,
+    "sourceHash": "122b34c02f00b33da215f6e992d267e43ea3c71196610b34d1765de8cb860dd6",
+    "ementa": "Institui a Década Nacional das Populações Negra e Indígena.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486"
+  },
+  {
+    "id": 2660485,
+    "sourceHash": "a5956040e4f47b40705ec488d5f18aa3b2467e30cc08831296b173d0f2bd97b7",
+    "ementa": "Dispõe sobre normas gerais de proteção ao toque ritual dos povos e comunidades tradicionais de matriz africana e às manifestações culturais afro-brasileiras de percussão, e estabelece garantias na atuação do poder público.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660485"
+  },
+  {
+    "id": 2660480,
+    "sourceHash": "4cadef71e606c18569fd7ab13b52b94e5069149fc43d85b28e8ad3f2aaceda6c",
+    "ementa": "Institui o Inventário Nacional dos Lugares de Memória da Escravidão e da Resistência Negra e Indígena.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660480"
+  },
+  {
     "id": 2660450,
     "sourceHash": "0113165175c7224ffefefb792dc73d3b3158b2349ed2985313212136afd8bf20",
     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para tornar obrigatório o fornecimento de roda sobressalente e dos equipamentos necessários à sua substituição em automóveis, camionetas, caminhonetes e utilitários, vedadas a dispensa e a substituição por sistemas alternativos de reparação emergencial.",
@@ -760,41 +796,5 @@
     "sourceHash": "776490c34e0dd58e13863dd76dfbfef7799e620606b1d9f7c35f790f368ef2b6",
     "ementa": "Modifica a Lei nº 12.288,de 20 de julho de 2010 (Estatuto da Igualdade Racial), para incluir o quesito cor ou raça nos prontuários, registros e cadastramentos do Sistema de Informação em Saúde do Sistema Único de Saúde (SUS).",
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/606005"
-  },
-  {
-    "id": 2660498,
-    "sourceHash": "cc55b34c1e371de08744a9ae13952c2a72d78387e31d0fa39823f86f84c32683",
-    "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498"
-  },
-  {
-    "id": 2660488,
-    "sourceHash": "e9196eea89d95c3512651f314871b635822f8d4198ab112e345e2954fd47a716",
-    "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660488"
-  },
-  {
-    "id": 2660487,
-    "sourceHash": "225e7fa0d7206cfd2966b602fcf9a4e5592f29720d5c456a29e6026a51ee9287",
-    "ementa": "Institui a Política Nacional Juventude Negra Viva, de enfrentamento à violência contra a juventude negra e de promoção de seus direitos.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660487"
-  },
-  {
-    "id": 2660486,
-    "sourceHash": "122b34c02f00b33da215f6e992d267e43ea3c71196610b34d1765de8cb860dd6",
-    "ementa": "Institui a Década Nacional das Populações Negra e Indígena.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486"
-  },
-  {
-    "id": 2660485,
-    "sourceHash": "a5956040e4f47b40705ec488d5f18aa3b2467e30cc08831296b173d0f2bd97b7",
-    "ementa": "Dispõe sobre normas gerais de proteção ao toque ritual dos povos e comunidades tradicionais de matriz africana e às manifestações culturais afro-brasileiras de percussão, e estabelece garantias na atuação do poder público.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660485"
-  },
-  {
-    "id": 2660480,
-    "sourceHash": "4cadef71e606c18569fd7ab13b52b94e5069149fc43d85b28e8ad3f2aaceda6c",
-    "ementa": "Institui o Inventário Nacional dos Lugares de Memória da Escravidão e da Resistência Negra e Indígena.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660480"
   }
 ]
