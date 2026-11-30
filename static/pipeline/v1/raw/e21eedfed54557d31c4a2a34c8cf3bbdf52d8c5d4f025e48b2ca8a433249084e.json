@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2025,
+      "codTipo": 554,
+      "dataApresentacao": "2025-07-04T15:30",
+      "descricaoTipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+      "ementa": "Aprova o texto do Tratado entre a República Federativa do Brasil e a República Cooperativa da Guiana sobre Auxílio Jurídico Mútuo em Matéria Penal, assinado em Georgetown, em 6 de maio de 2022.",
+      "ementaDetalhada": "",
+      "id": 2532113,
+      "justificativa": null,
+      "keywords": "Aprovação, Ato internacional, Tratado entre a República Federativa do Brasil e a República Cooperativa da Guiana sobre Auxílio Jurídico Mútuo em Matéria Penal (2022), Brasil, Guiana, Cooperação jurídica internacional.",
+      "numero": 366,
+      "siglaTipo": "PDL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 900,
+        "codTipoTramitacao": "506",
+        "dataHora": "2026-11-26T00:00",
+        "descricaoSituacao": "Aguardando Autógrafos na Mesa",
+        "descricaoTramitacao": "Recebimento - Redação Final",
+        "despacho": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Afonso Florence (PT/BA -Fdr PT-PCdoB-PV).",
+        "regime": "Urgência (Art. 151, I \"j\", RICD)",
+        "sequencia": 48,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160508",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206267"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2532113",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2532113/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949443",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2532113",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-11-30T22:43:06.069Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2532113"
+}
