@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Delegado Matheus Laiola",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220701"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660591/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-02T07:01:37.057Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660591/autores"
+}

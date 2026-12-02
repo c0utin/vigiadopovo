@@ -1,0 +1,13 @@
+{
+  "body": {
+    "dados": [],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-02&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-02T07:01:32.871Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-02&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}

@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 72,
+        "relevancia": 1,
+        "tema": "Homenagens e Datas Comemorativas"
+      },
+      {
+        "codTema": 44,
+        "relevancia": 0,
+        "tema": "Direitos Humanos e Minorias"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-02T07:01:42.070Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486/temas"
+}
