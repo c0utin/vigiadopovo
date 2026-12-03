@@ -1,0 +1,79 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:57:26",
+        "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Denise Pessôa (PT/RS).",
+        "id": "2405324-66",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-66",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:56:48",
+        "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.621, de 2023, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+        "id": "2405324-63",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-63",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-11-10",
+        "dataHoraRegistro": "2026-11-10T19:22:35",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2644738-8",
+        "proposicaoObjeto": "REQ 4127/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2644738-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83243",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2644738"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-10-14",
+        "dataHoraRegistro": "2026-10-14T10:42:19",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2405324-43",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CDU",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-43",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83037",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2006",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-04-29",
+        "dataHoraRegistro": "2026-04-29T15:15:31",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2405324-30",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CPASF",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-30",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81686",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539387",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-03T11:46:00.483Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/votacoes"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-01T16:58",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Modifica a Lei nº 15.392, de 16 de abril de 2026, para dispor sobre a viagem internacional, o deslocamento e a mudança de domicílio do animal de estimação sob custódia compartilhada.",
+      "ementaDetalhada": null,
+      "id": 2660946,
+      "justificativa": null,
+      "keywords": "alteração; Lei federal; diretrizes; Viagem internacional; Mudança de domicílio; deslocamento; Animal doméstico; Custódia compartilhada; autorização prévia; autorização escrita; comunicação prévia",
+      "numero": 6040,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-01T16:58",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6040/2026 (Projeto de Lei), pela Deputada Silvye Alves (UNIÃO/GO), que \"Modifica a Lei nº 15.392, de 16 de abril de 2026, para dispor sobre a viagem internacional, o deslocamento e a mudança de domicílio do animal de estimação sob custódia compartilhada\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660946",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660946/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207942",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660946",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-03T11:42:56.718Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660946"
+}

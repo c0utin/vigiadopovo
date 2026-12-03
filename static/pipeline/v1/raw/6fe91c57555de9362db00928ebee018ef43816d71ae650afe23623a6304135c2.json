@@ -1,0 +1,77 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-10-14",
+      "dataHoraRegistro": "2026-10-14T10:42:19",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2405324-43",
+      "idEvento": 83037,
+      "idOrgao": 2006,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-10-14T09:41",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5621/2023",
+          "id": 2647546,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647546"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-10-14T09:41",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 5621/2023-Requerimento de Retirada de Matéria da Pauta - PL 5621/2023",
+          "id": 2647559,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647559"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-08-12T11:20",
+          "ementa": "Parecer da Relatora, Dep. Denise Pessôa (PT-RS), pela aprovação, na forma do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+          "id": 2643124,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643124"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2023,
+          "codTipo": 139,
+          "dataApresentacao": "2023-11-21T22:04",
+          "ementa": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças e adolescentes e com pessoas com câncer",
+          "id": 2405324,
+          "numero": 5621,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324"
+        }
+      ],
+      "siglaOrgao": "CDU",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-08-12T15:43:43",
+        "descricao": "Parecer da Relatora, Dep. Denise Pessôa (PT-RS), pela aprovação, na forma do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643124"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-43",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83037",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2006"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-43",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-03T11:46:00.829Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-43"
+}

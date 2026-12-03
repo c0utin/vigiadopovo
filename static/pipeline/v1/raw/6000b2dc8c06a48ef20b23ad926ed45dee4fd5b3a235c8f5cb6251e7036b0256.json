@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:57:26",
+        "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Denise Pessôa (PT/RS).",
+        "id": "2405324-66",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-66",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:56:48",
+        "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.621, de 2023, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+        "id": "2405324-63",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-63",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:41:20",
+        "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
+        "id": "2642095-33",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-33",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:40:46",
+        "descricao": "Aprovada a Emenda de Redação nº1.",
+        "id": "2642095-31",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-31",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:39:53",
+        "descricao": "Aprovado o Projeto de Lei nº 4.909, de 2026.",
+        "id": "2642095-29",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-29",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:22:26",
+        "descricao": "Realizar o encaminhamento do PL-4012/2021 à CFT (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2307024-29",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-29",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:22:26",
+        "descricao": "Realizar o encaminhamento do PL-4012/2021 à CFT (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2307024-28",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-28",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:22:26",
+        "descricao": "Realizar o encaminhamento do PL-4012/2021 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2307024-27",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-27",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-03&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-03&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=2&itens=8",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-03&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=8",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-03&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=50&itens=8",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-03T11:42:51.166Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-03&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}

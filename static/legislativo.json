@@ -1,8 +1,134 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-02T07:01:27.703Z",
+  "collectedAt": "2026-12-03T11:42:48.611Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2660958,
+      "label": "PL 6045/2026",
+      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência) para estabelecer aos provedores de redes sociais e de mensageria instantânea que operem no País a obrigatoriedade de disponibilização de recurso acessível de audiodescrição em conteúdos visuais.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660958",
+      "labels": [
+        {
+          "id": "camara:tema:37",
+          "name": "Comunicações",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660958/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660958/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2660956,
+      "label": "PL 6044/2026",
+      "ementa": "Institui a Lei Acompanhante Livre, assegura a autonomia do paciente e o caráter não compulsório do acompanhamento durante a internação hospitalar ou a permanência em observação, veda o condicionamento da assistência à presença de acompanhante e a transferência indevida de responsabilidades assistenciais a familiares ou cuidadores, e estabelece medidas de proteção, continuidade do cuidado e responsabilização dos estabelecimentos de saúde.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660956",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660956/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660956/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2660954,
+      "label": "PL 6043/2026",
+      "ementa": "Institui a Lei Infância sem Dívida, estabelece mecanismos de proteção patrimonial e financeira de crianças e adolescentes contra a utilização fraudulenta ou abusiva de seus dados pessoais em operações de crédito e contratações financeiras, dispõe sobre a prevenção de fraudes, a suspensão de cobranças indevidas, a regularização cadastral e a responsabilização dos fornecedores, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660954",
+      "labels": [
+        {
+          "id": "camara:tema:40",
+          "name": "Economia",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660954/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660954/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2660953,
+      "label": "PL 6042/2026",
+      "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660953",
+      "labels": [
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660953/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2660947,
+      "label": "PL 6041/2026",
+      "ementa": "Dispõe sobre o transporte de autoridades em aeronaves do Comando da Aeronáutica, estabelece vedações, regras de transparência e o dever de ressarcimento ao erário.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660947",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660947/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660947/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660947/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2660946,
+      "label": "PL 6040/2026",
+      "ementa": "Modifica a Lei nº 15.392, de 16 de abril de 2026, para dispor sobre a viagem internacional, o deslocamento e a mudança de domicílio do animal de estimação sob custódia compartilhada.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660946",
+      "labels": [
+        {
+          "id": "camara:tema:42",
+          "name": "Direito Civil e Processual Civil",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660946/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660946/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
     {
       "id": 2660730,
       "label": "PL 6024/2026",
@@ -127,13 +253,13 @@
           "id": "camara:tema:34",
           "name": "Administração Pública",
           "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498/temas",
-          "relevance": 1
+          "relevance": 0
         },
         {
-          "id": "camara:tema:61",
-          "name": "Viação, Transporte e Mobilidade",
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
           "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498/temas",
-          "relevance": 0
+          "relevance": 1
         }
       ],
       "votingIds": []
@@ -1042,7 +1168,11 @@
           "relevance": 0
         }
       ],
-      "votingIds": []
+      "votingIds": [
+        "2655695-12",
+        "2655695-11",
+        "2661567-7"
+      ]
     },
     {
       "id": 2655613,
@@ -3112,6 +3242,7 @@
         }
       ],
       "votingIds": [
+        "2412504-74",
         "2412504-64",
         "2412504-60",
         "2412504-49",
@@ -3527,52 +3658,169 @@
       ]
     },
     {
-      "id": 2660958,
-      "label": "PL 6045/2026",
-      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência) para estabelecer aos provedores de redes sociais e de mensageria instantânea que operem no País a obrigatoriedade de disponibilização de recurso acessível de audiodescrição em conteúdos visuais.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660958",
+      "id": 2661729,
+      "label": "PL 6082/2026",
+      "ementa": "Altera a Lei nº 14.850, de 2 de maio de 2024, que institui a Política Nacional de Qualidade do Ar, para dispor sobre o conteúdo mínimo do Plano para Episódios Críticos de Poluição do Ar e instituir o Protocolo Nacional de Resposta à Fumaça, e a Lei nº 11.947, de 16 de junho de 2009, para assegurar a alimentação escolar durante a suspensão de aulas em razão de episódio crítico de poluição do ar.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661729",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2660956,
-      "label": "PL 6044/2026",
-      "ementa": "Institui a Lei Acompanhante Livre, assegura a autonomia do paciente e o caráter não compulsório do acompanhamento durante a internação hospitalar ou a permanência em observação, veda o condicionamento da assistência à presença de acompanhante e a transferência indevida de responsabilidades assistenciais a familiares ou cuidadores, e estabelece medidas de proteção, continuidade do cuidado e responsabilização dos estabelecimentos de saúde.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660956",
+      "id": 2661651,
+      "label": "PL 6077/2026",
+      "ementa": "Dispõe sobre a concessão de isenção do Imposto sobre Produtos Industrializados (IPI) e do Imposto sobre Operações Financeiras (IOF) na aquisição e no financiamento de veículos automotores destinados ao exercício das atribuições profissionais dos Oficiais de Justiça, e dá outras providências",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661651",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2661650,
+      "label": "PL 6076/2026",
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661650",
+      "labels": [
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2661649,
+      "label": "PL 6075/2026",
+      "ementa": "Altera a Lei nº 9.956, de 12 de janeiro de 2000, para autorizar, em caráter facultativo e sob condições de segurança, acessibilidade e proteção ao consumidor e ao trabalhador, o funcionamento de bombas de autosserviço aos sábados, domingos e feriados nacionais, dispensada a presença de frentista nesses períodos.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661649",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2660954,
-      "label": "PL 6043/2026",
-      "ementa": "Institui a Lei Infância sem Dívida, estabelece mecanismos de proteção patrimonial e financeira de crianças e adolescentes contra a utilização fraudulenta ou abusiva de seus dados pessoais em operações de crédito e contratações financeiras, dispõe sobre a prevenção de fraudes, a suspensão de cobranças indevidas, a regularização cadastral e a responsabilização dos fornecedores, e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660954",
+      "id": 2661638,
+      "label": "PL 6073/2026",
+      "ementa": "Institui o Comitê Nacional de Investigação Técnico-Científica sobre Tecnologias de Modificação Ambiental, estabelece diretrizes para a investigação de seus efeitos e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661638",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2660953,
-      "label": "PL 6042/2026",
-      "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660953",
+      "id": 2661637,
+      "label": "PL 6072/2026",
+      "ementa": "Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661637",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2660947,
-      "label": "PL 6041/2026",
-      "ementa": "Dispõe sobre o transporte de autoridades em aeronaves do Comando da Aeronáutica, estabelece vedações, regras de transparência e o dever de ressarcimento ao erário.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660947",
-      "labels": [],
-      "votingIds": []
+      "id": 2405324,
+      "label": "PL 5621/2023",
+      "ementa": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças e adolescentes e com pessoas com câncer",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405324",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:41",
+          "name": "Cidades e Desenvolvimento Urbano",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2405324-66",
+        "2405324-63",
+        "2644738-8",
+        "2405324-43",
+        "2405324-30"
+      ]
     },
     {
-      "id": 2660946,
-      "label": "PL 6040/2026",
-      "ementa": "Modifica a Lei nº 15.392, de 16 de abril de 2026, para dispor sobre a viagem internacional, o deslocamento e a mudança de domicílio do animal de estimação sob custódia compartilhada.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660946",
-      "labels": [],
-      "votingIds": []
+      "id": 2642095,
+      "label": "PL 4909/2026",
+      "ementa": "Dispõe sobre a extinção do vínculo de filiação e a perda do direito a alimentos, no âmbito das relações entre ascendentes e descendentes, em razão da prática de abandono afetivo grave, violência doméstica ou familiar, ou abuso sexual, exploração sexual ou submissão a tratamento cruel ou degradante; altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642095",
+      "labels": [
+        {
+          "id": "camara:tema:42",
+          "name": "Direito Civil e Processual Civil",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
+          "relevance": 2
+        }
+      ],
+      "votingIds": [
+        "2642095-33",
+        "2642095-31",
+        "2642095-29",
+        "2642789-7"
+      ]
+    },
+    {
+      "id": 2307024,
+      "label": "PL 4012/2021",
+      "ementa": "Estabelece que os pagamentos realizados pela Conta de Desenvolvimento Energético - CDE observem as provisões definidas na Lei Orçamentária Anual.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2307024",
+      "labels": [
+        {
+          "id": "camara:tema:54",
+          "name": "Energia, Recursos Hídricos e Minerais",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:67",
+          "name": "Direito e Defesa do Consumidor",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2307024-29",
+        "2307024-28",
+        "2307024-27",
+        "2633467-12"
+      ]
     }
   ],
   "votings": [
@@ -4006,6 +4254,48 @@
       "approval": 1,
       "propositionIds": [
         606005
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2307024-27",
+      "date": "2026-12-02",
+      "description": "Realizar o encaminhamento do PL-4012/2021 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "organ": "CCP",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-27",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-27/votos",
+      "approval": 1,
+      "propositionIds": [
+        2307024
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2307024-28",
+      "date": "2026-12-02",
+      "description": "Realizar o encaminhamento do PL-4012/2021 à CFT (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "organ": "CCP",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-28",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-28/votos",
+      "approval": 1,
+      "propositionIds": [
+        2307024
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2307024-29",
+      "date": "2026-12-02",
+      "description": "Realizar o encaminhamento do PL-4012/2021 à CFT (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "organ": "CCP",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-29",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2307024-29/votos",
+      "approval": 1,
+      "propositionIds": [
+        2307024
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []
@@ -13240,6 +13530,62 @@
       "ballots": []
     },
     {
+      "id": "2405324-30",
+      "date": "2026-04-29",
+      "description": "Aprovado o Parecer.",
+      "organ": "CPASF",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-30",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-30/votos",
+      "approval": 1,
+      "propositionIds": [
+        2405324
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2405324-43",
+      "date": "2026-10-14",
+      "description": "Aprovado o Parecer.",
+      "organ": "CDU",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-43",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-43/votos",
+      "approval": 1,
+      "propositionIds": [
+        2405324
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2405324-63",
+      "date": "2026-12-02",
+      "description": "Aprovado o Substitutivo ao Projeto de Lei nº 5.621, de 2023, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-63",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-63/votos",
+      "approval": 1,
+      "propositionIds": [
+        2405324
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2405324-66",
+      "date": "2026-12-02",
+      "description": "Aprovada a Redação Final assinada pela relatora, Dep. Denise Pessôa (PT/RS).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-66",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-66/votos",
+      "approval": 1,
+      "propositionIds": [
+        2405324
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2410357-22",
       "date": "2026-04-08",
       "description": "Aprovado o Parecer.",
@@ -17462,6 +17808,20 @@
       "ballots": []
     },
     {
+      "id": "2412504-74",
+      "date": "2026-12-02",
+      "description": "Aprovada a Redação Final.",
+      "organ": "CCJC",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2412504-74",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2412504-74/votos",
+      "approval": 1,
+      "propositionIds": [
+        2412504
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2428685-38",
       "date": "2025-10-22",
       "description": "Aprovado o Parecer.",
@@ -18192,6 +18552,20 @@
       "ballots": []
     },
     {
+      "id": "2633467-12",
+      "date": "2026-12-02",
+      "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2633467-12",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2633467-12/votos",
+      "approval": 1,
+      "propositionIds": [
+        2307024
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2637478-16",
       "date": "2026-11-03",
       "description": "Realizar o encaminhamento do PL-3507/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
@@ -18318,6 +18692,62 @@
       "ballots": []
     },
     {
+      "id": "2642095-29",
+      "date": "2026-12-02",
+      "description": "Aprovado o Projeto de Lei nº 4.909, de 2026.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-29",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-29/votos",
+      "approval": 1,
+      "propositionIds": [
+        2642095
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2642095-31",
+      "date": "2026-12-02",
+      "description": "Aprovada a Emenda de Redação nº1.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-31",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-31/votos",
+      "approval": 1,
+      "propositionIds": [
+        2642095
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2642095-33",
+      "date": "2026-12-02",
+      "description": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-33",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-33/votos",
+      "approval": 1,
+      "propositionIds": [
+        2642095
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2642789-7",
+      "date": "2026-08-13",
+      "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642789-7",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642789-7/votos",
+      "approval": 1,
+      "propositionIds": [
+        2642095
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2644208-16",
       "date": "2026-11-17",
       "description": "Aprovado o Projeto de Lei nº 5.127, de 2026.",
@@ -18341,6 +18771,20 @@
       "approval": 1,
       "propositionIds": [
         2644208
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2644738-8",
+      "date": "2026-11-10",
+      "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2644738-8",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2644738-8/votos",
+      "approval": 1,
+      "propositionIds": [
+        2405324
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []
@@ -56620,6 +57064,34 @@
       ]
     },
     {
+      "id": "2655695-11",
+      "date": "2026-12-02",
+      "description": "Aprovado o requerimento nº 4607/2026, Da Sra. Soraya Santos, que solicita urgência (art. 155) para o PL 5756/2026.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-11",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-11/votos",
+      "approval": 1,
+      "propositionIds": [
+        2655695
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2655695-12",
+      "date": "2026-12-02",
+      "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4607/2026.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-12",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-12/votos",
+      "approval": 1,
+      "propositionIds": [
+        2655695
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2655708-8",
       "date": "2026-11-23",
       "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 135; Abstenção: 6; Total: 459.",
@@ -60845,6 +61317,20 @@
           "registeredAt": "2026-11-23T19:22:12"
         }
       ]
+    },
+    {
+      "id": "2661567-7",
+      "date": "2026-12-02",
+      "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661567-7",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661567-7/votos",
+      "approval": 1,
+      "propositionIds": [
+        2655695
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
     },
     {
       "id": "606005-107",

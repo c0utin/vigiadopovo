@@ -1,0 +1,30 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Eduardo da Fonte",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/141421"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Lula da Fonte",
+        "ordemAssinatura": 2,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220669"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660953/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-03T11:42:55.339Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660953/autores"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-02T19:01",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências.",
+      "ementaDetalhada": null,
+      "id": 2661650,
+      "justificativa": null,
+      "keywords": "alteração; Estatuto do Desarmamento (2003); Desburocratização; Procedimento administrativo; Aquisição; transferência; Arma de fogo; renovação; registro",
+      "numero": 6076,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-02T19:01",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6076/2026 (Projeto de Lei), pelo Deputado Luiz Philippe de Orleans e Bragança (PL/SP), que \"Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209170",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-03T11:45:57.097Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650"
+}
