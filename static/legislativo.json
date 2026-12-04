@@ -1,8 +1,152 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-03T11:42:48.611Z",
+  "collectedAt": "2026-12-04T18:06:03.691Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2661729,
+      "label": "PL 6082/2026",
+      "ementa": "Altera a Lei nº 14.850, de 2 de maio de 2024, que institui a Política Nacional de Qualidade do Ar, para dispor sobre o conteúdo mínimo do Plano para Episódios Críticos de Poluição do Ar e instituir o Protocolo Nacional de Resposta à Fumaça, e a Lei nº 11.947, de 16 de junho de 2009, para assegurar a alimentação escolar durante a suspensão de aulas em razão de episódio crítico de poluição do ar.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661729",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661729/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661729/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2661651,
+      "label": "PL 6077/2026",
+      "ementa": "Dispõe sobre a concessão de isenção do Imposto sobre Produtos Industrializados (IPI) e do Imposto sobre Operações Financeiras (IOF) na aquisição e no financiamento de veículos automotores destinados ao exercício das atribuições profissionais dos Oficiais de Justiça, e dá outras providências",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661651",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2661650,
+      "label": "PL 6076/2026",
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661650",
+      "labels": [
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2661649,
+      "label": "PL 6075/2026",
+      "ementa": "Altera a Lei nº 9.956, de 12 de janeiro de 2000, para autorizar, em caráter facultativo e sob condições de segurança, acessibilidade e proteção ao consumidor e ao trabalhador, o funcionamento de bombas de autosserviço aos sábados, domingos e feriados nacionais, dispensada a presença de frentista nesses períodos.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661649",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661649/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:54",
+          "name": "Energia, Recursos Hídricos e Minerais",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661649/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661649/temas",
+          "relevance": 2
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2661638,
+      "label": "PL 6073/2026",
+      "ementa": "Institui o Comitê Nacional de Investigação Técnico-Científica sobre Tecnologias de Modificação Ambiental, estabelece diretrizes para a investigação de seus efeitos e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661638",
+      "labels": [
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661638/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:62",
+          "name": "Ciência, Tecnologia e Inovação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661638/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2661637,
+      "label": "PL 6072/2026",
+      "ementa": "Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661637",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637/temas",
+          "relevance": 3
+        },
+        {
+          "id": "camara:tema:64",
+          "name": "Agricultura, Pecuária, Pesca e Extrativismo",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637/temas",
+          "relevance": 2
+        }
+      ],
+      "votingIds": []
+    },
     {
       "id": 2660958,
       "label": "PL 6045/2026",
@@ -72,6 +216,12 @@
       "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660953",
       "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660953/temas",
+          "relevance": 1
+        },
         {
           "id": "camara:tema:57",
           "name": "Defesa e Segurança",
@@ -2733,6 +2883,38 @@
       ]
     },
     {
+      "id": 2642095,
+      "label": "PL 4909/2026",
+      "ementa": "Dispõe sobre a extinção do vínculo de filiação e a perda do direito a alimentos, no âmbito das relações entre ascendentes e descendentes, em razão da prática de abandono afetivo grave, violência doméstica ou familiar, ou abuso sexual, exploração sexual ou submissão a tratamento cruel ou degradante; altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642095",
+      "labels": [
+        {
+          "id": "camara:tema:42",
+          "name": "Direito Civil e Processual Civil",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
+          "relevance": 2
+        }
+      ],
+      "votingIds": [
+        "2642095-33",
+        "2642095-31",
+        "2642095-29",
+        "2642789-7"
+      ]
+    },
+    {
       "id": 2641546,
       "label": "MPV 1379/2026",
       "ementa": "Altera a Lei nº 15.473, de 22 de julho de 2026, que altera a Lei nº 9.818, de 23 de agosto de 1999, e a Lei nº 12.712, de 30 de agosto de 2012, para fortalecer e modernizar o sistema brasileiro de apoio oficial ao crédito à exportação.",
@@ -3281,6 +3463,39 @@
       ]
     },
     {
+      "id": 2405324,
+      "label": "PL 5621/2023",
+      "ementa": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças e adolescentes e com pessoas com câncer",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405324",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:41",
+          "name": "Cidades e Desenvolvimento Urbano",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2405324-66",
+        "2405324-63",
+        "2644738-8",
+        "2405324-43",
+        "2405324-30"
+      ]
+    },
+    {
       "id": 2394518,
       "label": "PL 4887/2023",
       "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
@@ -3427,6 +3642,32 @@
         "2654306-7",
         "2332174-35",
         "2366492-2"
+      ]
+    },
+    {
+      "id": 2307024,
+      "label": "PL 4012/2021",
+      "ementa": "Estabelece que os pagamentos realizados pela Conta de Desenvolvimento Energético - CDE observem as provisões definidas na Lei Orçamentária Anual.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2307024",
+      "labels": [
+        {
+          "id": "camara:tema:54",
+          "name": "Energia, Recursos Hídricos e Minerais",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:67",
+          "name": "Direito e Defesa do Consumidor",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2307024-29",
+        "2307024-28",
+        "2307024-27",
+        "2633467-12"
       ]
     },
     {
@@ -3658,168 +3899,122 @@
       ]
     },
     {
-      "id": 2661729,
-      "label": "PL 6082/2026",
-      "ementa": "Altera a Lei nº 14.850, de 2 de maio de 2024, que institui a Política Nacional de Qualidade do Ar, para dispor sobre o conteúdo mínimo do Plano para Episódios Críticos de Poluição do Ar e instituir o Protocolo Nacional de Resposta à Fumaça, e a Lei nº 11.947, de 16 de junho de 2009, para assegurar a alimentação escolar durante a suspensão de aulas em razão de episódio crítico de poluição do ar.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661729",
+      "id": 2662268,
+      "label": "PL 6120/2026",
+      "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662268",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2661651,
-      "label": "PL 6077/2026",
-      "ementa": "Dispõe sobre a concessão de isenção do Imposto sobre Produtos Industrializados (IPI) e do Imposto sobre Operações Financeiras (IOF) na aquisição e no financiamento de veículos automotores destinados ao exercício das atribuições profissionais dos Oficiais de Justiça, e dá outras providências",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661651",
+      "id": 2662232,
+      "label": "PL 6119/2026",
+      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662232",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662231,
+      "label": "PL 6118/2026",
+      "ementa": "Institui normas gerais de integração operacional, delimitação de competências, controle interno e externo, corregedorias, ouvidorias, padronização tecnológica, auditoria, transparência e fiscalização das Polícias Municipais, no âmbito do Sistema Único de Segurança Pública – Susp, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662231",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662229,
+      "label": "PL 6117/2026",
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662229",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662228,
+      "label": "PL 6116/2026",
+      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662228",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662227,
+      "label": "PL 6115/2026",
+      "ementa": "Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662227",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2462635,
+      "label": "PL 3965/2024",
+      "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462635",
       "labels": [
         {
-          "id": "camara:tema:34",
-          "name": "Administração Pública",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
-          "relevance": 2
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635/temas",
+          "relevance": 0
         },
         {
-          "id": "camara:tema:61",
-          "name": "Viação, Transporte e Mobilidade",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
-          "relevance": 1
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635/temas",
+          "relevance": 0
         },
         {
-          "id": "camara:tema:70",
-          "name": "Finanças Públicas e Orçamento",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/temas",
+          "id": "camara:tema:72",
+          "name": "Homenagens e Datas Comemorativas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635/temas",
           "relevance": 0
         }
       ],
-      "votingIds": []
+      "votingIds": [
+        "2462635-70",
+        "2462635-67",
+        "2462635-65",
+        "2462635-62",
+        "2462635-59",
+        "2462635-57",
+        "2462635-40",
+        "2651995-7",
+        "2462635-28",
+        "2540994-2"
+      ]
     },
     {
-      "id": 2661650,
-      "label": "PL 6076/2026",
-      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661650",
+      "id": 2629121,
+      "label": "PL 2653/2026",
+      "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629121",
       "labels": [
         {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": []
-    },
-    {
-      "id": 2661649,
-      "label": "PL 6075/2026",
-      "ementa": "Altera a Lei nº 9.956, de 12 de janeiro de 2000, para autorizar, em caráter facultativo e sob condições de segurança, acessibilidade e proteção ao consumidor e ao trabalhador, o funcionamento de bombas de autosserviço aos sábados, domingos e feriados nacionais, dispensada a presença de frentista nesses períodos.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661649",
-      "labels": [],
-      "votingIds": []
-    },
-    {
-      "id": 2661638,
-      "label": "PL 6073/2026",
-      "ementa": "Institui o Comitê Nacional de Investigação Técnico-Científica sobre Tecnologias de Modificação Ambiental, estabelece diretrizes para a investigação de seus efeitos e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661638",
-      "labels": [],
-      "votingIds": []
-    },
-    {
-      "id": 2661637,
-      "label": "PL 6072/2026",
-      "ementa": "Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661637",
-      "labels": [],
-      "votingIds": []
-    },
-    {
-      "id": 2405324,
-      "label": "PL 5621/2023",
-      "ementa": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças e adolescentes e com pessoas com câncer",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405324",
-      "labels": [
-        {
-          "id": "camara:tema:34",
-          "name": "Administração Pública",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:41",
-          "name": "Cidades e Desenvolvimento Urbano",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
+          "id": "camara:tema:39",
+          "name": "Esporte e Lazer",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121/temas",
           "relevance": 0
         },
         {
           "id": "camara:tema:44",
           "name": "Direitos Humanos e Minorias",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324/temas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:72",
+          "name": "Homenagens e Datas Comemorativas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121/temas",
           "relevance": 0
         }
       ],
       "votingIds": [
-        "2405324-66",
-        "2405324-63",
-        "2644738-8",
-        "2405324-43",
-        "2405324-30"
-      ]
-    },
-    {
-      "id": 2642095,
-      "label": "PL 4909/2026",
-      "ementa": "Dispõe sobre a extinção do vínculo de filiação e a perda do direito a alimentos, no âmbito das relações entre ascendentes e descendentes, em razão da prática de abandono afetivo grave, violência doméstica ou familiar, ou abuso sexual, exploração sexual ou submissão a tratamento cruel ou degradante; altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642095",
-      "labels": [
-        {
-          "id": "camara:tema:42",
-          "name": "Direito Civil e Processual Civil",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:44",
-          "name": "Direitos Humanos e Minorias",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
-          "relevance": 1
-        },
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/temas",
-          "relevance": 2
-        }
-      ],
-      "votingIds": [
-        "2642095-33",
-        "2642095-31",
-        "2642095-29",
-        "2642789-7"
-      ]
-    },
-    {
-      "id": 2307024,
-      "label": "PL 4012/2021",
-      "ementa": "Estabelece que os pagamentos realizados pela Conta de Desenvolvimento Energético - CDE observem as provisões definidas na Lei Orçamentária Anual.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2307024",
-      "labels": [
-        {
-          "id": "camara:tema:54",
-          "name": "Energia, Recursos Hídricos e Minerais",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:67",
-          "name": "Direito e Defesa do Consumidor",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2307024-29",
-        "2307024-28",
-        "2307024-27",
-        "2633467-12"
+        "2629121-27",
+        "2629121-26",
+        "2629121-21",
+        "2629121-19",
+        "2630670-6"
       ]
     }
   ],
@@ -17864,6 +18059,118 @@
       "ballots": []
     },
     {
+      "id": "2462635-28",
+      "date": "2026-04-15",
+      "description": "Aprovado o Parecer da Relatora, Deputada Dandara (PT-MG).",
+      "organ": "CE",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-28",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-28/votos",
+      "approval": 1,
+      "propositionIds": [
+        2462635
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2462635-40",
+      "date": "2026-11-10",
+      "description": "Realizar o encaminhamento do PL-3965/2024 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "organ": "CCP",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-40",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-40/votos",
+      "approval": 1,
+      "propositionIds": [
+        2462635
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2462635-57",
+      "date": "2026-12-03",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-57",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-57/votos",
+      "approval": 0,
+      "propositionIds": [
+        2462635
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2462635-59",
+      "date": "2026-12-03",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-59",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-59/votos",
+      "approval": 0,
+      "propositionIds": [
+        2462635
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2462635-62",
+      "date": "2026-12-03",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-62",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-62/votos",
+      "approval": 0,
+      "propositionIds": [
+        2462635
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2462635-65",
+      "date": "2026-12-03",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-65",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-65/votos",
+      "approval": 0,
+      "propositionIds": [
+        2462635
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2462635-67",
+      "date": "2026-12-03",
+      "description": "Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-67",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-67/votos",
+      "approval": 1,
+      "propositionIds": [
+        2462635
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2462635-70",
+      "date": "2026-12-03",
+      "description": "Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-70",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-70/votos",
+      "approval": 1,
+      "propositionIds": [
+        2462635
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2497011-2",
       "date": "2025-04-23",
       "description": "Aprovado o Requerimento.",
@@ -18083,6 +18390,20 @@
       "approval": 1,
       "propositionIds": [
         2428685
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2540994-2",
+      "date": "2025-08-13",
+      "description": "Aprovado o Requerimento.",
+      "organ": "CE",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2540994-2",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2540994-2/votos",
+      "approval": 1,
+      "propositionIds": [
+        2462635
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []
@@ -18482,6 +18803,62 @@
       "ballots": []
     },
     {
+      "id": "2629121-19",
+      "date": "2026-12-03",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-19",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-19/votos",
+      "approval": 0,
+      "propositionIds": [
+        2629121
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2629121-21",
+      "date": "2026-12-03",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-21",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-21/votos",
+      "approval": 0,
+      "propositionIds": [
+        2629121
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2629121-26",
+      "date": "2026-12-03",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-26",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-26/votos",
+      "approval": 0,
+      "propositionIds": [
+        2629121
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2629121-27",
+      "date": "2026-12-03",
+      "description": "Aprovado o Projeto de Lei nº 2.653, de 2026.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-27",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-27/votos",
+      "approval": 1,
+      "propositionIds": [
+        2629121
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2629310-24",
       "date": "2026-11-04",
       "description": "Aprovado o Parecer.",
@@ -18519,6 +18896,20 @@
       "approval": 1,
       "propositionIds": [
         2629310
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2630670-6",
+      "date": "2026-06-09",
+      "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2630670-6",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2630670-6/votos",
+      "approval": 1,
+      "propositionIds": [
+        2629121
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []
@@ -18995,6 +19386,20 @@
       "approval": 1,
       "propositionIds": [
         2389679
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2651995-7",
+      "date": "2026-11-10",
+      "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2651995-7",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2651995-7/votos",
+      "approval": 1,
+      "propositionIds": [
+        2462635
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []

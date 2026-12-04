@@ -1,0 +1,90 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2025-08-13",
+      "dataHoraRegistro": "2025-08-13T10:41:36",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Requerimento.",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2025-08-13T09:30",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Aprovado o requerimento nº 145/2025,dos Srs. Tarcísio Motta e Dandara que requer a realização de Audiência Pública para debater o Projeto de Lei nº 3.965, de 2024, que “Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação”.\n",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do REQ n. 145/2025 (Requerimento de Audiência Pública), pelos Deputado Tarcísio Motta (PSOL/RJ -Fdr PSOL-REDE) e Deputada Dandara PT        , que \"Requer a realização de Audiência Pública para debater o Projeto de Lei nº 3.965, de 2024, que “Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação”\n\".",
+          "tituloProposicao": "PL 3965/2024",
+          "tituloProposicaoCitada": "REQ 145/2025 CE",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540994"
+        }
+      ],
+      "id": "2540994-2",
+      "idEvento": 77523,
+      "idOrgao": 2009,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-08-13T10:20",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - REQ 145/2025 CE",
+          "id": 2543946,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2543946"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2025-08-13T10:20",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - REQ 145/2025 CE-Requerimento de Retirada de Matéria da Pauta - REQ 145/2025 CE",
+          "id": 2543950,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2543950"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 139,
+          "dataApresentacao": "2024-10-15T21:21",
+          "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+          "id": 2462635,
+          "numero": 3965,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-08-06T14:07",
+          "ementa": "Requer a realização de Audiência Pública para debater o Projeto de Lei nº 3.965, de 2024, que “Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação”.",
+          "id": 2540994,
+          "numero": 145,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540994"
+        }
+      ],
+      "siglaOrgao": "CE",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": "Apresentação do REQ n. 145/2025 (Requerimento de Audiência Pública), pelos Deputado Tarcísio Motta (PSOL/RJ -Fdr PSOL-REDE) e Deputada Dandara PT        , que \"Requer a realização de Audiência Pública para debater o Projeto de Lei nº 3.965, de 2024, que “Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação”\n\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2540994-2",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/77523",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2009"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2540994-2",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-04T18:09:55.279Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2540994-2"
+}

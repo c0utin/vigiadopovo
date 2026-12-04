@@ -1,0 +1,29 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 46,
+        "relevancia": 0,
+        "tema": "Educação"
+      },
+      {
+        "codTema": 72,
+        "relevancia": 0,
+        "tema": "Homenagens e Datas Comemorativas"
+      },
+      {
+        "codTema": 58,
+        "relevancia": 0,
+        "tema": "Trabalho e Emprego"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-04T18:09:55.471Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635/temas"
+}

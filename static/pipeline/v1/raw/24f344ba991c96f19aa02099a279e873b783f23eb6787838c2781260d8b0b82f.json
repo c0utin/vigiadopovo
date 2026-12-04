@@ -1,0 +1,19 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 70,
+        "relevancia": 0,
+        "tema": "Finanças Públicas e Orçamento"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653946/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-04T18:07:43.477Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653946/temas"
+}

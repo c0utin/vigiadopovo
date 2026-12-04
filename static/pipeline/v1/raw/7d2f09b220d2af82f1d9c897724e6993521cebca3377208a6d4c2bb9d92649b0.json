@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-30T16:06",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera o Código de Trânsito Brasileiro para prever plano de saída segura em eventos com impacto viário relevante e estabelecer critério de prioridade para a fiscalização de alcoolemia.",
+      "ementaDetalhada": "Altera a Lei nº 9.503 de 1997.",
+      "id": 2660730,
+      "justificativa": null,
+      "keywords": "alteração; Código de Trânsito Brasileiro (1997); obrigatoriedade; Organizador e gestor de eventos; Rota de saída; Evento; Fiscalização de trânsito; Alcoolemia; Segurança viária",
+      "numero": 6024,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-11-30T16:06",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6024/2026 (Projeto de Lei), pela Deputada Clarissa Tércio (PP/PE), que \"Altera o Código de Trânsito Brasileiro para prever plano de saída segura em eventos com impacto viário relevante e estabelecer critério de prioridade para a fiscalização de alcoolemia\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660730",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660730/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207205",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660730",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-04T18:06:20.182Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660730"
+}

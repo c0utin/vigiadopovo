@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2023,
+      "codTipo": 139,
+      "dataApresentacao": "2023-12-12T15:44",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.",
+      "ementaDetalhada": "",
+      "id": 2412504,
+      "justificativa": null,
+      "keywords": "Autorização, disponibilização, reprodução, adaptação, obra literária, obra de arte, obra científica, utilização, linguagem simples, público-alvo, deficiência intelectual",
+      "numero": 5974,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 924,
+        "codTipoTramitacao": "604",
+        "dataHora": "2026-12-03T00:00",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "despacho": "Encaminhada à publicação. Redação Final publicada em avulso e no DCD de 04/12/2026, Letra D.",
+        "regime": "Prioridade (Art. 151, II, RICD)",
+        "sequencia": 76,
+        "siglaOrgao": "CCP",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412504",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412504/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537480",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2374424",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412504",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-04T18:08:56.843Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412504"
+}
