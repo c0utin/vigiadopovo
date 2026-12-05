@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-17T10:43",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui o cruzamento obrigatório e periódico de dados do Censo Escolar com as folhas de pagamento dos entes federados e com os pagamentos efetuados com recursos do Fundeb, e dispõe sobre a exclusão de estudantes do Censo Escolar, para coibir fraudes e o desvio de recursos da educação.",
+      "ementaDetalhada": null,
+      "id": 2654371,
+      "justificativa": null,
+      "keywords": "obrigatoriedade; Cruzamento de dados; periodicidade; Censo escolar; Folha de pagamento; Profissional da educação; ente federado; recursos; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb); Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep); Fundo Nacional de Desenvolvimento da Educação (FNDE); critério; exclusão; Estudante; Dados estatísticos; prevenção; Fraude; desvio; Recursos públicos; Educação",
+      "numero": 5874,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 910,
+        "codTipoTramitacao": "604",
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 12,
+        "siglaOrgao": "CCP",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654371",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654371/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196927",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654371",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-05T18:08:33.456Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654371"
+}

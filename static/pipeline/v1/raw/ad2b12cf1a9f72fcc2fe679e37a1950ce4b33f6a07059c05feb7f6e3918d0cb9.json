@@ -1,0 +1,117 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-04-29",
+      "dataHoraRegistro": "2026-04-29T15:15:31",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2405324-30",
+      "idEvento": 81686,
+      "idOrgao": 539387,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2025-11-18T15:10",
+          "ementa": "",
+          "id": 2586330,
+          "numero": 3,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586330"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-11-18T12:52",
+          "ementa": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação, com substitutivo.",
+          "id": 2586329,
+          "numero": 3,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586329"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2025-10-30T11:53",
+          "ementa": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação do PL 5.621/2023, com substitutivo.",
+          "id": 2579209,
+          "numero": 2,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579209"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-10-30T11:53",
+          "ementa": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação, com substitutivo.",
+          "id": 2579207,
+          "numero": 2,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579207"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2024-11-26T13:00",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5621/2023",
+          "id": 2471523,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2471523"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2024-06-27T16:10",
+          "ementa": "Estabelece prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias com crianças e adolescentes com câncer.",
+          "id": 2443802,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2443802"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2024-06-26T12:18",
+          "ementa": "Parecer do Relator, Dep. Pastor Henrique Vieira (PSOL-RJ), pela aprovação, com substitutivo.",
+          "id": 2443704,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2443704"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2023,
+          "codTipo": 139,
+          "dataApresentacao": "2023-11-21T22:04",
+          "ementa": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças e adolescentes e com pessoas com câncer",
+          "id": 2405324,
+          "numero": 5621,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324"
+        }
+      ],
+      "siglaOrgao": "CPASF",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2025-11-18T15:11:01",
+        "descricao": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586329"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-30",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81686",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539387"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-30",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-05T18:10:09.436Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-30"
+}

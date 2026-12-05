@@ -1,0 +1,86 @@
+{
+  "body": {
+    "dados": [
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-04T17:56",
+        "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
+        "id": 2662401,
+        "numero": 6131,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-04T16:58",
+        "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
+        "id": 2662397,
+        "numero": 6128,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662397"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-04T16:45",
+        "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
+        "id": 2662396,
+        "numero": 6126,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662396"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-04T16:44",
+        "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
+        "id": 2662395,
+        "numero": 6125,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-04T16:19",
+        "ementa": "Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício).",
+        "id": 2662379,
+        "numero": 2107,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-04T09:12",
+        "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
+        "id": 2662268,
+        "numero": 6120,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662268"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=2&itens=6",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=1&itens=6",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=929&itens=6",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-05T18:07:14.416Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id"
+}

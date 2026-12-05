@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-04T10:01",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
+      "ementaDetalhada": null,
+      "id": 2662228,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6116,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-04T10:01",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6116/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662228",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662228/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210419",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662228",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-05T18:07:19.115Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662228"
+}

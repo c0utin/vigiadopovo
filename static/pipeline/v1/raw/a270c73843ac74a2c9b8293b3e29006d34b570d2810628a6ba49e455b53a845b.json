@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-27T18:59",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+      "ementaDetalhada": null,
+      "id": 2660498,
+      "justificativa": null,
+      "keywords": "proibição; Transporte aéreo; Ministro do Supremo Tribunal Federal; Aeronave militar; Forças Armadas; exceção; Emergência médica; Requisito preexistente; critério; ressarcimento; Reposição ao erário; Processo administrativo",
+      "numero": 6007,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": 1220,
+        "codTipoTramitacao": "194",
+        "dataHora": "2026-12-01T15:40",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)",
+        "descricaoTramitacao": "Apresentação de Requerimento",
+        "despacho": "Apresentação do REQ n. 4581/2026 (Requerimento de Retirada de Proposição de Iniciativa Individual), pelo Deputado Nikolas Ferreira (PL/MG), que \"Requer a retirada de tramitação do Projeto de Lei nº 6.007, de 2026, por duplicidade\".",
+        "regime": ".",
+        "sequencia": 5,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206798",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-05T18:07:36.129Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498"
+}

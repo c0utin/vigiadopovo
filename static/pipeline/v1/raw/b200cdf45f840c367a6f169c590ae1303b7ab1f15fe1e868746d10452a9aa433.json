@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-04T10:03",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais.",
+      "ementaDetalhada": null,
+      "id": 2662229,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6117,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-04T10:03",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6117/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662229",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662229/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210420",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662229",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-05T18:07:18.197Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662229"
+}

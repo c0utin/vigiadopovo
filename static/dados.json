@@ -1,7 +1,155 @@
 {
-  "collectedAt": "2026-12-04T18:06:03.691Z",
+  "collectedAt": "2026-12-05T18:07:12.174Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2662401,
+      "label": "PL 6131/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
+      "presentedAt": "2026-12-04T17:56",
+      "status": {
+        "dataHora": "2026-12-04T17:56",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6131/2026 (Projeto de Lei), pelo Deputado Padovani (PP/PR), que \"Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência. \"."
+      },
+      "authors": [
+        {
+          "name": "Padovani",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662401",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210855",
+      "votes": [],
+      "sourceHash": "ba456c3a1768223e0959905a6928e2a90096b80148d97163cfa675f853707b8e",
+      "summary": null
+    },
+    {
+      "id": 2662397,
+      "label": "PL 6128/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
+      "presentedAt": "2026-12-04T16:58",
+      "status": {
+        "dataHora": "2026-12-04T16:58",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6128/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho\"."
+      },
+      "authors": [
+        {
+          "name": "Rubens Pereira Júnior",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662397",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662397",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210799",
+      "votes": [],
+      "sourceHash": "65e661384c970c3bf422930f9b22035c3aa25918c89eb2bbda2784dbb0143b6b",
+      "summary": null
+    },
+    {
+      "id": 2662396,
+      "label": "PL 6126/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
+      "presentedAt": "2026-12-04T16:45",
+      "status": {
+        "dataHora": "2026-12-04T16:45",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6126/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes\"."
+      },
+      "authors": [
+        {
+          "name": "Renata Abreu",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662396",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662396",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210798",
+      "votes": [],
+      "sourceHash": "18bb444f5f7e636b3ac6d7561aeea735fd6795df74d1e0acc41c5e0f7eae2d95",
+      "summary": null
+    },
+    {
+      "id": 2662395,
+      "label": "PL 6125/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
+      "presentedAt": "2026-12-04T16:44",
+      "status": {
+        "dataHora": "2026-12-04T16:44",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6125/2026 (Projeto de Lei), pelo Deputado Fábio Teruel (MDB/SP), que \"Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro\"."
+      },
+      "authors": [
+        {
+          "name": "Fábio Teruel",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662395",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210797",
+      "votes": [],
+      "sourceHash": "beb75d9305c0d6191a9854784fc8cbb04c174dfeb4e692db4f8b0fc699b3b5f0",
+      "summary": null
+    },
+    {
+      "id": 2662379,
+      "label": "PL 2107/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício).",
+      "presentedAt": "2026-12-04T16:19",
+      "status": {
+        "dataHora": "2026-12-04T16:19",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 2107/2026 (Projeto de Lei), pelo Senado Federal, que \"Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício)\"."
+      },
+      "authors": [
+        {
+          "name": "Senado Federal - Eduardo Braga",
+          "type": "Órgão do Poder Legislativo"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662379",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210773",
+      "votes": [],
+      "sourceHash": "56f0e3e3c1bcbb681b9d5959f709e41c3d643b57189f56eebb14d96c3e9a21b8",
+      "summary": null
+    },
     {
       "id": 2662232,
       "label": "PL 6119/2026",
@@ -720,7 +868,7 @@
       "presentedAt": "2026-11-30T16:06",
       "status": {
         "dataHora": "2026-11-30T16:06",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6023/2026 (Projeto de Lei), pela Deputada Duda Salabert (PSOL/MG -Fdr PSOL-REDE), que \"Altera a Lei nº 9.394, de 20 de dezembro de 1996, para determinar que os dias de trabalho educacional e de efetivo trabalho escolar na educação básica ocorram exclusivamente em dias úteis\"."
@@ -828,7 +976,7 @@
       "presentedAt": "2026-11-30T12:21",
       "status": {
         "dataHora": "2026-11-30T12:21",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6020/2026 (Projeto de Lei), pelo Deputado Delegado Matheus Laiola (UNIÃO/PR), que \"Acrescenta o § 12 ao art. 26 da Lei nº 9.394, de 20 de dezembro de 1996, para prever o ensino da proteção animal e do direito dos animais como tema transversal e integrador nos currículos do ensino fundamental e do ensino médio\"."
@@ -948,7 +1096,7 @@
       "presentedAt": "2026-11-27T16:57",
       "status": {
         "dataHora": "2026-11-27T16:57",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6006/2026 (Projeto de Lei), pelo Deputado Nikolas Ferreira (PL/MG), que \"Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular\"."
@@ -3516,11 +3664,11 @@
       "ementa": "Altera a Lei n° 14.238, de 19 de dezembro de 2021, o Estatuto da Pessoa com Câncer, para instituir a Carteira Nacional Digital de Identificação da Pessoa com Câncer, expedida gratuitamente pela direção única, no âmbito da União, do Sistema Único de Saúde, e integrada às plataformas digitais oficiais do Poder Público.",
       "presentedAt": "2026-11-17T12:51",
       "status": {
-        "dataHora": "2026-12-01T14:49",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deSaúde;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -3556,11 +3704,11 @@
       "ementa": "Denomina “Rodovia Marconi Malagoli” trecho da rodovia BR-365 em toda sua extensão no estado de Minas Gerais, entre o município de Montes Claros (MG) e a divisa com Goiás.",
       "presentedAt": "2026-11-17T11:24",
       "status": {
-        "dataHora": "2026-12-01T14:49",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deViação e Transportes;Cultura eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -3590,11 +3738,11 @@
       "ementa": "Institui o Programa Ótica SUS, no âmbito do Sistema Único de Saúde, para ampliar o acesso da população a meios de correção visual mediante credenciamento de estabelecimentos ópticos e cofinanciamento público.",
       "presentedAt": "2026-11-17T11:08",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deSaúde;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -3630,11 +3778,11 @@
       "ementa": "Institui o cruzamento obrigatório e periódico de dados do Censo Escolar com as folhas de pagamento dos entes federados e com os pagamentos efetuados com recursos do Fundeb, e dispõe sobre a exclusão de estudantes do Censo Escolar, para coibir fraudes e o desvio de recursos da educação.",
       "presentedAt": "2026-11-17T10:43",
       "status": {
-        "dataHora": "2026-12-01T14:49",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deEducação;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -3670,11 +3818,11 @@
       "ementa": "Estabelece normas gerais de vistoria elétrica e de prevenção e combate a incêndio em escolas públicas de educação básica e condiciona o repasse de recursos federais para obras e reformas escolares à sua comprovação.",
       "presentedAt": "2026-11-17T10:41",
       "status": {
-        "dataHora": "2026-12-01T14:49",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deEducação;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -3802,11 +3950,11 @@
       "ementa": "Estabelece diretrizes mínimas de segurança cibernética para as contas bancárias e os sistemas de pagamento que movimentam recursos do Sistema Único de Saúde.",
       "presentedAt": "2026-11-16T14:28",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deSaúde;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -3920,11 +4068,11 @@
       "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 – Estatuto da Cidade, para incluir a promoção da segurança alimentar e nutricional entre as diretrizes gerais da política urbana",
       "presentedAt": "2026-11-16T12:06",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deDesenvolvimento Urbano eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -4760,11 +4908,11 @@
       "ementa": "Dispõe sobre a incidência do Imposto de Renda Retido na Fonte sobre os rendimentos de títulos e valores mobiliários.",
       "presentedAt": "2026-11-13T18:29",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deAgricultura, Pecuária, Abastecimento e Desenvolvimento Rural;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -5589,11 +5737,11 @@
       "ementa": "Dispõe sobre a criação de Rota Turística Imperial São Pedro de Alcântara, nos Estados do Espírito Santo e de Minas Gerais , e dá outras providências.",
       "presentedAt": "2026-11-13T12:40",
       "status": {
-        "dataHora": "2026-12-04T14:26",
-        "descricaoSituacao": "Aguardando Designação de Relator(a)",
-        "descricaoTramitacao": "Recebimento",
-        "siglaOrgao": "CTUR",
-        "despacho": "Recebimento pelo(a) CTUR."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -5623,11 +5771,11 @@
       "ementa": "Altera a Lei n° 6.392, de 7 de julho de 1981, para incentivar a contratação de seguros contra acidentes pessoais e de responsabilidade civil, pela instituição de saúde formadora, em benefício de seus médicos residentes, bem como reajustes periódicos da bolsa concedida a esses profissionais, observadas a recomposição e a preservação de seu poder aquisitivo, segundo índices elaborados pelos órgãos técnicos competentes.",
       "presentedAt": "2026-11-13T12:26",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deSaúde;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -5663,11 +5811,11 @@
       "ementa": "Dispõe sobre a responsabilização penal e civil por crimes contra o patrimônio praticados entre familiares, revoga imunidades penais, estabelece medidas de reparação patrimonial e altera o Código Civil para prever novas hipóteses de indignidade sucessória e deserdação.",
       "presentedAt": "2026-11-13T11:51",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões dePrevidência, Assistência Social, Infância, Adolescência e Família eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -6109,11 +6257,11 @@
       "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para dispor sobre a remição da pena por meio da doação voluntária de sangue",
       "presentedAt": "2026-11-09T12:26",
       "status": {
-        "dataHora": "2026-12-04T13:28",
-        "descricaoSituacao": "Aguardando Designação de Relator(a)",
-        "descricaoTramitacao": "Recebimento",
-        "siglaOrgao": "CSPCCO",
-        "despacho": "Recebimento pelo(a) CSPCCO."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -6149,11 +6297,11 @@
       "ementa": "Altera o Decreto-Lei nº 25, de 30 de novembro de 1937 e a Lei nº 8.313, de 23 de dezembro de 1991, Lei nº 11.771, de 17 de setembro de 2008, Lei nº 11.904, de 14 de janeiro de 2009, Lei nº 11.906, de 20 de janeiro de 2009, e Lei nº 12.343, de 2 de dezembro de 2010, para fortalecer a preservação, a valorização e a difusão da memória e do patrimônio cultural de grupos historicamente invisibilizados, especialmente das populações LGBTI+, negras e quilombolas.",
       "presentedAt": "2026-11-09T11:14",
       "status": {
-        "dataHora": "2026-12-04T14:26",
-        "descricaoSituacao": "Aguardando Designação de Relator(a)",
-        "descricaoTramitacao": "Recebimento",
-        "siglaOrgao": "CTUR",
-        "despacho": "Recebimento pelo(a) CTUR."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -6235,11 +6383,11 @@
       "ementa": "Dispõe sobre os recursos cabíveis contra as decisões judiciais que concedem, indeferem ou reveem as medidas protetivas de urgência previstas na Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha).",
       "presentedAt": "2026-11-06T22:56",
       "status": {
-        "dataHora": "2026-11-25T17:52",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deDefesa dos Direitos da Mulher eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -6395,11 +6543,11 @@
       "ementa": "Institui o Programa de Assistência Previdenciária Universitária (PAPU), destinado à mobilização de estudantes da educação superior para o apoio técnico supervisionado a segurados e potenciais beneficiários do Regime Geral de Previdência Social e do Benefício de Prestação Continuada, e altera a Lei nº 8.213, de 24 de julho de 1991, para dispor sobre a apresentação ao Instituto Nacional do Seguro Social de documentos produzidos no âmbito do Programa.",
       "presentedAt": "2026-11-06T10:51",
       "status": {
-        "dataHora": "2026-12-04T13:37",
-        "descricaoSituacao": "Aguardando Designação de Relator(a)",
-        "descricaoTramitacao": "Recebimento",
-        "siglaOrgao": "CE",
-        "despacho": "Recebimento pelo(a) CE."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -6487,11 +6635,11 @@
       "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, e a Lei nº 5.889, de 8 de junho de 1973, para determinar que os intervalos intrajornada para repouso ou alimentação sejam computados na duração do trabalho e remunerados como de serviço efetivo.",
       "presentedAt": "2026-11-05T17:06",
       "status": {
-        "dataHora": "2026-12-04T14:01",
-        "descricaoSituacao": "Aguardando Designação de Relator(a)",
-        "descricaoTramitacao": "Recebimento",
-        "siglaOrgao": "CTRAB",
-        "despacho": "Recebimento pelo(a) CTRAB."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -7624,11 +7772,11 @@
       "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
       "presentedAt": "2026-05-28T18:32",
       "status": {
-        "dataHora": "2026-12-03T11:00",
-        "descricaoSituacao": "Aguardando Remessa à Sanção",
-        "descricaoTramitacao": "Encaminhamento (Plenário)",
-        "siglaOrgao": "PLEN",
-        "despacho": "A matéria vai à Sanção (PL 2.653/2026)."
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
       },
       "authors": [
         {
@@ -8970,6 +9118,1022 @@
       "summary": null
     },
     {
+      "id": 2458742,
+      "label": "PEC 34/2024",
+      "type": "Proposta de Emenda à Constituição",
+      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+      "presentedAt": "2024-09-19T13:19",
+      "status": {
+        "dataHora": "2026-12-04T10:00",
+        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+        "descricaoTramitacao": "Encaminhamento (Plenário)",
+        "siglaOrgao": "PLEN",
+        "despacho": "A matéria vai ao Senado Federal (PEC 34-C/2024)."
+      },
+      "authors": [
+        {
+          "name": "Alberto Fraga",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Albuquerque",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Alencar Santana",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Alexandre Guimarães",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Alice Portugal",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Allan Garcês",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Amanda Gentil",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ana Paula Lima",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ana Pimentel",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Andreia Siqueira",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Antônia Lúcia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Antonio Brito",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Any Ortiz",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Átila Lins",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Aureo Ribeiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Bebeto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Benedita da Silva",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Beto Preto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Bibo Nunes",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Bruno Ganem",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Camila Jara",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Capitão Alberto Neto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Carlos Sampaio",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Carmen Zanotto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Carol Dartora",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Castro Neto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Célia Xakriabá",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Célio Silveira",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Célio Studart",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Cezinha de Madureira",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Coronel Chrisóstomo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Coronel Fernanda",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Daiana Santos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Damião Feliciano",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dandara",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Daniel Agrobom",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Daniel Almeida",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Daniela Reinehr",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Darci de Matos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dayany Bittencourt",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Delegada Ione",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Delegada Katarina",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Delegado da Cunha",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Delegado Fabio Costa",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Diego Coronel",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dilvanda Faro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Domingos Neto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Domingos Sávio",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dorinaldo Malafaia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dr. Fernando Máximo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dr. Victor Linhalis",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dr. Zacharias Calil",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dra. Alessandra Haber",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Duda Ramos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Duda Salabert",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Eduardo Bismarck",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Elcione Barbalho",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Eliza Virgínia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Elmar Nascimento",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ely Santos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Erika Hilton",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Erika Kokay",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Fábio Henrique",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Fausto Pinato",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Fernanda Melchionna",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Fernanda Pessoa",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Fernando Rodolfo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Flávia Morais",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Flávio Nogueira",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Franciane Bayer",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Fred Linhares",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Gabriel Nunes",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Geraldo Resende",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Gilberto Abramo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Gilvan Maximo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Gisela Simona",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Helder Salomão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Hélio Leite",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Idilvan Alencar",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ismael",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ismael Alexandrino",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Iza Arruda",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jack Rocha",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jadyel Alencar",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jandira Feghali",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "João Daniel",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jorge Goetten",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jorge Solla",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "José Guimarães",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Josenildo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Josivaldo Jp",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Juliana Cardoso",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Júlio Cesar",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Julio Cesar Ribeiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Júnior Ferrari",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Kim Kataguiri",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Laura Carneiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Leo Prates",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Lídice da Mata",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Lincoln Portela",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Lucas Ramos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Luciano Amaral",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Luisa Canziani",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Luiz Carlos Hauly",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Luiz Couto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Luiz Gastão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Luiz Nishimori",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Marangoni",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Marcelo Crivella",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Marco Brasil",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Marcos Pollon",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Maria Arraes",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Maria do Rosário",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Maria Rosas",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Mário Heringer",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Mário Negromonte Jr.",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Marussa Boldrin",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Marx Beltrão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Meire Serafim",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Miguel Lombardi",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Nely Aquino",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Nitinho",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Orlando Silva",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ossesio Silva",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Otoni de Paula",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Pastor Eurico",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Pastor Gil",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Pastor Sargento Isidório",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Patrus Ananias",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Pauderney Avelino",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Paulão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Pedro Campos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Pedro Paulo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Prof. Reginaldo Veras",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Professor Alcides",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Professora Goreth",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Professora Luciene Cavalcante",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rafael Brito",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Raimundo Santos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Reginete Bispo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ricardo Ayres",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ricardo Silva",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Roberta Roma",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Roberto Duarte",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rodrigo Estacho",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rogéria Santos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Romero Rodrigues",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rosangela Moro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Roseana Sarney",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rubens Otoni",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rubens Pereira Júnior",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Sâmia Bomfim",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Sargento Portugal",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Sidney Leite",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Silvia Cristina",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Silvia Waiãpi",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Silvye Alves",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Socorro Neri",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Sonize Barbosa",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Soraya Santos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Sóstenes Cavalcante",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Stefano Aguiar",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Tabata Amaral",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Talíria Petrone",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Tiririca",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Túlio Gadêlha",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Vermelho",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Weliton Prado",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Zé Haroldo Cathedral",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Zé Silva",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Zé Vitor",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478291",
+      "votes": [
+        {
+          "id": "2458742-139",
+          "date": "2026-12-04",
+          "description": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-139"
+        },
+        {
+          "id": "2458742-137",
+          "date": "2026-12-04",
+          "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-137"
+        },
+        {
+          "id": "2458742-136",
+          "date": "2026-12-04",
+          "description": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-136"
+        },
+        {
+          "id": "2661740-5",
+          "date": "2026-12-04",
+          "description": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661740-5"
+        },
+        {
+          "id": "2458742-130",
+          "date": "2026-12-04",
+          "description": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130"
+        },
+        {
+          "id": "2458742-128",
+          "date": "2026-12-04",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-128"
+        },
+        {
+          "id": "2458742-125",
+          "date": "2026-12-04",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-125"
+        },
+        {
+          "id": "2458742-123",
+          "date": "2026-12-04",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-123"
+        },
+        {
+          "id": "2458742-111",
+          "date": "2026-06-17",
+          "description": "Aprovado o Parecer da Relatora, Dep. Amanda Gentil.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-111"
+        },
+        {
+          "id": "2458742-100",
+          "date": "2025-10-28",
+          "description": "Aprovado o requerimento nº 27/2025,do Sr. Osmar Terra que requer a realização de Seminários nas cinco regiões do País, para discutir a PEC nº 34, de 2024, que “inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional”.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-100"
+        },
+        {
+          "id": "2458742-99",
+          "date": "2025-10-28",
+          "description": "Aprovado o requerimento nº 26/2025,do Sr. Osmar Terra que requer a realização de Audiência Pública, no âmbito da Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais - PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre a primeira infância e políticas públicas.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-99"
+        },
+        {
+          "id": "2458742-98",
+          "date": "2025-10-28",
+          "description": "Aprovado o requerimento nº 25/2025,da Sra. Laura Carneiro que requer , aditamento ao requerimento nº 01/2025 da Sra Laura Carneiro, para que sejam incluídos representantes Instituto PIPA (Primeira infância, plantar amor) para que sejam ouvidos na audiência pública para discutir sobre saúde e nutrição na Primeira Infância, abordando políticas de alimentação saudável e combate à desnutrição.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-98"
+        },
+        {
+          "id": "2458742-97",
+          "date": "2025-10-28",
+          "description": "Aprovado o requerimento nº 24/2025,do Sr. Geraldo Resende que requer a realização de Seminário Regional no Estado de Mato Grosso do Sul, na cidade de Campo Grande/MS, para debater a Proposta de Emenda à Constituição nº 34, de 2024 “que \"inclui a primeira infância como beneficiária de direitos e garantias, no texto constitucional\" (PEC da Primeira Infância)",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-97"
+        },
+        {
+          "id": "2458742-96",
+          "date": "2025-10-28",
+          "description": "Aprovado o requerimento nº 23/2025,da Sra. Laura Carneiro que  Requer o aditamento ao REQ n° 1/2025 de audiência pública para debater sobre saúde e nutrição na Primeira Infância, para inclusão da Associação Brasileira para o Estudo da Obesidade e Síndrome Metabólica (Abeso).",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-96"
+        },
+        {
+          "id": "2458742-95",
+          "date": "2025-10-28",
+          "description": "Aprovado o requerimento nº 22/2025,do Sr. Dr. Zacharias Calil que requer a realização de Audiência Pública com o objetivo de discutir o tema: “Quando a Brincadeira Vira Tragédia: O Perigo dos Desafios Digitais para Crianças e Adolescentes”, desta Comissão Especial Sobre a 1ª Infância – Direitos e Garantias Constitucionais.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-95"
+        },
+        {
+          "id": "2576310-2",
+          "date": "2025-10-28",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2576310-2"
+        },
+        {
+          "id": "2576308-2",
+          "date": "2025-10-28",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2576308-2"
+        },
+        {
+          "id": "2576306-2",
+          "date": "2025-10-28",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2576306-2"
+        },
+        {
+          "id": "2575258-2",
+          "date": "2025-10-28",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2575258-2"
+        },
+        {
+          "id": "2574188-2",
+          "date": "2025-10-28",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2574188-2"
+        },
+        {
+          "id": "2573919-2",
+          "date": "2025-10-28",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573919-2"
+        },
+        {
+          "id": "2573330-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573330-2"
+        },
+        {
+          "id": "2573325-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573325-2"
+        },
+        {
+          "id": "2573324-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573324-2"
+        },
+        {
+          "id": "2573320-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573320-2"
+        },
+        {
+          "id": "2573319-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573319-2"
+        },
+        {
+          "id": "2573318-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573318-2"
+        },
+        {
+          "id": "2573316-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573316-2"
+        },
+        {
+          "id": "2573315-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573315-2"
+        },
+        {
+          "id": "2573271-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573271-2"
+        },
+        {
+          "id": "2573270-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573270-2"
+        },
+        {
+          "id": "2573269-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573269-2"
+        },
+        {
+          "id": "2573268-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573268-2"
+        },
+        {
+          "id": "2573267-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573267-2"
+        },
+        {
+          "id": "2573266-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573266-2"
+        },
+        {
+          "id": "2573265-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573265-2"
+        },
+        {
+          "id": "2573264-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573264-2"
+        },
+        {
+          "id": "2573263-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573263-2"
+        },
+        {
+          "id": "2573261-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573261-2"
+        },
+        {
+          "id": "2573260-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573260-2"
+        },
+        {
+          "id": "2573259-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573259-2"
+        },
+        {
+          "id": "2573258-2",
+          "date": "2025-10-21",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PEC03424",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573258-2"
+        },
+        {
+          "id": "2458742-22",
+          "date": "2025-08-19",
+          "description": "Aprovado o Parecer.",
+          "organ": "CCJC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-22"
+        }
+      ],
+      "sourceHash": "a17baad97bdb711b498fd944f7b4d9eabd7e70f4abf9bb4db2af6703996060be",
+      "summary": null
+    },
+    {
       "id": 2428685,
       "label": "PL 1384/2024",
       "type": "Projeto de Lei",
@@ -10209,7 +11373,7 @@
       "presentedAt": "2022-11-18T14:36",
       "status": {
         "dataHora": "2026-11-18T20:17",
-        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoSituacao": "Aguardando Deliberação",
         "descricaoTramitacao": "Recebimento - Redação Final",
         "siglaOrgao": "CCJC",
         "despacho": "Apresentação da RDF n. 1 CCJC (Redação Final), pela Deputada Laura Carneiro (PSD/RJ)."

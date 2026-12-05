@@ -1,0 +1,29 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 57,
+        "relevancia": 0,
+        "tema": "Defesa e Segurança"
+      },
+      {
+        "codTema": 44,
+        "relevancia": 1,
+        "tema": "Direitos Humanos e Minorias"
+      },
+      {
+        "codTema": 55,
+        "relevancia": 2,
+        "tema": "Relações Internacionais e Comércio Exterior"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-05T18:07:44.868Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404/temas"
+}
