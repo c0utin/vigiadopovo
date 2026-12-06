@@ -1,6 +1,9 @@
 allowBuilds:
   esbuild: true
   workerd: true
+overrides:
+  # GHSA-37g9-w4hg-h9qr: miniflare (via wrangler) still pins ws@8.21.0.
+  ws: ^8.23.1
 minimumReleaseAgeExclude:
   - effect@4.1.0
   - "@effect/platform-node-shared@4.1.0"
