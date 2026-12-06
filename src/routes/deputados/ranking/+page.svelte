@@ -105,7 +105,7 @@
       </details>
     {/if}
 
-    <h2>Como o ranking funciona</h2>
+    <h2 id="metodo">Como o ranking funciona</h2>
     <div class="accordion">
       <details class="disclosure">
         <summary>Como os pontos são calculados?</summary>
