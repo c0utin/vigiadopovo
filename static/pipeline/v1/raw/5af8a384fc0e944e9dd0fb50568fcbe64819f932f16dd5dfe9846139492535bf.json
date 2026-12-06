@@ -1,0 +1,377 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-06-17",
+      "dataHoraRegistro": "2026-06-17T11:01:37",
+      "dataHoraUltimaAberturaVotacao": "2026-06-17T10:41:22",
+      "descUltimaAberturaVotacao": "Iniciada a Votação da Matéria.",
+      "descricao": "Aprovado o Parecer da Relatora, Dep. Amanda Gentil.",
+      "efeitosRegistrados": [],
+      "id": "2458742-111",
+      "idEvento": 82457,
+      "idOrgao": 539814,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-06-16T20:36",
+          "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+          "id": 2632911,
+          "numero": 3,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632911"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-06-16T20:31",
+          "ementa": "Parecer da Relatora, Dep. Amanda Gentil (PP-MA), pela aprovação, com substitutivo.",
+          "id": 2632909,
+          "numero": 3,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632909"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-06-16T10:00",
+          "ementa": "Parecer à PEC 34/2024, que Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+          "id": 2632550,
+          "numero": 2,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632550"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-06-16T09:46",
+          "ementa": "Paracer da Relatora, Dep. Amanda Gentil (PP-MA), pela aprovação, com substitutivo.",
+          "id": 2632548,
+          "numero": 2,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632548"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-06-09T14:00",
+          "ementa": "Inclui a primeira infancia  como beneficiaria do direitos e garantias no text oconstitucional",
+          "id": 2630550,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630550"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-06-09T14:00",
+          "ementa": "Parecer da Relatora, Dep. Amanda Gentil (PP-MA), pela aprovação, com substitutivo.",
+          "id": 2630548,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630548"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 686,
+          "dataApresentacao": "2025-10-27T12:53",
+          "ementa": "Requer a realização de Seminários nas cinco regiões do País, para discutir a PEC nº 34, de 2024, que “inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional”.",
+          "id": 2576310,
+          "numero": 27,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576310"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-27T12:51",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito da Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais - PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre a primeira infância e políticas públicas.",
+          "id": 2576308,
+          "numero": 26,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576308"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-26T14:08",
+          "ementa": "Requer , aditamento ao requerimento nº 01/2025 da Sra Laura Carneiro, para que sejam incluídos representantes Instituto PIPA (Primeira infância, plantar amor) para que sejam ouvidos na audiência pública para discutir sobre saúde e nutrição na Primeira Infância, abordando políticas de alimentação saudável e combate à desnutrição.",
+          "id": 2576306,
+          "numero": 25,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576306"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 686,
+          "dataApresentacao": "2025-10-22T17:19",
+          "ementa": "Requer a realização de Seminário Regional no Estado de Mato Grosso do Sul, na cidade de Campo Grande/MS, para debater a Proposta de Emenda à Constituição nº 34, de 2024 “que \"inclui a primeira infância como beneficiária de direitos e garantias, no texto constitucional\" (PEC da Primeira Infância)",
+          "id": 2575258,
+          "numero": 24,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2575258"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-21T19:32",
+          "ementa": "Requer o aditamento ao REQ n° 1/2025 de audiência pública para debater sobre saúde e nutrição na Primeira Infância, para inclusão da Associação Brasileira para o Estudo da Obesidade e Síndrome Metabólica (Abeso).",
+          "id": 2574188,
+          "numero": 23,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2574188"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-21T14:07",
+          "ementa": "Requer a realização de Audiência Pública com o objetivo de discutir o tema: “Quando a Brincadeira Vira Tragédia: O Perigo dos Desafios Digitais para Crianças e Adolescentes”, desta Comissão Especial Sobre a 1ª Infância – Direitos e Garantias Constitucionais.",
+          "id": 2573919,
+          "numero": 22,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573919"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-20T13:20",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais – PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre o desenvolvimento infantil e os desafios da proteção integral das crianças na era digital.",
+          "id": 2573330,
+          "numero": 21,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573330"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-20T13:16",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais – PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre a primeira infância e mudanças climáticas.",
+          "id": 2573325,
+          "numero": 20,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573325"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-20T13:09",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais – PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre a educação na primeira infância.",
+          "id": 2573324,
+          "numero": 19,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573324"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-20T13:04",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais – PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre a saúde e nutrição na primeira infância.",
+          "id": 2573320,
+          "numero": 18,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573320"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-20T13:02",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais – PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre o Orçamento, governança e controle social para a Primeira Infância.",
+          "id": 2573319,
+          "numero": 17,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573319"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-20T13:01",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais – PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre o Desenvolvimento integral e políticas públicas, o desafio da intersetorialidade.",
+          "id": 2573318,
+          "numero": 16,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573318"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-20T12:55",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais – PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de debater sobre o combate às desigualdades e as múltiplas primeiras infâncias.",
+          "id": 2573316,
+          "numero": 15,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573316"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-20T12:53",
+          "ementa": "Requer a realização de Audiência Pública, no âmbito Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais – PEC nº 34/2024 com a finalidade de ouvir especialistas, a fim de discutir os impactos Jurídicos e Constitucionais da PEC 34/2024.",
+          "id": 2573315,
+          "numero": 14,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573315"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-17T15:44",
+          "ementa": "Requer a realização de Audiência Pública na Comissão Especial Sobre a 1ª Infância – Direitos e Garantias Constitucionais (PEC 034/24)), a fim de discutir a importância de incluir no texto constitucional a obrigatoriedade de os entes federativos darem publicidade não apenas às dotações e gastos públicos voltados à primeira infância, mas também aos resultados obtidos, de modo a permitir a avaliação da efetividade das políticas públicas implementadas.",
+          "id": 2573271,
+          "numero": 13,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573271"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:47",
+          "ementa": "Requer a realização de audiência pública com representante da Childhood Brasil, para discutir a PEC nº 34, de 2024, que \"inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional\"",
+          "id": 2573270,
+          "numero": 12,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573270"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:45",
+          "ementa": "Requer a realização de audiência pública com representante da UNESCO, Organização das Nações Unidas para a Educação, a Ciência e a Cultura, para discutir a PEC nº 34, de 2024, que \"inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional\"",
+          "id": 2573269,
+          "numero": 11,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573269"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:42",
+          "ementa": "Requer a realização de audiência pública com representante da Coalizão Brasileira pelo Fim da Violência contra Crianças e Adolescentes, para discutir a PEC nº 34, de 2024, que \"inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional\"",
+          "id": 2573268,
+          "numero": 10,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573268"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 686,
+          "dataApresentacao": "2025-10-16T17:39",
+          "ementa": "Requer a realização de Seminário na região sudeste, na cidade do Rio de Janeiro, para discutir a PEC nº 34, de 2024, que “inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional”.",
+          "id": 2573267,
+          "numero": 9,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573267"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:32",
+          "ementa": "Requer a realização de audiência pública com o Senhor Juiz de Direito Sérgio Luiz Ribeiro de Souza, Titular da 4ª Vara da Infância, da Juventude e do Idoso da Capital do Tribunal de Justiça do Rio de Janeiro (TJ-RJ), para discutir a PEC nº 34, de 2024, que “inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional”.",
+          "id": 2573266,
+          "numero": 8,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573266"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:29",
+          "ementa": "Requer a realização de audiência pública para debater sobre o combate às desigualdades e as múltiplas primeiras infâncias.",
+          "id": 2573265,
+          "numero": 7,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573265"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:26",
+          "ementa": "Requer a realização de audiência pública para debater orçamento, governança e controle social para a Primeira Infância.",
+          "id": 2573264,
+          "numero": 6,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573264"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:14",
+          "ementa": "Requer a realização de audiência pública para debater sobre a garantia de direitos para a Primeira Infância, bem como sobre os fundamentos constitucionais e garantias de direitos.",
+          "id": 2573263,
+          "numero": 5,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573263"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:11",
+          "ementa": "Requer a realização de audiência pública na Comissão Especial sobre a 1ª Infância – Direitos e Garantias Constitucionais -  PEC nº 34, de 2024, para debater desenvolvimento integral e políticas públicas: o desafio da intersertorialidade.",
+          "id": 2573261,
+          "numero": 4,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573261"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:07",
+          "ementa": "Requer a realização de audiência pública para debater a educação infantil.",
+          "id": 2573260,
+          "numero": 3,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573260"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T17:04",
+          "ementa": "Requer a realização de audiência pública para debater a Primeira Infância e mudanças climáticas.",
+          "id": 2573259,
+          "numero": 2,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573259"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-10-16T16:59",
+          "ementa": "Requer a realização de audiência pública para debater sobre saúde e nutrição na Primeira Infância.",
+          "id": 2573258,
+          "numero": 1,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573258"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 136,
+          "dataApresentacao": "2024-09-19T13:19",
+          "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+          "id": 2458742,
+          "numero": 34,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
+        }
+      ],
+      "siglaOrgao": "PEC03424",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-06-16T20:36:45",
+        "descricao": "Parecer da Relatora, Dep. Amanda Gentil (PP-MA), pela aprovação, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632909"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-111",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82457",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539814"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-111",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-06T18:00:43.783Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-111"
+}

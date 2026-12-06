@@ -1,8 +1,61 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-05T18:07:12.174Z",
+  "collectedAt": "2026-12-06T17:57:45.426Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2662401,
+      "label": "PL 6131/2026",
+      "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662401",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662397,
+      "label": "PL 6128/2026",
+      "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662397",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662396,
+      "label": "PL 6126/2026",
+      "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662396",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662395,
+      "label": "PL 6125/2026",
+      "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662395",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662379,
+      "label": "PL 2107/2026",
+      "ementa": "Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício).",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662379",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
     {
       "id": 2662232,
       "label": "PL 6119/2026",
@@ -3480,6 +3533,65 @@
       ]
     },
     {
+      "id": 2458742,
+      "label": "PEC 34/2024",
+      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2458742-139",
+        "2458742-137",
+        "2458742-136",
+        "2661740-5",
+        "2458742-130",
+        "2458742-128",
+        "2458742-125",
+        "2458742-123",
+        "2458742-111",
+        "2458742-100",
+        "2458742-99",
+        "2458742-98",
+        "2458742-97",
+        "2458742-96",
+        "2458742-95",
+        "2576310-2",
+        "2576308-2",
+        "2576306-2",
+        "2575258-2",
+        "2574188-2",
+        "2573919-2",
+        "2573330-2",
+        "2573325-2",
+        "2573324-2",
+        "2573320-2",
+        "2573319-2",
+        "2573318-2",
+        "2573316-2",
+        "2573315-2",
+        "2573271-2",
+        "2573270-2",
+        "2573269-2",
+        "2573268-2",
+        "2573267-2",
+        "2573266-2",
+        "2573265-2",
+        "2573264-2",
+        "2573263-2",
+        "2573261-2",
+        "2573260-2",
+        "2573259-2",
+        "2573258-2",
+        "2458742-22"
+      ]
+    },
+    {
       "id": 2428685,
       "label": "PL 1384/2024",
       "ementa": "Institui a Política Nacional para as Comissões de Apoio à Cinematografia (film commissions).",
@@ -4015,118 +4127,6 @@
         "2292310-2",
         "606005-44",
         "606005-33"
-      ]
-    },
-    {
-      "id": 2662401,
-      "label": "PL 6131/2026",
-      "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662401",
-      "labels": [],
-      "votingIds": []
-    },
-    {
-      "id": 2662397,
-      "label": "PL 6128/2026",
-      "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662397",
-      "labels": [],
-      "votingIds": []
-    },
-    {
-      "id": 2662396,
-      "label": "PL 6126/2026",
-      "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662396",
-      "labels": [],
-      "votingIds": []
-    },
-    {
-      "id": 2662395,
-      "label": "PL 6125/2026",
-      "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662395",
-      "labels": [],
-      "votingIds": []
-    },
-    {
-      "id": 2662379,
-      "label": "PL 2107/2026",
-      "ementa": "Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício).",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662379",
-      "labels": [
-        {
-          "id": "camara:tema:44",
-          "name": "Direitos Humanos e Minorias",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379/temas",
-          "relevance": 1
-        },
-        {
-          "id": "camara:tema:56",
-          "name": "Saúde",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": []
-    },
-    {
-      "id": 2458742,
-      "label": "PEC 34/2024",
-      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
-      "labels": [
-        {
-          "id": "camara:tema:44",
-          "name": "Direitos Humanos e Minorias",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2458742-139",
-        "2458742-137",
-        "2458742-136",
-        "2661740-5",
-        "2458742-130",
-        "2458742-128",
-        "2458742-125",
-        "2458742-123",
-        "2458742-111",
-        "2458742-100",
-        "2458742-99",
-        "2458742-98",
-        "2458742-97",
-        "2458742-96",
-        "2458742-95",
-        "2576310-2",
-        "2576308-2",
-        "2576306-2",
-        "2575258-2",
-        "2574188-2",
-        "2573919-2",
-        "2573330-2",
-        "2573325-2",
-        "2573324-2",
-        "2573320-2",
-        "2573319-2",
-        "2573318-2",
-        "2573316-2",
-        "2573315-2",
-        "2573271-2",
-        "2573270-2",
-        "2573269-2",
-        "2573268-2",
-        "2573267-2",
-        "2573266-2",
-        "2573265-2",
-        "2573264-2",
-        "2573263-2",
-        "2573261-2",
-        "2573260-2",
-        "2573259-2",
-        "2573258-2",
-        "2458742-22"
       ]
     }
   ],

@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-04",
+        "dataHoraRegistro": "2026-12-04T12:44:18",
+        "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
+        "id": "2458742-139",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-139",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-04",
+        "dataHoraRegistro": "2026-12-04T12:43:43",
+        "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+        "id": "2458742-137",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-137",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-04",
+        "dataHoraRegistro": "2026-12-04T11:57:40",
+        "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+        "id": "2458742-136",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-136",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-04",
+        "dataHoraRegistro": "2026-12-04T11:56:33",
+        "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+        "id": "2661740-5",
+        "proposicaoObjeto": "REQ 4611/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661740-5",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661740"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-04",
+        "dataHoraRegistro": "2026-12-04T11:55:48",
+        "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
+        "id": "2458742-130",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 0,
+        "data": "2026-12-04",
+        "dataHoraRegistro": "2026-12-04T11:22:50",
+        "descricao": "Rejeitado o Requerimento.",
+        "id": "2458742-128",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-128",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 0,
+        "data": "2026-12-04",
+        "dataHoraRegistro": "2026-12-04T11:21:52",
+        "descricao": "Rejeitado o Requerimento.",
+        "id": "2458742-125",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-125",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 0,
+        "data": "2026-12-04",
+        "dataHoraRegistro": "2026-12-04T11:21:37",
+        "descricao": "Rejeitado o Requerimento.",
+        "id": "2458742-123",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-123",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-06&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-06&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=2&itens=8",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-06&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=8",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-06&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=54&itens=8",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-06T17:57:48.981Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-06&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}

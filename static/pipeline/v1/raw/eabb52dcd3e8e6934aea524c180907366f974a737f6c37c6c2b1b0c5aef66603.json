@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2024,
+      "codTipo": 136,
+      "dataApresentacao": "2024-09-19T13:19",
+      "descricaoTipo": "Proposta de Emenda à Constituição",
+      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+      "ementaDetalhada": "",
+      "id": 2458742,
+      "justificativa": null,
+      "keywords": "Constituição Federal (1988), inclusão, proteção legal, primeira infância, Direitos da criança e do adolescente. _Publicidade, dotação orçamentária, programa (administração), primeira infância, mulher.",
+      "numero": 34,
+      "siglaTipo": "PEC",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 1293,
+        "codTipoTramitacao": "1243",
+        "dataHora": "2026-12-04T10:00",
+        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+        "descricaoTramitacao": "Encaminhamento (Plenário)",
+        "despacho": "A matéria vai ao Senado Federal (PEC 34-C/2024).",
+        "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+        "sequencia": 140,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478291",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-06T18:00:38.197Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
+}

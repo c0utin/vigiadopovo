@@ -1,5 +1,35 @@
 [
   {
+    "id": 2662401,
+    "sourceHash": "ba456c3a1768223e0959905a6928e2a90096b80148d97163cfa675f853707b8e",
+    "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401"
+  },
+  {
+    "id": 2662397,
+    "sourceHash": "65e661384c970c3bf422930f9b22035c3aa25918c89eb2bbda2784dbb0143b6b",
+    "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662397"
+  },
+  {
+    "id": 2662396,
+    "sourceHash": "18bb444f5f7e636b3ac6d7561aeea735fd6795df74d1e0acc41c5e0f7eae2d95",
+    "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662396"
+  },
+  {
+    "id": 2662395,
+    "sourceHash": "beb75d9305c0d6191a9854784fc8cbb04c174dfeb4e692db4f8b0fc699b3b5f0",
+    "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395"
+  },
+  {
+    "id": 2662379,
+    "sourceHash": "56f0e3e3c1bcbb681b9d5959f709e41c3d643b57189f56eebb14d96c3e9a21b8",
+    "ementa": "Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício).",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379"
+  },
+  {
     "id": 2662232,
     "sourceHash": "4e009c0ae98bb97f61a0ec8aa5c2ac1b1b12971b9e7dcec3e6fcd28931abb2f3",
     "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri.",
@@ -864,6 +894,12 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635"
   },
   {
+    "id": 2458742,
+    "sourceHash": "a17baad97bdb711b498fd944f7b4d9eabd7e70f4abf9bb4db2af6703996060be",
+    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
+  },
+  {
     "id": 2428685,
     "sourceHash": "2da6a2b92ce13975d348274e19c50bd5820110581bfea34e216dd6cdec897b4d",
     "ementa": "Institui a Política Nacional para as Comissões de Apoio à Cinematografia (film commissions).",
@@ -970,41 +1006,5 @@
     "sourceHash": "776490c34e0dd58e13863dd76dfbfef7799e620606b1d9f7c35f790f368ef2b6",
     "ementa": "Modifica a Lei nº 12.288,de 20 de julho de 2010 (Estatuto da Igualdade Racial), para incluir o quesito cor ou raça nos prontuários, registros e cadastramentos do Sistema de Informação em Saúde do Sistema Único de Saúde (SUS).",
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/606005"
-  },
-  {
-    "id": 2662401,
-    "sourceHash": "ba456c3a1768223e0959905a6928e2a90096b80148d97163cfa675f853707b8e",
-    "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401"
-  },
-  {
-    "id": 2662397,
-    "sourceHash": "65e661384c970c3bf422930f9b22035c3aa25918c89eb2bbda2784dbb0143b6b",
-    "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662397"
-  },
-  {
-    "id": 2662396,
-    "sourceHash": "18bb444f5f7e636b3ac6d7561aeea735fd6795df74d1e0acc41c5e0f7eae2d95",
-    "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662396"
-  },
-  {
-    "id": 2662395,
-    "sourceHash": "beb75d9305c0d6191a9854784fc8cbb04c174dfeb4e692db4f8b0fc699b3b5f0",
-    "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395"
-  },
-  {
-    "id": 2662379,
-    "sourceHash": "56f0e3e3c1bcbb681b9d5959f709e41c3d643b57189f56eebb14d96c3e9a21b8",
-    "ementa": "Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício).",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379"
-  },
-  {
-    "id": 2458742,
-    "sourceHash": "a17baad97bdb711b498fd944f7b4d9eabd7e70f4abf9bb4db2af6703996060be",
-    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
   }
 ]

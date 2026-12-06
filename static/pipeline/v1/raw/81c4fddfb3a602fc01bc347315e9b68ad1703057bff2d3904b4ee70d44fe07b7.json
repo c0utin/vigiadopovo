@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-30T12:03",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera as Leis nº 8.213, de 24 de julho de 1991, e nº 8.742, de 7 de dezembro de 1993, para estabelecer a obrigatoriedade de comunicação prévia aos beneficiários convocados para a realização de perícia médica ou avaliação periódica, bem como para disciplinar os procedimentos de bloqueio e suspensão dos benefícios em caso de não atendimento à convocação",
+      "ementaDetalhada": null,
+      "id": 2660589,
+      "justificativa": null,
+      "keywords": "alteração; Lei de Benefícios da Previdência Social (1991); Lei Orgânica da Assistência Social (1993); obrigatoriedade; comunicação prévia; convocação; Perícia médica; Beneficiário; Benefício de Prestação Continuada (BPC); Benefício assistencial; Benefício previdenciário; Regime Geral de Previdência Social (RGPS)",
+      "numero": 6019,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-11-30T12:03",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6019/2026 (Projeto de Lei), pela Deputada Ana Paula Lima (PT/SC -Fdr PT-PCdoB-PV), que \"Altera as Leis nº 8.213, de 24 de julho de 1991, e nº 8.742, de 7 de dezembro de 1993, para estabelecer a obrigatoriedade de comunicação prévia aos beneficiários convocados para a realização de perícia médica ou avaliação periódica, bem como para disciplinar os procedimentos de bloqueio e suspensão dos benefícios em caso de não atendimento à convocação\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660589",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660589/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206979",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660589",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-06T17:58:13.821Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660589"
+}

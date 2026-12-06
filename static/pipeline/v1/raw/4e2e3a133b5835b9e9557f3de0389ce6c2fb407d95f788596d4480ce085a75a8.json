@@ -1,0 +1,66 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:41:20",
+        "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
+        "id": "2642095-33",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-33",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:40:46",
+        "descricao": "Aprovada a Emenda de Redação nº1.",
+        "id": "2642095-31",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-31",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:39:53",
+        "descricao": "Aprovado o Projeto de Lei nº 4.909, de 2026.",
+        "id": "2642095-29",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-29",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-08-13",
+        "dataHoraRegistro": "2026-08-13T12:49:58",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2642789-7",
+        "proposicaoObjeto": "REQ 4026/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642789-7",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642789"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-06T18:00:04.061Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095/votacoes"
+}
