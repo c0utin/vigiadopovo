@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-19T16:05",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da\nrede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19.",
+      "ementaDetalhada": null,
+      "id": 2655695,
+      "justificativa": null,
+      "keywords": "alteração; Lei federal; aumento; Prazo; Recursos públicos; Pandemia do Coronavírus; prorrogação; Dotação orçamentária; Ente federado; conexão; Internet; Escola; Aquisição; Equipamento; Aluno; Professor; Rede pública de ensino; ausência; aplicação; devolução; Fazenda pública",
+      "numero": 5756,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 924,
+        "codTipoTramitacao": "320",
+        "dataHora": "2026-12-07T09:16",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Designação de Relator(a)",
+        "despacho": "Designado Relator, Dep. Mendonça Filho (PL-PE).",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 12,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74428",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655695",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655695/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199597",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655695",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-07T22:59:12.066Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655695"
+}

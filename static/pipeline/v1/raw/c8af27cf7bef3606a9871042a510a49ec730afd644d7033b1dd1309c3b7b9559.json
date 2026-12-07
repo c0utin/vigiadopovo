@@ -1,0 +1,29 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 35,
+        "relevancia": 0,
+        "tema": "Arte, Cultura e Religião"
+      },
+      {
+        "codTema": 44,
+        "relevancia": 1,
+        "tema": "Direitos Humanos e Minorias"
+      },
+      {
+        "codTema": 34,
+        "relevancia": 2,
+        "tema": "Administração Pública"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660485/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-07T22:58:44.842Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660485/temas"
+}

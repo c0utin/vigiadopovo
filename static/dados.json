@@ -1,7 +1,215 @@
 {
-  "collectedAt": "2026-12-06T17:57:45.426Z",
+  "collectedAt": "2026-12-07T22:58:10.824Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2662627,
+      "label": "PL 6154/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC.",
+      "presentedAt": "2026-12-07T18:26",
+      "status": {
+        "dataHora": "2026-12-07T18:26",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6154/2026 (Projeto de Lei), pelo Deputado Luiz Gastão (PSD/CE), que \"Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC\"."
+      },
+      "authors": [
+        {
+          "name": "Luiz Gastão",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:52",
+          "name": "Previdência e Assistência Social",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:66",
+          "name": "Indústria, Comércio e Serviços",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
+          "relevance": 1
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662627",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211346",
+      "votes": [],
+      "sourceHash": "24831c881fb4193655aed48dfc03df565ebf4a65b1a1a803be4f91412fec0de9",
+      "summary": null
+    },
+    {
+      "id": 2662619,
+      "label": "PL 6153/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos.",
+      "presentedAt": "2026-12-07T18:00",
+      "status": {
+        "dataHora": "2026-12-07T18:00",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6153/2026 (Projeto de Lei), pelo Deputado Kim Kataguiri (MISSÃO/SP), que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos\"."
+      },
+      "authors": [
+        {
+          "name": "Kim Kataguiri",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662619/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662619",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662619",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211337",
+      "votes": [],
+      "sourceHash": "629b48b78cc03968fea9e3d823bd3289345d36cd9aa617024c4fb314f4c97f82",
+      "summary": null
+    },
+    {
+      "id": 2662618,
+      "label": "PL 6152/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa.",
+      "presentedAt": "2026-12-07T18:00",
+      "status": {
+        "dataHora": "2026-12-07T18:00",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6152/2026 (Projeto de Lei), pelo Deputado Kim Kataguiri (MISSÃO/SP), que \"Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa\"."
+      },
+      "authors": [
+        {
+          "name": "Kim Kataguiri",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662618",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211317",
+      "votes": [],
+      "sourceHash": "60155bd95fbe3daabfe49ae76ba59ed0320b955b96b3dab3d67f63de2a3fbc0c",
+      "summary": null
+    },
+    {
+      "id": 2662617,
+      "label": "PL 6151/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar o prazo prescricional de crimes graves, como os hediondos, relacionados à atuação de associações e organizações criminosas, os contra a administração pública e os contra a dignidade sexual.",
+      "presentedAt": "2026-12-07T17:54",
+      "status": {
+        "dataHora": "2026-12-07T17:54",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6151/2026 (Projeto de Lei), pelo Deputado Kim Kataguiri (MISSÃO/SP), que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar o prazo prescricional de crimes graves, como os hediondos, relacionados à atuação de associações e organizações criminosas, os contra a administração pública e os contra a dignidade sexual\"."
+      },
+      "authors": [
+        {
+          "name": "Kim Kataguiri",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662617/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662617/temas",
+          "relevance": 1
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662617",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662617",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211280",
+      "votes": [],
+      "sourceHash": "53528b014a38c6daa76b0b69fc876ab335961d71dee8a286ace273856a889b75",
+      "summary": null
+    },
+    {
+      "id": 2662614,
+      "label": "PL 6150/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Auxílio Menopausa e estabelece medidas de apoio às mulheres no climatério e na menopausa, e altera a Consolidação das Leis do Trabalho e a Lei nº 9.656, de 3 de junho de 1998.",
+      "presentedAt": "2026-12-07T17:33",
+      "status": {
+        "dataHora": "2026-12-07T17:33",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6150/2026 (Projeto de Lei), pela Deputada Tabata Amaral (PSB/SP), que \"Institui o Auxílio Menopausa e estabelece medidas de apoio às mulheres no climatério e na menopausa, e altera a Consolidação das Leis do Trabalho e a Lei nº 9.656, de 3 de junho de 1998\"."
+      },
+      "authors": [
+        {
+          "name": "Tabata Amaral",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662614",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662614",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211278",
+      "votes": [],
+      "sourceHash": "682719937d030582b09eb5cfe6385afa705a616bc7d676e69fad3da8052d59e0",
+      "summary": null
+    },
+    {
+      "id": 2662601,
+      "label": "PL 6149/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre a produção e a divulgação de dados sobre profissionais do magistério contratados por tempo determinado na educação básica pública e sobre a continuidade desses contratos durante o recesso e as férias escolares.",
+      "presentedAt": "2026-12-07T16:59",
+      "status": {
+        "dataHora": "2026-12-07T16:59",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6149/2026 (Projeto de Lei), pela Deputada Dandara (PT/MG -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre a produção e a divulgação de dados sobre profissionais do magistério contratados por tempo determinado na educação básica pública e sobre a continuidade desses contratos durante o recesso e as férias escolares. \"."
+      },
+      "authors": [
+        {
+          "name": "Dandara",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662601",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662601",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211267",
+      "votes": [],
+      "sourceHash": "9095792364ff46d74f852f898f24e0cbdfe28d551411258e4f17e1d0bdc468de",
+      "summary": null
+    },
     {
       "id": 2662401,
       "label": "PL 6131/2026",
@@ -158,7 +366,7 @@
       "presentedAt": "2026-12-04T10:06",
       "status": {
         "dataHora": "2026-12-04T10:06",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6119/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri\"."
@@ -185,7 +393,7 @@
       "presentedAt": "2026-12-04T10:04",
       "status": {
         "dataHora": "2026-12-04T10:04",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6118/2026 (Projeto de Lei), pelo Deputado Capitão Augusto (PL/SP), que \"Institui normas gerais de integração operacional, delimitação de competências, controle interno e externo, corregedorias, ouvidorias, padronização tecnológica, auditoria, transparência e fiscalização das Polícias Municipais, no âmbito do Sistema Único de Segurança Pública – Susp, e dá outras providências\"."
@@ -212,7 +420,7 @@
       "presentedAt": "2026-12-04T10:03",
       "status": {
         "dataHora": "2026-12-04T10:03",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6117/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais\"."
@@ -239,7 +447,7 @@
       "presentedAt": "2026-12-04T10:01",
       "status": {
         "dataHora": "2026-12-04T10:01",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6116/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher\"."
@@ -266,7 +474,7 @@
       "presentedAt": "2026-12-04T09:57",
       "status": {
         "dataHora": "2026-12-04T09:57",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6115/2026 (Projeto de Lei), pelo Deputado Capitão Augusto (PL/SP), que \"Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências\"."
@@ -293,7 +501,7 @@
       "presentedAt": "2026-12-04T09:12",
       "status": {
         "dataHora": "2026-12-04T10:51",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação da MSC n. 920/2026 (Mensagem), pelo Poder Executivo, que \"Submete à deliberação do Congresso Nacional o texto do projeto de lei que 'Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei ti2 14.133, de 19 de abril de 2021.'\"."
@@ -320,7 +528,7 @@
       "presentedAt": "2026-12-02T20:26",
       "status": {
         "dataHora": "2026-12-02T20:26",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6082/2026 (Projeto de Lei), pela Deputada Duda Salabert (PSOL/MG -Fdr PSOL-REDE), que \"Altera a Lei nº 14.850, de 2 de maio de 2024, que institui a Política Nacional de Qualidade do Ar, para dispor sobre o conteúdo mínimo do Plano para Episódios Críticos de Poluição do Ar e instituir o Protocolo Nacional de Resposta à Fumaça, e a Lei nº 11.947, de 16 de junho de 2009, para assegurar a alimentação escolar durante a suspensão de aulas em razão de episódio crítico de poluição do ar\"."
@@ -360,7 +568,7 @@
       "presentedAt": "2026-12-02T19:04",
       "status": {
         "dataHora": "2026-12-02T19:04",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6077/2026 (Projeto de Lei), pelo Deputado Acácio Favacho (MDB/AP), que \"Dispõe sobre a concessão de isenção do Imposto sobre Produtos Industrializados (IPI) e do Imposto sobre Operações Financeiras (IOF) na aquisição e no financiamento de veículos automotores destinados ao exercício das atribuições profissionais dos Oficiais de Justiça, e dá outras providências\"."
@@ -406,7 +614,7 @@
       "presentedAt": "2026-12-02T19:01",
       "status": {
         "dataHora": "2026-12-02T19:01",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6076/2026 (Projeto de Lei), pelo Deputado Luiz Philippe de Orleans e Bragança (PL/SP), que \"Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências\"."
@@ -440,7 +648,7 @@
       "presentedAt": "2026-12-02T18:54",
       "status": {
         "dataHora": "2026-12-02T18:54",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6075/2026 (Projeto de Lei), pelo Deputado Adriano do Baldy (PP/GO), que \"Altera a Lei nº 9.956, de 12 de janeiro de 2000, para autorizar, em caráter facultativo e sob condições de segurança, acessibilidade e proteção ao consumidor e ao trabalhador, o funcionamento de bombas de autosserviço aos sábados, domingos e feriados nacionais, dispensada a presença de frentista nesses períodos\"."
@@ -486,7 +694,7 @@
       "presentedAt": "2026-12-02T18:48",
       "status": {
         "dataHora": "2026-12-02T18:48",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6073/2026 (Projeto de Lei), pelo Deputado Giovani Cherini (PL/RS), que \"Institui o Comitê Nacional de Investigação Técnico-Científica sobre Tecnologias de Modificação Ambiental, estabelece diretrizes para a investigação de seus efeitos e dá outras providências\"."
@@ -526,7 +734,7 @@
       "presentedAt": "2026-12-02T18:40",
       "status": {
         "dataHora": "2026-12-02T18:40",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6072/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação\"."
@@ -578,7 +786,7 @@
       "presentedAt": "2026-12-01T17:47",
       "status": {
         "dataHora": "2026-12-01T17:47",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6045/2026 (Projeto de Lei), pelo Deputado Pedro Lucas Fernandes (UNIÃO/MA), que \"Altera a Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência) para estabelecer aos provedores de redes sociais e de mensageria instantânea que operem no País a obrigatoriedade de disponibilização de recurso acessível de audiodescrição em conteúdos visuais\"."
@@ -618,7 +826,7 @@
       "presentedAt": "2026-12-01T17:39",
       "status": {
         "dataHora": "2026-12-01T17:39",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6044/2026 (Projeto de Lei), pelo Deputado Marcos Tavares (PDT/RJ), que \"Institui a Lei Acompanhante Livre, assegura a autonomia do paciente e o caráter não compulsório do acompanhamento durante a internação hospitalar ou a permanência em observação, veda o condicionamento da assistência à presença de acompanhante e a transferência indevida de responsabilidades assistenciais a familiares ou cuidadores, e estabelece medidas de proteção, continuidade do cuidado e responsabilização dos estabelecimentos de saúde\"."
@@ -658,7 +866,7 @@
       "presentedAt": "2026-12-01T17:39",
       "status": {
         "dataHora": "2026-12-01T17:39",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6043/2026 (Projeto de Lei), pelo Deputado Marcos Tavares (PDT/RJ), que \"Institui a Lei Infância sem Dívida, estabelece mecanismos de proteção patrimonial e financeira de crianças e adolescentes contra a utilização fraudulenta ou abusiva de seus dados pessoais em operações de crédito e contratações financeiras, dispõe sobre a prevenção de fraudes, a suspensão de cobranças indevidas, a regularização cadastral e a responsabilização dos fornecedores, e dá outras providências\"."
@@ -698,7 +906,7 @@
       "presentedAt": "2026-12-01T17:32",
       "status": {
         "dataHora": "2026-12-01T17:32",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6042/2026 (Projeto de Lei), pelos Deputados Eduardo da Fonte (PP/PE) e Lula da Fonte PP        , que \"Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual\"."
@@ -742,7 +950,7 @@
       "presentedAt": "2026-12-01T17:16",
       "status": {
         "dataHora": "2026-12-01T17:16",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6041/2026 (Projeto de Lei), pelo Deputado Cabo Gilberto Silva (PL/PB), que \"Dispõe sobre o transporte de autoridades em aeronaves do Comando da Aeronáutica, estabelece vedações, regras de transparência e o dever de ressarcimento ao erário\"."
@@ -788,7 +996,7 @@
       "presentedAt": "2026-12-01T16:58",
       "status": {
         "dataHora": "2026-12-01T16:58",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6040/2026 (Projeto de Lei), pela Deputada Silvye Alves (UNIÃO/GO), que \"Modifica a Lei nº 15.392, de 16 de abril de 2026, para dispor sobre a viagem internacional, o deslocamento e a mudança de domicílio do animal de estimação sob custódia compartilhada\"."
@@ -828,7 +1036,7 @@
       "presentedAt": "2026-11-30T16:06",
       "status": {
         "dataHora": "2026-11-30T16:06",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6024/2026 (Projeto de Lei), pela Deputada Clarissa Tércio (PP/PE), que \"Altera o Código de Trânsito Brasileiro para prever plano de saída segura em eventos com impacto viário relevante e estabelecer critério de prioridade para a fiscalização de alcoolemia\"."
@@ -902,7 +1110,7 @@
       "presentedAt": "2026-11-30T15:08",
       "status": {
         "dataHora": "2026-11-30T15:08",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6022/2026 (Projeto de Lei), pelo Deputado Cezinha de Madureira (PL/SP), que \"Altera a Lei nº 12.007, de 29 de julho de 2009, para assegurar aos consumidores de serviços públicos ou privados, inclusive de abastecimento de água, esgotamento sanitário, distribuição de energia elétrica e serviços de valor adicionado, o acesso eletrônico a comprovantes individualizados de quitação de faturas\"."
@@ -942,7 +1150,7 @@
       "presentedAt": "2026-11-30T15:08",
       "status": {
         "dataHora": "2026-11-30T15:08",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6021/2026 (Projeto de Lei), pelo Deputado Cezinha de Madureira (PL/SP), que \"Altera a Lei nº 10.703, de 18 de julho de 2003, para tornar obrigatória a verificação biométrica por reconhecimento facial na identificação dos titulares de linhas de telefonia móvel pré-paga\"."
@@ -1022,7 +1230,7 @@
       "presentedAt": "2026-11-30T12:03",
       "status": {
         "dataHora": "2026-11-30T12:03",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6019/2026 (Projeto de Lei), pela Deputada Ana Paula Lima (PT/SC -Fdr PT-PCdoB-PV), que \"Altera as Leis nº 8.213, de 24 de julho de 1991, e nº 8.742, de 7 de dezembro de 1993, para estabelecer a obrigatoriedade de comunicação prévia aos beneficiários convocados para a realização de perícia médica ou avaliação periódica, bem como para disciplinar os procedimentos de bloqueio e suspensão dos benefícios em caso de não atendimento à convocação\"."
@@ -2843,11 +3051,11 @@
       "ementa": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da\nrede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19.",
       "presentedAt": "2026-11-19T16:05",
       "status": {
-        "dataHora": "2026-12-02T13:55",
+        "dataHora": "2026-12-07T09:16",
         "descricaoSituacao": "Pronta para Pauta",
-        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "descricaoTramitacao": "Designação de Relator(a)",
         "siglaOrgao": "PLEN",
-        "despacho": "Aprovado o requerimento nº 4607/2026, Da Sra. Soraya Santos, que solicita urgência (art. 155) para o PL 5756/2026."
+        "despacho": "Designado Relator, Dep. Mendonça Filho (PL-PE)."
       },
       "authors": [
         {
@@ -3664,11 +3872,11 @@
       "ementa": "Altera a Lei n° 14.238, de 19 de dezembro de 2021, o Estatuto da Pessoa com Câncer, para instituir a Carteira Nacional Digital de Identificação da Pessoa com Câncer, expedida gratuitamente pela direção única, no âmbito da União, do Sistema Único de Saúde, e integrada às plataformas digitais oficiais do Poder Público.",
       "presentedAt": "2026-11-17T12:51",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T09:06",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CSAUDE",
+        "despacho": "Recebimento pelo(a) CSAUDE."
       },
       "authors": [
         {
@@ -3704,11 +3912,11 @@
       "ementa": "Denomina “Rodovia Marconi Malagoli” trecho da rodovia BR-365 em toda sua extensão no estado de Minas Gerais, entre o município de Montes Claros (MG) e a divisa com Goiás.",
       "presentedAt": "2026-11-17T11:24",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T08:53",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CVT",
+        "despacho": "Recebimento pelo(a) CVT."
       },
       "authors": [
         {
@@ -3738,11 +3946,11 @@
       "ementa": "Institui o Programa Ótica SUS, no âmbito do Sistema Único de Saúde, para ampliar o acesso da população a meios de correção visual mediante credenciamento de estabelecimentos ópticos e cofinanciamento público.",
       "presentedAt": "2026-11-17T11:08",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T09:06",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CSAUDE",
+        "despacho": "Recebimento pelo(a) CSAUDE."
       },
       "authors": [
         {
@@ -3778,11 +3986,11 @@
       "ementa": "Institui o cruzamento obrigatório e periódico de dados do Censo Escolar com as folhas de pagamento dos entes federados e com os pagamentos efetuados com recursos do Fundeb, e dispõe sobre a exclusão de estudantes do Censo Escolar, para coibir fraudes e o desvio de recursos da educação.",
       "presentedAt": "2026-11-17T10:43",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T15:16",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CE",
+        "despacho": "Recebimento pelo(a) CE."
       },
       "authors": [
         {
@@ -3818,11 +4026,11 @@
       "ementa": "Estabelece normas gerais de vistoria elétrica e de prevenção e combate a incêndio em escolas públicas de educação básica e condiciona o repasse de recursos federais para obras e reformas escolares à sua comprovação.",
       "presentedAt": "2026-11-17T10:41",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T15:16",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CE",
+        "despacho": "Recebimento pelo(a) CE."
       },
       "authors": [
         {
@@ -3950,11 +4158,11 @@
       "ementa": "Estabelece diretrizes mínimas de segurança cibernética para as contas bancárias e os sistemas de pagamento que movimentam recursos do Sistema Único de Saúde.",
       "presentedAt": "2026-11-16T14:28",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T09:06",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CSAUDE",
+        "despacho": "Recebimento pelo(a) CSAUDE."
       },
       "authors": [
         {
@@ -4068,11 +4276,11 @@
       "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 – Estatuto da Cidade, para incluir a promoção da segurança alimentar e nutricional entre as diretrizes gerais da política urbana",
       "presentedAt": "2026-11-16T12:06",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T10:20",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CDU",
+        "despacho": "Recebimento pelo(a) CDU."
       },
       "authors": [
         {
@@ -4908,11 +5116,11 @@
       "ementa": "Dispõe sobre a incidência do Imposto de Renda Retido na Fonte sobre os rendimentos de títulos e valores mobiliários.",
       "presentedAt": "2026-11-13T18:29",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T08:07",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CAPADR",
+        "despacho": "Recebimento pelo(a) CAPADR."
       },
       "authors": [
         {
@@ -5771,11 +5979,11 @@
       "ementa": "Altera a Lei n° 6.392, de 7 de julho de 1981, para incentivar a contratação de seguros contra acidentes pessoais e de responsabilidade civil, pela instituição de saúde formadora, em benefício de seus médicos residentes, bem como reajustes periódicos da bolsa concedida a esses profissionais, observadas a recomposição e a preservação de seu poder aquisitivo, segundo índices elaborados pelos órgãos técnicos competentes.",
       "presentedAt": "2026-11-13T12:26",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T09:06",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CSAUDE",
+        "despacho": "Recebimento pelo(a) CSAUDE."
       },
       "authors": [
         {
@@ -5811,11 +6019,11 @@
       "ementa": "Dispõe sobre a responsabilização penal e civil por crimes contra o patrimônio praticados entre familiares, revoga imunidades penais, estabelece medidas de reparação patrimonial e altera o Código Civil para prever novas hipóteses de indignidade sucessória e deserdação.",
       "presentedAt": "2026-11-13T11:51",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T07:52",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CPASF",
+        "despacho": "Recebimento pelo(a) CPASF."
       },
       "authors": [
         {
@@ -5852,7 +6060,7 @@
       "presentedAt": "2026-11-13T11:30",
       "status": {
         "dataHora": "2026-12-01T14:49",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Encaminhamento",
         "descricaoTramitacao": "Distribuição",
         "siglaOrgao": "MESA",
         "despacho": "À Comissão deConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD)."
@@ -5932,7 +6140,7 @@
       "presentedAt": "2026-11-12T12:48",
       "status": {
         "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Encaminhamento",
         "descricaoTramitacao": "Distribuição",
         "siglaOrgao": "MESA",
         "despacho": "Às Comissões deDefesa dos Direitos das Pessoas com Deficiência;Defesa dos Direitos da Pessoa Idosa eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
@@ -6018,7 +6226,7 @@
       "presentedAt": "2026-11-12T12:07",
       "status": {
         "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Encaminhamento",
         "descricaoTramitacao": "Distribuição",
         "siglaOrgao": "MESA",
         "despacho": "Às Comissões deDefesa do Consumidor;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
@@ -6058,7 +6266,7 @@
       "presentedAt": "2026-11-12T12:07",
       "status": {
         "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Encaminhamento",
         "descricaoTramitacao": "Distribuição",
         "siglaOrgao": "MESA",
         "despacho": "Às Comissões deDefesa do Consumidor;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
@@ -6383,11 +6591,11 @@
       "ementa": "Dispõe sobre os recursos cabíveis contra as decisões judiciais que concedem, indeferem ou reveem as medidas protetivas de urgência previstas na Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha).",
       "presentedAt": "2026-11-06T22:56",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-07T12:15",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CMULHER",
+        "despacho": "Recebimento pelo(a) CMULHER."
       },
       "authors": [
         {
@@ -6423,11 +6631,11 @@
       "ementa": "Dispõe sobre o rastreamento precoce do diabetes mellitus tipo 1 e da doença celíaca na população pediátrica, no âmbito do Sistema Único de Saúde (SUS), e altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética.",
       "presentedAt": "2026-11-06T12:16",
       "status": {
-        "dataHora": "2026-12-01T14:49",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deSaúde;Previdência, Assistência Social, Infância, Adolescência e Família;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-07T00:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 08/12/2026."
       },
       "authors": [
         {
@@ -6589,11 +6797,11 @@
       "ementa": "Institui diretrizes nacionais para a prevenção e o combate à fabricação, à comercialização e ao uso de linhas cortantes em pipas e artefatos similares; estabelece medidas de fiscalização, educação e responsabilização administrativa; e dá outras providências.",
       "presentedAt": "2026-11-05T17:36",
       "status": {
-        "dataHora": "2026-12-03T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/12/2026."
+        "dataHora": "2026-12-07T13:57",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CICS",
+        "despacho": "Recebimento pelo(a) CICS."
       },
       "authors": [
         {
@@ -7265,11 +7473,11 @@
       "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00, para o fim que especifica.",
       "presentedAt": "2026-10-21T00:00",
       "status": {
-        "dataHora": "2026-11-18T00:00",
-        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
-        "descricaoTramitacao": "Expedição de Documento",
+        "dataHora": "2026-12-07T10:28",
+        "descricaoSituacao": "Transformado em Norma Jurídica",
+        "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
-        "despacho": "Remessa ao Senado Federal por meio do Of. nº 266/2026/SGM-P."
+        "despacho": "Apresentação do DOC n. 2069/2026 (Ofício do Congresso Nacional), pelo CN        , que \"Ofício CN nº 336/2026 promulgação de Medida Provisória\"."
       },
       "authors": [
         {
@@ -7993,11 +8201,11 @@
       "ementa": "Dispõe sobre o compartilhamento de infraestrutura física aérea de titularidade de prestadoras de serviços de distribuição de energia elétrica com prestadoras de serviços de telecomunicações, altera a Lei nº 9.427, de 26 de dezembro de 1996, a Lei nº 9.472, de 16 de julho de 1997, e a Lei nº 14.947, de 2 de agosto de 2024, e dá outras providências.",
       "presentedAt": "2026-04-16T18:00",
       "status": {
-        "dataHora": "2026-11-19T15:33",
-        "descricaoSituacao": "Aguardando Autógrafos na Mesa",
-        "descricaoTramitacao": "Apresentação de Proposição",
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Transformado em Norma Jurídica",
+        "descricaoTramitacao": "Transformação em Norma Jurídica",
         "siglaOrgao": "MESA",
-        "despacho": "Apresentação do DOC n. 1901/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1574/2026, que comunica remessa de Projeto de Lei à sanção. \"."
+        "despacho": "Transformado na Lei Ordinária 15570/2026. DOU 07/12/2026 PÁG 01 COL 01."
       },
       "authors": [
         {
@@ -9007,11 +9215,11 @@
       "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
       "presentedAt": "2024-10-15T21:21",
       "status": {
-        "dataHora": "2026-12-03T11:00",
-        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
-        "descricaoTramitacao": "Encaminhamento (Plenário)",
-        "siglaOrgao": "PLEN",
-        "despacho": "A matéria vai ao Senado Federal (PL 3.965-B/2024)."
+        "dataHora": "2026-12-03T00:00",
+        "descricaoSituacao": "Aguardando Autógrafos na Mesa",
+        "descricaoTramitacao": "Recebimento - Redação Final",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação da RDF n. 1 PLEN (Redação Final), pela Deputada Dandara (PT/MG -Fdr PT-PCdoB-PV)."
       },
       "authors": [
         {
@@ -11800,11 +12008,11 @@
       "ementa": "Estabelece que os pagamentos realizados pela Conta de Desenvolvimento Energético - CDE observem as provisões definidas na Lei Orçamentária Anual.",
       "presentedAt": "2021-11-12T11:48",
       "status": {
-        "dataHora": "2026-12-02T21:22",
-        "descricaoSituacao": "Pronta para Pauta",
-        "descricaoTramitacao": "Designação de Relator(a)",
-        "siglaOrgao": "PLEN",
-        "despacho": "Designado Relator, Dep. Rodrigo de Castro (UNIÃO-MG)."
+        "dataHora": "2026-12-07T11:16",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CCJC",
+        "despacho": "Recebimento pelo(a) CCJC."
       },
       "authors": [
         {
@@ -12154,11 +12362,11 @@
       "ementa": "Institui no calendário nacional o \"Dia Nacional do Autocuidado\".",
       "presentedAt": "2019-05-22T19:59",
       "status": {
-        "dataHora": "2026-11-18T16:04",
-        "descricaoSituacao": "Aguardando Sanção",
-        "descricaoTramitacao": "Apresentação de Proposição",
+        "dataHora": "2026-12-04T00:00",
+        "descricaoSituacao": "Transformado em Norma Jurídica",
+        "descricaoTramitacao": "Transformação em Norma Jurídica",
         "siglaOrgao": "MESA",
-        "despacho": "Remessa do Ofício nº 817/2026/PS-GSE ao Senado Federal, comunicando envio à sanção."
+        "despacho": "Transformado na Lei Ordinária 15571/2026. DOU 07/12/2026 PÁG 03 COL 01."
       },
       "authors": [
         {

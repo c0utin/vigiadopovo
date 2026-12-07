@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Nikolas Ferreira",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660488/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-07T22:58:42.195Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660488/autores"
+}

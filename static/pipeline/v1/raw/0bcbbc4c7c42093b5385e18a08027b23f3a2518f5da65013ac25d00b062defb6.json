@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 67,
+        "relevancia": 0,
+        "tema": "Direito e Defesa do Consumidor"
+      },
+      {
+        "codTema": 54,
+        "relevancia": 0,
+        "tema": "Energia, Recursos Hídricos e Minerais"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-07T23:02:01.178Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/temas"
+}
