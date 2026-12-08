@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-16T14:28",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Estabelece diretrizes mínimas de segurança cibernética para as contas bancárias e os sistemas de pagamento que movimentam recursos do Sistema Único de Saúde.",
+      "ementaDetalhada": null,
+      "id": 2654169,
+      "justificativa": null,
+      "keywords": "garantia; Segurança cibernética; Conta bancária; Sistema de Pagamentos Brasileiro (SBP); Movimentação financeira; Recursos públicos; Sistema Único de Saúde (SUS); Incidente de segurança; Fraude bancária",
+      "numero": 5863,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 907,
+        "codTipoTramitacao": "500",
+        "dataHora": "2026-12-07T09:06",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "despacho": "Recebimento pelo(a) CSAUDE.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 13,
+        "siglaOrgao": "CSAUDE",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2014",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654169",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654169/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196498",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654169",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-08T21:28:48.972Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654169"
+}

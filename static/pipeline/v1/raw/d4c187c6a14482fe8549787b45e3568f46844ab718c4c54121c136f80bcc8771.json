@@ -1,0 +1,197 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 0,
+      "data": "2026-12-04",
+      "dataHoraRegistro": "2026-12-04T11:22:50",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Rejeitado o Requerimento.",
+      "efeitosRegistrados": [],
+      "id": "2458742-128",
+      "idEvento": 85651,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-04T09:41",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PEC 34/2024 Turno 1",
+          "id": 2662206,
+          "numero": 12,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662206"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-04T09:41",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PEC 34/2024 Turno 1",
+          "id": 2662207,
+          "numero": 13,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662207"
+        },
+        {
+          "ano": 0,
+          "codTipo": 197,
+          "dataApresentacao": "2026-12-04T00:00",
+          "ementa": "Redação Final ao PEC 34/2024",
+          "id": 2662909,
+          "numero": 1,
+          "siglaTipo": "RDF",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662909"
+        },
+        {
+          "ano": 0,
+          "codTipo": 329,
+          "dataApresentacao": "2026-12-03T19:12",
+          "ementa": "Requerimento de Adiamento da Discussão - PEC 34/2024 Turno 1",
+          "id": 2662196,
+          "numero": 8,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662196"
+        },
+        {
+          "ano": 0,
+          "codTipo": 336,
+          "dataApresentacao": "2026-12-03T19:12",
+          "ementa": "Requerimento de Adiamento da Votação - PEC 34/2024 Turno 1",
+          "id": 2662197,
+          "numero": 9,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662197"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1040,
+          "dataApresentacao": "2026-12-03T19:12",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão - PEC 34/2024 Turno 1",
+          "id": 2662198,
+          "numero": 10,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662198"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1042,
+          "dataApresentacao": "2026-12-03T19:12",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Votação - PEC 34/2024 Turno 1",
+          "id": 2662199,
+          "numero": 11,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662199"
+        },
+        {
+          "ano": 0,
+          "codTipo": 892,
+          "dataApresentacao": "2026-12-03T17:24",
+          "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PEC 34/2024 Turno 1",
+          "id": 2662142,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662142"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1041,
+          "dataApresentacao": "2026-12-03T17:24",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PEC 34/2024 Turno 1",
+          "id": 2662143,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662143"
+        },
+        {
+          "ano": 0,
+          "codTipo": 467,
+          "dataApresentacao": "2026-12-03T17:24",
+          "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PEC 34/2024 Turno 1",
+          "id": 2662144,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662144"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1043,
+          "dataApresentacao": "2026-12-03T17:24",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PEC 34/2024 Turno 1",
+          "id": 2662145,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662145"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-03T17:24",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PEC 34/2024 Turno 1",
+          "id": 2662146,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662146"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-03T17:24",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PEC 34/2024 Turno 1",
+          "id": 2662147,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662147"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2026-12-03T17:24",
+          "ementa": "Requerimento de Votação Nominal - PEC 34/2024 Turno 1",
+          "id": 2662148,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662148"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 323,
+          "dataApresentacao": "2026-12-02T20:42",
+          "ementa": "REQUERIMENTO DE QUEBRA DE INTERSTÍCIO DA PEC 34/2024, QUE Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+          "id": 2661740,
+          "numero": 4611,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661740"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 136,
+          "dataApresentacao": "2024-09-19T13:19",
+          "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+          "id": 2458742,
+          "numero": 34,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": null,
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-128",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-128",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-08T21:26:39.074Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-128"
+}

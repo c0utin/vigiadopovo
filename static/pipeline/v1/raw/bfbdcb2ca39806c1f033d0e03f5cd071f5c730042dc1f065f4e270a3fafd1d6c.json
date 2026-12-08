@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-04T16:19",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício).",
+      "ementaDetalhada": null,
+      "id": 2662379,
+      "justificativa": null,
+      "keywords": "Medida de segurança; Paciente; Pediatria; unidade de saúde; Serviços de saúde; Assistência psicossocial; pais; responsável legal; Criança; adolescente; Paciente grave; Falecimento",
+      "numero": 2107,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-04T16:19",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 2107/2026 (Projeto de Lei), pelo Senado Federal, que \"Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício)\".",
+        "regime": ".",
+        "sequencia": 2,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210773",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-08T21:26:52.607Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662379"
+}

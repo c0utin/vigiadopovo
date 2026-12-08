@@ -1,7 +1,169 @@
 {
-  "collectedAt": "2026-12-07T22:58:10.824Z",
+  "collectedAt": "2026-12-08T21:26:33.781Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2663053,
+      "label": "PL 6196/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar.",
+      "presentedAt": "2026-12-08T17:30",
+      "status": {
+        "dataHora": "2026-12-08T17:30",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6196/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar\"."
+      },
+      "authors": [
+        {
+          "name": "Saullo Vianna",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663053",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663053",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3212012",
+      "votes": [],
+      "sourceHash": "b7db7a5e51b12d97ad3dfb69ccee20a54d9ba2c48622e582c18a3e6bc3975f54",
+      "summary": null
+    },
+    {
+      "id": 2663051,
+      "label": "PL 6195/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Programa Nacional de Apoio ao Estudante com Deficiência nas instituições públicas de ensino, em todos os níveis e modalidades educacionais.",
+      "presentedAt": "2026-12-08T17:28",
+      "status": {
+        "dataHora": "2026-12-08T17:28",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6195/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Institui o Programa Nacional de Apoio ao Estudante com Deficiência nas instituições públicas de ensino, em todos os níveis e modalidades educacionais\"."
+      },
+      "authors": [
+        {
+          "name": "Saullo Vianna",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663051",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663051",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3212010",
+      "votes": [],
+      "sourceHash": "ae4415ecd3f87c5efdd8884ac05290395ea24e84ab1d1bae6e3f20d7c2ae532b",
+      "summary": null
+    },
+    {
+      "id": 2663048,
+      "label": "PL 6194/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 9.394/1996 para incluir a educação inclusiva na formação docente",
+      "presentedAt": "2026-12-08T17:27",
+      "status": {
+        "dataHora": "2026-12-08T17:27",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6194/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Altera a Lei nº 9.394/1996 para incluir a educação inclusiva na formação docente\"."
+      },
+      "authors": [
+        {
+          "name": "Saullo Vianna",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663048",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663048",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3212004",
+      "votes": [],
+      "sourceHash": "9d13cf187dbed4a0e28c2605f9595b8af11520bc737ae779c8d872a094a21a8c",
+      "summary": null
+    },
+    {
+      "id": 2663044,
+      "label": "PL 6193/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Plano de Acessibilidade Escolar nas instituições de educação básica.",
+      "presentedAt": "2026-12-08T17:24",
+      "status": {
+        "dataHora": "2026-12-08T17:24",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6193/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Institui o Plano de Acessibilidade Escolar nas instituições de educação básica\"."
+      },
+      "authors": [
+        {
+          "name": "Saullo Vianna",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663044",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663044",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211995",
+      "votes": [],
+      "sourceHash": "576c399b9f27f6184d5519650c867b02e51b99e72f8546fbc2763f969bdcbefc",
+      "summary": null
+    },
+    {
+      "id": 2663041,
+      "label": "PL 6192/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Dispõe sobre o acesso de estudantes com deficiência a tecnologia assistiva e a materiais didáticos acessíveis.",
+      "presentedAt": "2026-12-08T17:21",
+      "status": {
+        "dataHora": "2026-12-08T17:21",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6192/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Dispõe sobre o acesso de estudantes com deficiência a tecnologia assistiva e a materiais didáticos acessíveis\"."
+      },
+      "authors": [
+        {
+          "name": "Saullo Vianna",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663041",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211992",
+      "votes": [],
+      "sourceHash": "3e24b28b709bb318d00b7f9eea2c1b93332e746eefa4f27c1faf03221557c662",
+      "summary": null
+    },
+    {
+      "id": 2663038,
+      "label": "PL 6191/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 10.880/2004 para assegurar transporte escolar acessível.",
+      "presentedAt": "2026-12-08T17:19",
+      "status": {
+        "dataHora": "2026-12-08T17:19",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6191/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Altera a Lei nº 10.880/2004 para assegurar transporte escolar acessível\"."
+      },
+      "authors": [
+        {
+          "name": "Saullo Vianna",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663038",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663038",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211988",
+      "votes": [],
+      "sourceHash": "d9ce4137fa0064891959b8d5b737742ed4767eddd440b92cddb84113fc08a6c2",
+      "summary": null
+    },
     {
       "id": 2662627,
       "label": "PL 6154/2026",
@@ -229,7 +391,26 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401/temas",
+          "relevance": 0
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662401",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210855",
@@ -485,7 +666,20 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227/temas",
+          "relevance": 0
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662227",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210415",
@@ -568,7 +762,7 @@
       "presentedAt": "2026-12-02T19:04",
       "status": {
         "dataHora": "2026-12-02T19:04",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6077/2026 (Projeto de Lei), pelo Deputado Acácio Favacho (MDB/AP), que \"Dispõe sobre a concessão de isenção do Imposto sobre Produtos Industrializados (IPI) e do Imposto sobre Operações Financeiras (IOF) na aquisição e no financiamento de veículos automotores destinados ao exercício das atribuições profissionais dos Oficiais de Justiça, e dá outras providências\"."
@@ -614,7 +808,7 @@
       "presentedAt": "2026-12-02T19:01",
       "status": {
         "dataHora": "2026-12-02T19:01",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6076/2026 (Projeto de Lei), pelo Deputado Luiz Philippe de Orleans e Bragança (PL/SP), que \"Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências\"."
@@ -734,7 +928,7 @@
       "presentedAt": "2026-12-02T18:40",
       "status": {
         "dataHora": "2026-12-02T18:40",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6072/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação\"."
@@ -950,7 +1144,7 @@
       "presentedAt": "2026-12-01T17:16",
       "status": {
         "dataHora": "2026-12-01T17:16",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6041/2026 (Projeto de Lei), pelo Deputado Cabo Gilberto Silva (PL/PB), que \"Dispõe sobre o transporte de autoridades em aeronaves do Comando da Aeronáutica, estabelece vedações, regras de transparência e o dever de ressarcimento ao erário\"."
@@ -1344,7 +1538,7 @@
       "presentedAt": "2026-11-27T16:27",
       "status": {
         "dataHora": "2026-11-27T16:27",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6004/2026 (Projeto de Lei), pela Deputada Dandara (PT/MG -Fdr PT-PCdoB-PV), que \"Institui a Política Nacional Juventude Negra Viva, de enfrentamento à violência contra a juventude negra e de promoção de seus direitos. \"."
@@ -1384,7 +1578,7 @@
       "presentedAt": "2026-11-27T16:22",
       "status": {
         "dataHora": "2026-11-27T16:22",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6003/2026 (Projeto de Lei), pela Deputada Dandara (PT/MG -Fdr PT-PCdoB-PV), que \"Institui a Década Nacional das Populações Negra e Indígena. \"."
@@ -1424,7 +1618,7 @@
       "presentedAt": "2026-11-27T16:19",
       "status": {
         "dataHora": "2026-11-27T16:19",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6002/2026 (Projeto de Lei), pela Deputada Dandara (PT/MG -Fdr PT-PCdoB-PV), que \"Dispõe sobre normas gerais de proteção ao toque ritual dos povos e comunidades tradicionais de matriz africana e às manifestações culturais afro-brasileiras de percussão, e estabelece garantias na atuação do poder público. \"."
@@ -1470,7 +1664,7 @@
       "presentedAt": "2026-11-27T16:00",
       "status": {
         "dataHora": "2026-11-27T16:00",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6001/2026 (Projeto de Lei), pela Deputada Dandara (PT/MG -Fdr PT-PCdoB-PV), que \"Institui o Inventário Nacional dos Lugares de Memória da Escravidão e da Resistência Negra e Indígena. \"."
@@ -1550,7 +1744,7 @@
       "presentedAt": "2026-11-27T12:16",
       "status": {
         "dataHora": "2026-11-27T12:16",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5997/2026 (Projeto de Lei), pelo Deputado Silas Câmara (REPUBLIC/AM), que \"Dispõe sobre a proibição da divulgação, compartilhamento e impulsionamento de imagens e vídeos que exponham vítimas de violência física nas redes sociais e plataformas digitais, e estabelece medidas de proteção à dignidade humana\"."
@@ -1642,7 +1836,7 @@
       "presentedAt": "2026-11-27T11:02",
       "status": {
         "dataHora": "2026-11-27T11:02",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5995/2026 (Projeto de Lei), pelos Deputado João Daniel (PT/SE -Fdr PT-PCdoB-PV) e outros, que \"Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos Internacionais e dá outras providências\"."
@@ -1816,7 +2010,7 @@
       "presentedAt": "2026-11-27T10:32",
       "status": {
         "dataHora": "2026-11-27T10:32",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5994/2026 (Projeto de Lei), pelo Deputado Capitão Alden (PL/BA), que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 — Código de Processo Penal, e a Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil, para disciplinar o emprego de dispositivos defensivos na proteção da propriedade privada, estabelecer presunção relativa de finalidade defensiva em caso de invasão ilícita, assegurar proteção jurídica ao proprietário, possuidor ou morador, disciplinar a utilização de registros audiovisuais como meio de prova e estabelecer regras para a reparação dos danos causados pelo invasor\"."
@@ -1862,7 +2056,7 @@
       "presentedAt": "2026-11-27T09:38",
       "status": {
         "dataHora": "2026-11-27T09:38",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5993/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 14.133, de 1º de abril de 2021, para condicionar a contratação direta de material didático à demonstração de não sobreposição ao Programa Nacional do Livro e do Material Didático, à publicidade do termo de referência e ao controle dos tribunais de contas\"."
@@ -1902,7 +2096,7 @@
       "presentedAt": "2026-11-26T11:02",
       "status": {
         "dataHora": "2026-11-26T11:02",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5991/2026 (Projeto de Lei), pelo Deputado Ricardo Ayres (REPUBLIC/TO), que \"Dispõe sobre medidas obrigatórias para o inventário, a preservação física e digital, a digitalização, a recuperação, o controle de qualidade, a indexação, a integração eletrônica e a pesquisa histórica dos acervos de guarda permanente do Registro Civil das Pessoas Naturais anteriores à vigência da Lei nº 6.015, de 31 de dezembro de 1973; institui o Programa Nacional de Preservação dos Acervos Históricos do Registro Civil das Pessoas Naturais; altera as Leis nº 6.015, de 31 de dezembro de 1973, nº 8.935, de 18 de novembro de 1994, nº 11.977, de 7 de julho de 2009, e nº 14.382, de 27 de junho de 2022; e dá outras providências\"."
@@ -1936,7 +2130,7 @@
       "presentedAt": "2026-11-26T08:26",
       "status": {
         "dataHora": "2026-11-26T08:26",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5988/2026 (Projeto de Lei), pelo Deputado Arlindo Chinaglia (PT/SP -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para assegurar aos usuários de redes sociais e plataformas digitais o direito de escolher a manutenção dos algoritmos utilizados pelas referidas redes e plataformas, e dá outras providências\"."
@@ -2050,7 +2244,7 @@
       "presentedAt": "2026-11-25T18:54",
       "status": {
         "dataHora": "2026-11-25T18:54",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5984/2026 (Projeto de Lei), pelo Deputado Cabo Gilberto Silva (PL/PB), que \"Altera a Lei nº 12.379, de 6 de janeiro de 2011, que dispõe sobre o Sistema Nacional de Viação – SNV, para estabelecer critérios técnicos objetivos de classificação prioritária de trechos rodoviários federais para fins de elaboração de estudos de viabilidade, pavimentação, duplicação e adequação de capacidade\"."
@@ -2084,7 +2278,7 @@
       "presentedAt": "2026-11-25T18:32",
       "status": {
         "dataHora": "2026-11-25T18:32",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5983/2026 (Projeto de Lei), pelo Deputado Bruno Ganem (PODE/SP), que \"Altera a Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência), para dispor sobre a garantia de permanência do trabalhador com deficiência na função, mediante adaptações razoáveis permanentes, e dá outras providências\"."
@@ -2170,7 +2364,7 @@
       "presentedAt": "2026-11-25T17:52",
       "status": {
         "dataHora": "2026-11-25T17:52",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5980/2026 (Projeto de Lei), pela Deputada Silvye Alves (UNIÃO/GO), que \"Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), e a Lei nº 14.164, de 10 de junho de 2021, para garantir a efetividade do conteúdo de prevenção da violência contra a mulher no ensino fundamental. \"."
@@ -2250,7 +2444,7 @@
       "presentedAt": "2026-11-25T14:13",
       "status": {
         "dataHora": "2026-11-30T11:51",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Requerimento",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do REQ n. 4570/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Gilson Daniel (PODE/ES) e Rodrigo Gambale PODE      , que \"Requer a urgência para a apreciação do PL nº 5967/2026\"."
@@ -2772,7 +2966,7 @@
       "presentedAt": "2026-11-23T15:34",
       "status": {
         "dataHora": "2026-11-23T15:34",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5929/2026 (Projeto de Lei), pelo Deputado Fábio Teruel (MDB/SP), que \"Altera a Lei nº 8.069, de 13 de julho de 1990, para assegurar atenção integral à saúde de crianças e adolescentes com prejuízos decorrentes do uso problemático de dispositivos digitais\"."
@@ -2812,7 +3006,7 @@
       "presentedAt": "2026-11-23T15:26",
       "status": {
         "dataHora": "2026-11-23T15:26",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5928/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Institui normas de proteção do trabalhador frente a decisões automatizadas e à vigilância por sistemas de inteligência artificial nas relações de trabalho, disciplina a dispensa coletiva motivada por automação e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais)\"."
@@ -2852,7 +3046,7 @@
       "presentedAt": "2026-11-23T15:19",
       "status": {
         "dataHora": "2026-11-23T15:19",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5927/2026 (Projeto de Lei), pelo Deputado Lucas Redecker (PSD/RS), que \"Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para aumentar as penas dos crimes relacionados à pornografia infantil. \"."
@@ -2978,7 +3172,7 @@
       "presentedAt": "2026-11-19T16:43",
       "status": {
         "dataHora": "2026-11-19T16:43",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5916/2026 (Projeto de Lei), pela Deputada Silvye Alves (UNIÃO/GO), que \"Altera o parágrafo único do art. 1º da Lei nº 8.072, de 25 de julho de 1990, para considerar hediondo o homicídio praticado na direção de veículo automotor, quando praticado em concurso com a condução de veículo com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência (art. 306 do CTB) ou com a participação em corrida, disputa ou competição automobilística não autorizada (art. 308 do CTB), vedando fiança, anistia, graça e indulto e impondo cumprimento inicial da pena em regime fechado. \"."
@@ -3051,11 +3245,11 @@
       "ementa": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da\nrede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19.",
       "presentedAt": "2026-11-19T16:05",
       "status": {
-        "dataHora": "2026-12-07T09:16",
+        "dataHora": "2026-12-08T15:20",
         "descricaoSituacao": "Pronta para Pauta",
-        "descricaoTramitacao": "Designação de Relator(a)",
-        "siglaOrgao": "PLEN",
-        "despacho": "Designado Relator, Dep. Mendonça Filho (PL-PE)."
+        "descricaoTramitacao": "Recebimento - Relator(a)",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Mendonça Filho (PL/PE)."
       },
       "authors": [
         {
@@ -3565,7 +3759,7 @@
       "presentedAt": "2026-11-19T12:00",
       "status": {
         "dataHora": "2026-11-19T12:00",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5909/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 11.350, de 5 de outubro de 2006, para fixar em grau máximo o adicional de insalubridade dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, e assegurar o cálculo sobre o vencimento ou salário-base\"."
@@ -3605,7 +3799,7 @@
       "presentedAt": "2026-11-19T11:54",
       "status": {
         "dataHora": "2026-11-19T11:54",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5908/2026 (Projeto de Lei), pelo Deputado Pastor Sargento Isidório (AVANTE/BA), que \"Altera a Lei nº 5.700, de 1º de setembro de 1971, para incluir a expressão “Justiça Social” na inscrição da Bandeira Nacional. \"."
@@ -3839,7 +4033,7 @@
       "presentedAt": "2026-11-17T13:38",
       "status": {
         "dataHora": "2026-11-17T13:38",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5881/2026 (Projeto de Lei), pelo Deputado Beto Preto (PSD/PR), que \"Altera a Lei n° 11.664, de 29 de abril de 2008, para assegurar a oferta do teste molecular para detecção do papilomavírus humano (HPV) oncogênico no rastreamento do câncer do colo do útero no âmbito do Sistema Único de Saúde (SUS)\"."
@@ -3946,11 +4140,11 @@
       "ementa": "Institui o Programa Ótica SUS, no âmbito do Sistema Único de Saúde, para ampliar o acesso da população a meios de correção visual mediante credenciamento de estabelecimentos ópticos e cofinanciamento público.",
       "presentedAt": "2026-11-17T11:08",
       "status": {
-        "dataHora": "2026-12-07T09:06",
-        "descricaoSituacao": "Aguardando Designação de Relator(a)",
-        "descricaoTramitacao": "Recebimento",
+        "dataHora": "2026-12-09T00:00",
+        "descricaoSituacao": "Aguardando Parecer",
+        "descricaoTramitacao": "Abertura de Prazo",
         "siglaOrgao": "CSAUDE",
-        "despacho": "Recebimento pelo(a) CSAUDE."
+        "despacho": "Prazo para Emendas ao Projeto (5 sessões a partir de 10/12/2026)."
       },
       "authors": [
         {
@@ -4067,7 +4261,7 @@
       "presentedAt": "2026-11-16T14:33",
       "status": {
         "dataHora": "2026-11-16T14:33",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5865/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Dispõe sobre a rastreabilidade e a comercialização de cobre, fios e cabos elétricos por estabelecimentos de compra e venda de sucata e sobre a comunicação de furtos desses materiais pelas prestadoras de serviços públicos\"."
@@ -4113,7 +4307,7 @@
       "presentedAt": "2026-11-16T14:30",
       "status": {
         "dataHora": "2026-11-16T14:30",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5864/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Veda a criação e o uso comercial de réplicas de voz ou de imagem de pessoa natural geradas por inteligência artificial sem autorização expressa do titular e dispõe sobre os deveres dos provedores de aplicações de internet que disponibilizam modelos de geração de voz ou de imagem\"."
@@ -4199,7 +4393,7 @@
       "presentedAt": "2026-11-16T14:24",
       "status": {
         "dataHora": "2026-11-16T14:24",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5862/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Dispõe sobre a responsabilidade das instituições de pagamento por boletos fraudulentos emitidos por meio de suas plataformas e sobre os mecanismos de segurança para prevenir essa fraude\"."
@@ -4239,7 +4433,7 @@
       "presentedAt": "2026-11-16T13:57",
       "status": {
         "dataHora": "2026-12-01T15:12",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Notificações",
         "siglaOrgao": "MESA",
         "despacho": "Deferido o Requerimento n. 4482/2026."
@@ -4357,7 +4551,7 @@
       "presentedAt": "2026-11-13T18:36",
       "status": {
         "dataHora": "2026-11-13T18:36",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5856/2026 (Projeto de Lei), pelo Deputado Julio Cesar Ribeiro (REPUBLIC/DF), que \"Altera a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte), para estabelecer medidas de responsabilização disciplinar de atletas pela prática de violência contra a mulher\"."
@@ -4397,7 +4591,7 @@
       "presentedAt": "2026-11-13T18:29",
       "status": {
         "dataHora": "2026-11-13T18:29",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5855/2026 (Projeto de Lei), pelos Deputado Pedro Uczai (PT/SC -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei nº 9.249, de 26 de dezembro de 1995, para elevar a alíquota do Imposto de Renda Retido na Fonte incidente sobre os juros sobre o capital próprio.\"."
@@ -5906,7 +6100,7 @@
       "presentedAt": "2026-11-13T13:42",
       "status": {
         "dataHora": "2026-11-13T13:42",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5851/2026 (Projeto de Lei), pela Deputada Silvia Cristina (PP/RO), que \"Dispõe sobre a destinação de parcela da receita do Imposto Seletivo ao financiamento adicional de tratamentos de saúde no âmbito do Sistema Único de Saúde (SUS)\"."
@@ -6059,11 +6253,11 @@
       "ementa": "Acrescenta o art. 47-A à Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para destinar percentual mínimo do horário eleitoral gratuito no rádio e na televisão, nas eleições majoritárias, à apresentação de propostas, projetos e compromissos dos candidatos e partidos políticos.",
       "presentedAt": "2026-11-13T11:30",
       "status": {
-        "dataHora": "2026-12-01T14:49",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "À Comissão deConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD)."
+        "dataHora": "2026-12-08T00:00",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 09/12/2026."
       },
       "authors": [
         {
@@ -6100,7 +6294,7 @@
       "presentedAt": "2026-11-13T09:55",
       "status": {
         "dataHora": "2026-11-13T09:55",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5846/2026 (Projeto de Lei), pela Deputada Lídice da Mata (PSB/BA), que \"Institui o Símbolo da Criminologia Brasileira e estabelece disposições relativas à sua representação\"."
@@ -6139,11 +6333,11 @@
       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e a Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para tipificar a divulgação indevida da intimidade de pessoa idosa, com deficiência ou dependente de cuidados e agravar a punição dos crimes praticados com abuso de relação de cuidado ou confiança.",
       "presentedAt": "2026-11-12T12:48",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deDefesa dos Direitos das Pessoas com Deficiência;Defesa dos Direitos da Pessoa Idosa eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-08T00:00",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 09/12/2026."
       },
       "authors": [
         {
@@ -6225,11 +6419,11 @@
       "ementa": "Institui o Sistema Nacional de Acompanhamento de Operações de Financiamento Imobiliário (SNAFI) e estabelece mecanismos de transparência, rastreabilidade e fiscalização das operações de financiamento imobiliário.",
       "presentedAt": "2026-11-12T12:07",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deDefesa do Consumidor;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-08T00:00",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 09/12/2026."
       },
       "authors": [
         {
@@ -6265,11 +6459,11 @@
       "ementa": "Altera a Lei nº 9.514, de 20 de novembro de 1997, para estabelecer prazos e obrigações nas operações de financiamento imobiliário, disciplinar a cobrança de encargos, o fornecimento do termo de quitação e a atuação de intervenientes quitantes, e tornar obrigatória a notificação do devedor nas operações de cessão de crédito imobiliário.",
       "presentedAt": "2026-11-12T12:07",
       "status": {
-        "dataHora": "2026-12-01T14:48",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Distribuição",
-        "siglaOrgao": "MESA",
-        "despacho": "Às Comissões deDefesa do Consumidor;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
+        "dataHora": "2026-12-08T12:58",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CDC",
+        "despacho": "Recebimento pelo(a) CDC."
       },
       "authors": [
         {
@@ -6352,7 +6546,7 @@
       "presentedAt": "2026-11-12T11:41",
       "status": {
         "dataHora": "2026-11-12T11:41",
-        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5835/2026 (Projeto de Lei), pelo Deputado Aureo Ribeiro (SOLIDARI/RJ), que \"Altera a Lei no 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), e a Lei no 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para instituir o combate ao isolamento social e a promoção da conexão social como diretrizes do Sistema Único de Saúde e do desenvolvimento urbano, e dá outras providências\"."
@@ -6672,7 +6866,7 @@
       "presentedAt": "2026-11-06T11:49",
       "status": {
         "dataHora": "2026-11-06T11:49",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5787/2026 (Projeto de Lei), pelo Deputado Marcos Tavares (PDT/RJ), que \"Institui a Lei do Silêncio Inclusivo e da Proteção Sensorial Imediata, estabelece medidas protetivas de urgência e mecanismos de intervenção policial destinados à preservação do sossego, da saúde e da integridade física, psíquica e sensorial de pessoas com vulnerabilidade comprovada a estímulos sonoros, especialmente crianças e pessoas idosas, confere ao delegado de polícia competência para determinar medidas emergenciais de cessação de perturbações abusivas, prevê responsabilização pelo descumprimento de determinações protetivas e altera o Decreto-Lei nº 3.688, de 3 de outubro de 1941 (Lei das Contravenções Penais)\"."
@@ -6712,7 +6906,7 @@
       "presentedAt": "2026-11-06T11:10",
       "status": {
         "dataHora": "2026-11-06T11:10",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5786/2026 (Projeto de Lei), pela Deputada Clarissa Tércio (PP/PE), que \"Altera a Lei nº 12.594, de 18 de janeiro de 2012, para vedar a visita íntima a adolescente privado de liberdade no âmbito do Sistema Nacional de Atendimento Socioeducativo (Sinase), e revoga o art. 68 da mesma Lei\"."
@@ -7010,7 +7204,7 @@
       "presentedAt": "2026-11-05T10:36",
       "status": {
         "dataHora": "2026-11-05T10:36",
-        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 5776/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir diretrizes para a proteção de servidores do sistema penal e de segurança pública ameaçados em razão da função\"."
@@ -7768,11 +7962,11 @@
       "ementa": "Altera a Lei nº 15.473, de 22 de julho de 2026, que altera a Lei nº 9.818, de 23 de agosto de 1999, e a Lei nº 12.712, de 30 de agosto de 2012, para fortalecer e modernizar o sistema brasileiro de apoio oficial ao crédito à exportação.",
       "presentedAt": "2026-07-22T00:00",
       "status": {
-        "dataHora": "2026-11-19T15:18",
-        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
-        "descricaoTramitacao": "Apresentação de Proposição",
+        "dataHora": "2026-12-07T00:00",
+        "descricaoSituacao": "Transformado em Norma Jurídica",
+        "descricaoTramitacao": "Transformação em Norma Jurídica",
         "siglaOrgao": "MESA",
-        "despacho": "Apresentação do DOC n. 1896/2026 (Ofício do Congresso Nacional), pelo CN        , que \"Ofício SF nº 286/2026, que encaminha o projeto de Lei de Conversão à sanção\"."
+        "despacho": "Transformado na Lei Ordinária 15576/2026. DOU 08/12/2026 PÁG 02 COL 01."
       },
       "authors": [
         {
@@ -9215,11 +9409,11 @@
       "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
       "presentedAt": "2024-10-15T21:21",
       "status": {
-        "dataHora": "2026-12-03T00:00",
-        "descricaoSituacao": "Aguardando Autógrafos na Mesa",
-        "descricaoTramitacao": "Recebimento - Redação Final",
+        "dataHora": "2026-12-08T00:00",
+        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+        "descricaoTramitacao": "Expedição de Documento",
         "siglaOrgao": "MESA",
-        "despacho": "Apresentação da RDF n. 1 PLEN (Redação Final), pela Deputada Dandara (PT/MG -Fdr PT-PCdoB-PV)."
+        "despacho": "Remessa ao Senado Federal por meio do Of. nº 295/2026/SGM-P."
       },
       "authors": [
         {
@@ -9332,11 +9526,11 @@
       "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
       "presentedAt": "2024-09-19T13:19",
       "status": {
-        "dataHora": "2026-12-04T10:00",
-        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
-        "descricaoTramitacao": "Encaminhamento (Plenário)",
-        "siglaOrgao": "PLEN",
-        "despacho": "A matéria vai ao Senado Federal (PEC 34-C/2024)."
+        "dataHora": "2026-12-08T00:00",
+        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+        "descricaoTramitacao": "Expedição de Documento",
+        "siglaOrgao": "MESA",
+        "despacho": "Remessa ao Senado Federal por meio do Of. nº 299/2026/SGM-P."
       },
       "authors": [
         {
@@ -11580,11 +11774,11 @@
       "ementa": "Revoga a Lei no 12.318, de 26 de agosto de 2010 - Lei de Alienação Parental.",
       "presentedAt": "2022-11-18T14:36",
       "status": {
-        "dataHora": "2026-11-18T20:17",
+        "dataHora": "2026-12-08T14:30",
         "descricaoSituacao": "Aguardando Deliberação",
-        "descricaoTramitacao": "Recebimento - Redação Final",
+        "descricaoTramitacao": "Aprovação da Redação Final",
         "siglaOrgao": "CCJC",
-        "despacho": "Apresentação da RDF n. 1 CCJC (Redação Final), pela Deputada Laura Carneiro (PSD/RJ)."
+        "despacho": "Aprovada a Redação Final, apresentaram votos em separado as Deputadas Rosangela Moro e Capitão Alden."
       },
       "authors": [
         {
@@ -11612,6 +11806,13 @@
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2338753",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2216469",
       "votes": [
+        {
+          "id": "2338753-119",
+          "date": "2026-12-08",
+          "description": "Aprovada a Redação Final, apresentaram votos em separado as Deputadas Rosangela Moro e Capitão Alden.",
+          "organ": "CCJC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-119"
+        },
         {
           "id": "2338753-114",
           "date": "2026-11-18",

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-08T17:30",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar.",
+      "ementaDetalhada": null,
+      "id": 2663053,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6196,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-08T17:30",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6196/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663053",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663053/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3212012",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663053",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-08T21:32:51.645Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663053"
+}
