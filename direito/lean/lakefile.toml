@@ -1,5 +1,5 @@
 name = "direito"
-defaultTargets = ["Direito", "relatorio", "lint", "todas"]
+defaultTargets = ["Direito", "relatorio", "lint", "todas", "conferir"]
 
 [[lean_lib]]
 name = "Direito"
@@ -15,3 +15,13 @@ root = "Lint"
 [[lean_exe]]
 name = "todas"
 root = "Todas"
+
+[[lean_exe]]
+name = "conferir"
+root = "Conferir"
+
+# Os teoremas do kernel sobre todas as leis federais, gerados por
+# `scripts/gerar_lean.py todas` em `dados/kernel/` (fora do Git). Fora de `defaultTargets`.
+[[lean_lib]]
+name = "KTodas"
+srcDir = "dados/kernel"

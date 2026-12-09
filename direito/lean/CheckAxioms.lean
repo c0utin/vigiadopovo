@@ -1,5 +1,6 @@
 import Direito
 import Direito.Projeto
+import Direito.Kernel.Teoremas
 
 /-! Axiomas de cada teorema. Os do verificador usam só `propext` (e no máximo `Classical.choice` e
 `Quot.sound`); os do corpus usam também o axioma que `native_decide` cria para cada teorema. -/
@@ -139,3 +140,91 @@ open Direito in
 open Direito in
 #print axioms marcar_vigente_iff
 
+/-! Os teoremas do kernel (`Direito/Kernel/`): nenhum usa `native_decide`. -/
+
+open Direito in
+#print axioms Kernel.msort_eq
+open Direito in
+#print axioms Kernel.rep_maskC
+open Direito in
+#print axioms Kernel.sit_eq
+open Direito in
+#print axioms Kernel.remissoes_ponte
+open Direito in
+#print axioms Kernel.numeracao_ponte
+open Direito in
+#print axioms Kernel.falhas_ponte
+open Direito in
+#print axioms Kernel.falhas_do_corpus_kernel
+open Direito in
+#print axioms Kernel.falhas_do_corpus_de
+open Direito in
+#print axioms Kernel.remissoes_do_corpus_kernel
+open Direito in
+#print axioms Kernel.cf_art29_XIV_kernel
+open Direito in
+#print axioms Kernel.Nucleo.mascaras
+open Direito in
+#print axioms Kernel.Nucleo.falhas_nucleo
+open Direito in
+#print axioms Kernel.Nucleo.remissoes_nucleo
+open Direito in
+#print axioms Kernel.Nucleo.rem_CF
+open Direito in
+#print axioms Kernel.Nucleo.num_CF
+open Direito in
+#print axioms Kernel.Nucleo.rem_ADCT
+open Direito in
+#print axioms Kernel.Nucleo.num_ADCT
+open Direito in
+#print axioms Kernel.Nucleo.rem_LC95
+open Direito in
+#print axioms Kernel.Nucleo.num_LC95
+open Direito in
+#print axioms Kernel.Nucleo.rem_CC
+open Direito in
+#print axioms Kernel.Nucleo.num_CC
+open Direito in
+#print axioms Kernel.Nucleo.rem_CPC
+open Direito in
+#print axioms Kernel.Nucleo.num_CPC
+open Direito in
+#print axioms Kernel.Nucleo.rem_CP
+open Direito in
+#print axioms Kernel.Nucleo.num_CP
+open Direito in
+#print axioms Kernel.Nucleo.rem_CPP
+open Direito in
+#print axioms Kernel.Nucleo.num_CPP
+open Direito in
+#print axioms Kernel.Nucleo.rem_CLT
+open Direito in
+#print axioms Kernel.Nucleo.num_CLT
+open Direito in
+#print axioms Kernel.Nucleo.rem_CTN
+open Direito in
+#print axioms Kernel.Nucleo.num_CTN
+open Direito in
+#print axioms Kernel.Nucleo.rem_CDC
+open Direito in
+#print axioms Kernel.Nucleo.num_CDC
+open Direito in
+#print axioms Kernel.Nucleo.rem_ECA
+open Direito in
+#print axioms Kernel.Nucleo.num_ECA
+open Direito in
+#print axioms Kernel.Nucleo.rem_L8112
+open Direito in
+#print axioms Kernel.Nucleo.num_L8112
+open Direito in
+#print axioms Kernel.Nucleo.rem_LE
+open Direito in
+#print axioms Kernel.Nucleo.num_LE
+open Direito in
+#print axioms Kernel.Nucleo.rem_LRF
+open Direito in
+#print axioms Kernel.Nucleo.num_LRF
+open Direito in
+#print axioms Kernel.Nucleo.rem_CESP
+open Direito in
+#print axioms Kernel.Nucleo.num_CESP

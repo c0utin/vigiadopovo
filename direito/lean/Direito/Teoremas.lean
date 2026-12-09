@@ -19,6 +19,10 @@ decisões do STF só acrescentam falhas, e só o conjunto delas importa.
 Calculados sobre os ~24 mil dispositivos do corpus. `native_decide` confia no compilador do Lean,
 além do kernel: cada teorema ganha um axioma `<nome>._native.native_decide.ax_…`, que
 `CheckAxioms.lean` mostra. Os teoremas sobre o verificador não dependem dele.
+
+A mesma lista de falhas (tipo, norma, dispositivo) está provada só pelo kernel em
+`Direito/Kernel/Teoremas.lean` (`falhas_do_corpus_kernel`); aqui fica, por `native_decide`, a lista
+com os textos de `detalhe`, `redacao` e `causa`.
 -/
 
 namespace Direito

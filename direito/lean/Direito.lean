@@ -7,3 +7,5 @@ import Direito.Teoremas
 import Direito.Hierarquia
 import Direito.Alcance
 import Direito.Brechas
+import Direito.Kernel.Todas
+import Direito.Kernel.Teoremas
