@@ -1,0 +1,1182 @@
+{
+  "nucleo": {
+    "normas": 15,
+    "dispositivos": 23867,
+    "remissoes": 2180,
+    "falhas": 82
+  },
+  "todas": {
+    "leis": 29161,
+    "dispositivos": 513530,
+    "remissoes": 55585,
+    "falhas": 4966,
+    "falhasRemissao": 4473,
+    "leisComFalha": 1588,
+    "tipos": [
+      {
+        "tipo": "lei-revogada",
+        "n": 2571
+      },
+      {
+        "tipo": "revogado",
+        "n": 1352
+      },
+      {
+        "tipo": "inexistente",
+        "n": 475
+      },
+      {
+        "tipo": "lacuna",
+        "n": 209
+      },
+      {
+        "tipo": "repeticao",
+        "n": 142
+      },
+      {
+        "tipo": "unico-com-outros",
+        "n": 74
+      },
+      {
+        "tipo": "vetado",
+        "n": 72
+      },
+      {
+        "tipo": "fora-de-ordem",
+        "n": 68
+      },
+      {
+        "tipo": "inconstitucional",
+        "n": 3
+      }
+    ]
+  },
+  "projetos": {
+    "achados": 87,
+    "projetos": 54,
+    "acompanhados": 175
+  },
+  "norma": {
+    "acordaos": 7806,
+    "decisoes": 303,
+    "grupos": [
+      {
+        "id": "sem-aviso",
+        "n": 31,
+        "rotulo": "Inconstitucional ou suspenso, e o texto não avisa"
+      },
+      {
+        "id": "nota",
+        "n": 57,
+        "rotulo": "Inconstitucional ou suspenso, só uma nota avisa"
+      },
+      {
+        "id": "marca",
+        "n": 5,
+        "rotulo": "O texto já marca"
+      },
+      {
+        "id": "leitura-sem",
+        "n": 39,
+        "rotulo": "Vale só com uma leitura, sem aviso"
+      },
+      {
+        "id": "leitura",
+        "n": 58,
+        "rotulo": "Vale só com uma leitura, com nota"
+      },
+      {
+        "id": "parcial",
+        "n": 72,
+        "rotulo": "Caiu só uma parte"
+      },
+      {
+        "id": "outros",
+        "n": 41,
+        "rotulo": "Não recepcionado, revogado depois ou outro caso"
+      }
+    ],
+    "remissoes": 27,
+    "semAviso": [
+      {
+        "lei": "Lei 9.649/1998, art. 58",
+        "tema": "Conselhos profissionais como entidades privadas.",
+        "processo": "ADI 1717",
+        "ano": 2002,
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=1717",
+        "texto": "https://legis.senado.leg.br/norma/551525/publicacao/34619721"
+      },
+      {
+        "lei": "Lei 8.870/1994, art. 19",
+        "tema": "Depósito prévio para discutir débito com o INSS na Justiça.",
+        "processo": "ADI 1074",
+        "ano": 2007,
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=1074",
+        "texto": "https://legis.senado.leg.br/norma/550746/publicacao/34619582"
+      },
+      {
+        "lei": "Lei 13.109/2015, art. 3º, § 1º",
+        "tema": "Licença menor para militares que adotam criança com mais de 1 ano.",
+        "processo": "ADI 6603",
+        "ano": 2022,
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=6603",
+        "texto": "https://legis.senado.leg.br/norma/584921/publicacao/34619043"
+      },
+      {
+        "lei": "Estatuto da OAB, art. 24, § 3º",
+        "tema": "Nulidade de cláusula que tire do advogado os honorários de sucumbência.",
+        "processo": "ADI 1194",
+        "ano": 2009,
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=1194",
+        "texto": "https://legis.senado.leg.br/norma/550782/publicacao/34619591"
+      },
+      {
+        "lei": "Lei 9.696/1998, art. 4º",
+        "tema": "Criação do Conselho Federal de Educação Física por lei de iniciativa parlamentar.",
+        "processo": "ADI 3428",
+        "ano": 2023,
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=3428",
+        "texto": "https://legis.senado.leg.br/norma/551572/publicacao/36030126"
+      },
+      {
+        "lei": "Lei 9.096/1995, art. 11-A, § 3º, III",
+        "tema": "Prazo para registrar federação partidária.",
+        "processo": "ADI 7021",
+        "ano": 2025,
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=7021",
+        "texto": "https://legis.senado.leg.br/norma/550972/publicacao/34619630"
+      },
+      {
+        "lei": "Constituição, art. 100, § 9º",
+        "tema": "Compensação de precatórios com dívida ativa.",
+        "processo": "ADI 7047",
+        "ano": 2023,
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=7047",
+        "texto": "https://legis.senado.leg.br/norma/579494/publicacao/16434817"
+      },
+      {
+        "lei": "Lei 12.844/2013, art. 39, § 4º",
+        "tema": "Presunção de boa-fé de quem compra ouro.",
+        "processo": "ADI 7273",
+        "ano": 2025,
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=7273",
+        "texto": "https://legis.senado.leg.br/norma/591292/publicacao/34619122"
+      }
+    ],
+    "leituras": [
+      {
+        "lei": "Código Civil, arts. 186 e 927",
+        "tema": "Jornalista ou veículo só responde civilmente em caso inequívoco de dolo ou culpa grave.",
+        "processo": "ADI 7055",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=7055"
+      },
+      {
+        "lei": "CLT, art. 625-D",
+        "tema": "Comissão de conciliação prévia não é obrigatória antes de ir à Justiça.",
+        "processo": "ADI 2139",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=2139"
+      },
+      {
+        "lei": "CPP, art. 483, § 2º",
+        "tema": "Tribunal pode anular absolvição do júri que possa ter usado a tese da legítima defesa da honra.",
+        "processo": "ADPF 779",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=779"
+      },
+      {
+        "lei": "Constituição, art. 114, I",
+        "tema": "Justiça do Trabalho não julga servidor estatutário.",
+        "processo": "ADI 3395",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=3395"
+      }
+    ]
+  },
+  "falhasTexto": [
+    {
+      "onde": "Constituição, art. 29, XIV",
+      "o_que": "Cita o parágrafo único do art. 28, que virou §§ 1º e 2º."
+    },
+    {
+      "onde": "Constituição, art. 96, I, e",
+      "o_que": "Cita o parágrafo único do art. 169, hoje §§ 1º a 7º."
+    },
+    {
+      "onde": "ECA, art. 90, § 2º",
+      "o_que": "Cita o parágrafo único do art. 4º, hoje § 1º (Lei 15.240/2025)."
+    },
+    {
+      "onde": "CPP, art. 282, § 4º",
+      "o_que": "Cita o parágrafo único do art. 312, hoje §§ 1º a 4º (Lei 13.964/2019)."
+    },
+    {
+      "onde": "CLT, art. 896-C, § 14",
+      "o_que": "Cita o CPC de 1973, revogado em 2016."
+    },
+    {
+      "onde": "LC 141/2012, art. 25",
+      "o_que": "Cita o parágrafo único do art. 160 da Constituição, hoje § 1º."
+    }
+  ],
+  "subnacional": {
+    "total": 1884,
+    "estadual": 1739,
+    "distrital": 99,
+    "municipal": 46,
+    "porUf": [
+      {
+        "uf": "DF",
+        "n": 173
+      },
+      {
+        "uf": "RJ",
+        "n": 150
+      },
+      {
+        "uf": "SC",
+        "n": 124
+      },
+      {
+        "uf": "RO",
+        "n": 99
+      },
+      {
+        "uf": "RS",
+        "n": 97
+      },
+      {
+        "uf": "SP",
+        "n": 96
+      },
+      {
+        "uf": "ES",
+        "n": 89
+      },
+      {
+        "uf": "MT",
+        "n": 89
+      },
+      {
+        "uf": "PR",
+        "n": 86
+      },
+      {
+        "uf": "MG",
+        "n": 79
+      },
+      {
+        "uf": "PB",
+        "n": 65
+      },
+      {
+        "uf": "CE",
+        "n": 59
+      },
+      {
+        "uf": "BA",
+        "n": 57
+      },
+      {
+        "uf": "PA",
+        "n": 57
+      },
+      {
+        "uf": "GO",
+        "n": 55
+      },
+      {
+        "uf": "RR",
+        "n": 54
+      },
+      {
+        "uf": "AM",
+        "n": 51
+      },
+      {
+        "uf": "PE",
+        "n": 51
+      },
+      {
+        "uf": "AL",
+        "n": 50
+      },
+      {
+        "uf": "MA",
+        "n": 48
+      },
+      {
+        "uf": "MS",
+        "n": 47
+      },
+      {
+        "uf": "RN",
+        "n": 46
+      },
+      {
+        "uf": "AP",
+        "n": 39
+      },
+      {
+        "uf": "PI",
+        "n": 38
+      },
+      {
+        "uf": "TO",
+        "n": 34
+      },
+      {
+        "uf": "SE",
+        "n": 33
+      },
+      {
+        "uf": "AC",
+        "n": 16
+      }
+    ],
+    "cidades": [
+      {
+        "processo": "ADPF 457",
+        "cidade": "Novo Gama (GO)",
+        "lei": "Lei 1.516/2015, que proibia falar de gênero nas escolas.",
+        "efeito": "nula",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=457"
+      },
+      {
+        "processo": "ADPF 1161",
+        "cidade": "Petrópolis (RJ)",
+        "lei": "Lei 8.585/2023, proibição da linguagem neutra.",
+        "efeito": "nula",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=1161"
+      },
+      {
+        "processo": "ADPF 413",
+        "cidade": "Guaraci (SP)",
+        "lei": "Lei 1.171/1987, anterior à Constituição.",
+        "efeito": "nao-recepcionada",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=413"
+      },
+      {
+        "processo": "ADPF 889",
+        "cidade": "Manaus (AM)",
+        "lei": "Lei 1.746/1984 não recepcionada; Leis 786/2004 e 227/1993 inconstitucionais, com efeito a partir de 2022.",
+        "efeito": "nao-recepcionada",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=889"
+      },
+      {
+        "processo": "ADPF 1151",
+        "cidade": "Balneário Camboriú (SC)",
+        "lei": "Lei 4.797/2023, na íntegra.",
+        "efeito": "nula",
+        "stf": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=1151"
+      }
+    ]
+  },
+  "tj": [
+    {
+      "tribunal": "TJAC",
+      "uf": "AC",
+      "adis": 50,
+      "procedentes": 21,
+      "improcedentes": 6
+    },
+    {
+      "tribunal": "TJAL",
+      "uf": "AL",
+      "adis": 103,
+      "procedentes": 24,
+      "improcedentes": 8
+    },
+    {
+      "tribunal": "TJAM",
+      "uf": "AM",
+      "adis": 182,
+      "procedentes": 66,
+      "improcedentes": 21
+    },
+    {
+      "tribunal": "TJAP",
+      "uf": "AP",
+      "adis": 33,
+      "procedentes": 17,
+      "improcedentes": 2
+    },
+    {
+      "tribunal": "TJBA",
+      "uf": "BA",
+      "adis": 428,
+      "procedentes": 199,
+      "improcedentes": 35
+    },
+    {
+      "tribunal": "TJCE",
+      "uf": "CE",
+      "adis": 225,
+      "procedentes": 59,
+      "improcedentes": 13
+    },
+    {
+      "tribunal": "TJDFT",
+      "uf": "DF",
+      "adis": 38,
+      "procedentes": 11,
+      "improcedentes": 5
+    }
+  ],
+  "tjTribunais": 27,
+  "quebras": {
+    "classes": [
+      {
+        "id": "quebrou-depois",
+        "rotulo": "Escrita certa, quebrou depois",
+        "n": 2844
+      },
+      {
+        "id": "mesmo-ano",
+        "rotulo": "Escrita e quebrada no mesmo ano",
+        "n": 966
+      },
+      {
+        "id": "nasceu-quebrada",
+        "rotulo": "Já nasceu quebrada",
+        "n": 404
+      },
+      {
+        "id": "indeterminado",
+        "rotulo": "Sem data (quase toda na Constituição)",
+        "n": 259
+      }
+    ],
+    "quebradores": [
+      {
+        "lei": "Lei 14.133/2021",
+        "ementa": "Nova Lei de Licitações",
+        "citacoes": 325,
+        "normas": 81
+      },
+      {
+        "lei": "Lei 8.112/1990",
+        "ementa": "Regime dos servidores federais",
+        "citacoes": 210,
+        "normas": 91
+      },
+      {
+        "lei": "Lei 13.105/2015",
+        "ementa": "Código de Processo Civil",
+        "citacoes": 136,
+        "normas": 69
+      },
+      {
+        "lei": "Lei 15.257/2025",
+        "ementa": "Revogou a Lei Orgânica da Previdência",
+        "citacoes": 112,
+        "normas": 37
+      },
+      {
+        "lei": "Lei 9.649/1998",
+        "ementa": "Organização dos ministérios",
+        "citacoes": 105,
+        "normas": 44
+      },
+      {
+        "lei": "Lei 10.406/2002",
+        "ementa": "Código Civil",
+        "citacoes": 87,
+        "normas": 60
+      }
+    ],
+    "totalQuebradores": 2703,
+    "correcoes": 43,
+    "correcoesAlta": 23,
+    "exemplos": [
+      {
+        "onde": "Lei 9.602/1998, art. 4º",
+        "cita": "parágrafo único do art. 320 do CTB",
+        "hoje": "§ 1º do art. 320 (Lei 13.281/2016)"
+      },
+      {
+        "onde": "CPP, art. 282, § 4º",
+        "cita": "parágrafo único do art. 312",
+        "hoje": "§ 1º do art. 312 (Lei 13.964/2019)"
+      },
+      {
+        "onde": "ECA, art. 90, § 2º",
+        "cita": "parágrafo único do art. 4º",
+        "hoje": "§ 1º do art. 4º (Lei 15.240/2025)"
+      }
+    ]
+  },
+  "grafo": {
+    "artigos": [
+      {
+        "id": "CF:art.22",
+        "rotulo": "art. 22",
+        "n": 553
+      },
+      {
+        "id": "CF:art.24",
+        "rotulo": "art. 24",
+        "n": 441
+      },
+      {
+        "id": "CF:art.37",
+        "rotulo": "art. 37",
+        "n": 386
+      },
+      {
+        "id": "CF:art.61",
+        "rotulo": "art. 61",
+        "n": 309
+      },
+      {
+        "id": "CF:art.5",
+        "rotulo": "art. 5",
+        "n": 296
+      },
+      {
+        "id": "CF:art.1",
+        "rotulo": "art. 1",
+        "n": 250
+      },
+      {
+        "id": "CF:art.25",
+        "rotulo": "art. 25",
+        "n": 241
+      },
+      {
+        "id": "CF:art.21",
+        "rotulo": "art. 21",
+        "n": 213
+      }
+    ],
+    "ufs": [
+      {
+        "uf": "RJ",
+        "n": 138,
+        "celulas": [
+          63,
+          52,
+          21,
+          24,
+          31,
+          25,
+          18,
+          24
+        ]
+      },
+      {
+        "uf": "SC",
+        "n": 108,
+        "celulas": [
+          41,
+          32,
+          20,
+          26,
+          21,
+          23,
+          18,
+          20
+        ]
+      },
+      {
+        "uf": "DF",
+        "n": 96,
+        "celulas": [
+          49,
+          23,
+          22,
+          16,
+          13,
+          23,
+          12,
+          22
+        ]
+      },
+      {
+        "uf": "RO",
+        "n": 92,
+        "celulas": [
+          22,
+          19,
+          22,
+          34,
+          7,
+          10,
+          18,
+          6
+        ]
+      },
+      {
+        "uf": "SP",
+        "n": 92,
+        "celulas": [
+          32,
+          33,
+          14,
+          23,
+          22,
+          15,
+          13,
+          14
+        ]
+      },
+      {
+        "uf": "RS",
+        "n": 91,
+        "celulas": [
+          26,
+          20,
+          20,
+          34,
+          12,
+          9,
+          14,
+          9
+        ]
+      },
+      {
+        "uf": "ES",
+        "n": 83,
+        "celulas": [
+          21,
+          13,
+          23,
+          28,
+          14,
+          9,
+          18,
+          6
+        ]
+      },
+      {
+        "uf": "MG",
+        "n": 73,
+        "celulas": [
+          25,
+          21,
+          20,
+          12,
+          12,
+          6,
+          10,
+          12
+        ]
+      },
+      {
+        "uf": "PR",
+        "n": 72,
+        "celulas": [
+          24,
+          21,
+          21,
+          9,
+          12,
+          13,
+          12,
+          8
+        ]
+      },
+      {
+        "uf": "MT",
+        "n": 67,
+        "celulas": [
+          26,
+          19,
+          11,
+          8,
+          13,
+          6,
+          5,
+          8
+        ]
+      },
+      {
+        "uf": "PB",
+        "n": 58,
+        "celulas": [
+          21,
+          20,
+          14,
+          9,
+          14,
+          13,
+          5,
+          9
+        ]
+      },
+      {
+        "uf": "BA",
+        "n": 52,
+        "celulas": [
+          15,
+          10,
+          13,
+          5,
+          10,
+          10,
+          5,
+          8
+        ]
+      },
+      {
+        "uf": "AL",
+        "n": 49,
+        "celulas": [
+          17,
+          12,
+          16,
+          11,
+          11,
+          9,
+          8,
+          6
+        ]
+      },
+      {
+        "uf": "CE",
+        "n": 48,
+        "celulas": [
+          10,
+          14,
+          12,
+          4,
+          13,
+          7,
+          5,
+          6
+        ]
+      },
+      {
+        "uf": "GO",
+        "n": 48,
+        "celulas": [
+          17,
+          15,
+          18,
+          8,
+          12,
+          4,
+          8,
+          4
+        ]
+      },
+      {
+        "uf": "MS",
+        "n": 47,
+        "celulas": [
+          21,
+          18,
+          9,
+          5,
+          10,
+          8,
+          7,
+          10
+        ]
+      },
+      {
+        "uf": "PE",
+        "n": 46,
+        "celulas": [
+          16,
+          16,
+          9,
+          4,
+          11,
+          6,
+          7,
+          4
+        ]
+      },
+      {
+        "uf": "PA",
+        "n": 44,
+        "celulas": [
+          15,
+          8,
+          14,
+          2,
+          9,
+          4,
+          9,
+          4
+        ]
+      },
+      {
+        "uf": "RR",
+        "n": 44,
+        "celulas": [
+          15,
+          16,
+          9,
+          3,
+          4,
+          5,
+          8,
+          3
+        ]
+      },
+      {
+        "uf": "MA",
+        "n": 40,
+        "celulas": [
+          12,
+          10,
+          13,
+          0,
+          7,
+          5,
+          4,
+          1
+        ]
+      },
+      {
+        "uf": "RN",
+        "n": 38,
+        "celulas": [
+          15,
+          6,
+          15,
+          10,
+          7,
+          9,
+          7,
+          5
+        ]
+      },
+      {
+        "uf": "AM",
+        "n": 37,
+        "celulas": [
+          11,
+          9,
+          11,
+          8,
+          6,
+          7,
+          5,
+          4
+        ]
+      },
+      {
+        "uf": "PI",
+        "n": 36,
+        "celulas": [
+          9,
+          6,
+          14,
+          5,
+          10,
+          6,
+          7,
+          7
+        ]
+      },
+      {
+        "uf": "AP",
+        "n": 33,
+        "celulas": [
+          6,
+          9,
+          7,
+          12,
+          5,
+          6,
+          7,
+          3
+        ]
+      },
+      {
+        "uf": "TO",
+        "n": 30,
+        "celulas": [
+          10,
+          9,
+          8,
+          4,
+          6,
+          8,
+          3,
+          5
+        ]
+      },
+      {
+        "uf": "SE",
+        "n": 26,
+        "celulas": [
+          10,
+          7,
+          7,
+          5,
+          2,
+          3,
+          6,
+          3
+        ]
+      },
+      {
+        "uf": "AC",
+        "n": 11,
+        "celulas": [
+          3,
+          3,
+          3,
+          0,
+          2,
+          2,
+          3,
+          1
+        ]
+      }
+    ],
+    "derrubamSubnacional": 1599,
+    "niveis": {
+      "federal": 278,
+      "senado": 39,
+      "estadual": 1739,
+      "distrital": 99,
+      "municipal": 46
+    }
+  },
+  "cadeias": {
+    "2": 421,
+    "3": 91,
+    "4": 15,
+    "5": 5,
+    "6": 6
+  },
+  "repristinacao": 11,
+  "controversias": {
+    "copias": [
+      {
+        "tema": "Porte e posse de armas",
+        "leis": 33,
+        "ufs": 18,
+        "primeira": "ADI 3258 (2005-04-06)",
+        "depois": 19
+      },
+      {
+        "tema": "Crimes de responsabilidade definidos pelo Estado (SV 46)",
+        "leis": 27,
+        "ufs": 19,
+        "primeira": "ADI 111 MC (1989-10-25)",
+        "depois": 10
+      },
+      {
+        "tema": "Pensão ou benefício vitalício a ex-governador, ex-prefeito, ex-vereador e dependentes",
+        "leis": 18,
+        "ufs": 11,
+        "primeira": "ADI 4544 (2018-06-13)",
+        "depois": 0
+      },
+      {
+        "tema": "Uso de depósitos judiciais pelo Estado",
+        "leis": 19,
+        "ufs": 17,
+        "primeira": "ADI 5455 (2019-11-20)",
+        "depois": 0
+      },
+      {
+        "tema": "Proibição de linguagem neutra",
+        "leis": 13,
+        "ufs": 8,
+        "primeira": "ADI 7019 (2023-02-13)",
+        "depois": 1
+      },
+      {
+        "tema": "Escola sem partido / 'ideologia de gênero' nas escolas",
+        "leis": 9,
+        "ufs": 6,
+        "primeira": "ADPF 457 (2020-04-27)",
+        "depois": 0
+      },
+      {
+        "tema": "Autorização prévia da Assembleia para atos do governador (viagem, processo, convênios)",
+        "leis": 8,
+        "ufs": 7,
+        "primeira": "ADI 703 (2002-08-28)",
+        "depois": 1
+      },
+      {
+        "tema": "Bíblia / religião oficial em lei",
+        "leis": 5,
+        "ufs": 5,
+        "primeira": "ADI 5257 (2018-09-20)",
+        "depois": 0
+      }
+    ],
+    "superacoes": [
+      {
+        "caso": "Vaquejada",
+        "stf": "ADI 4983 (2016) derrubou a lei do Ceará",
+        "reacao": "Lei 13.364/2016 e EC 96/2017",
+        "depois": "EC mantida (ADI 5728, 2025); a lei, com interpretação conforme (ADI 5772, 2026)"
+      },
+      {
+        "caso": "Foro de ex-autoridades",
+        "stf": "STF cancelou a Súmula 394 (1999)",
+        "reacao": "Lei 10.628/2002",
+        "depois": "Lei derrubada (ADI 2797, 2005)"
+      },
+      {
+        "caso": "Tempo de TV de partidos novos",
+        "stf": "ADI 4430 (2012)",
+        "reacao": "Lei 12.875/2013",
+        "depois": "Lei derrubada (ADI 5105, 2015)"
+      },
+      {
+        "caso": "Contribuição de inativos",
+        "stf": "ADI 2010 MC (1999)",
+        "reacao": "EC 41/2003",
+        "depois": "EC mantida (ADI 3105, 2004)"
+      },
+      {
+        "caso": "Compensação de precatórios",
+        "stf": "ADI 4357 (2013)",
+        "reacao": "EC 113/2021 reeditou o mesmo § 9º",
+        "depois": "Derrubada de novo (ADI 7047, 2023)"
+      },
+      {
+        "caso": "Marco temporal",
+        "stf": "RE 1.017.365 (2023)",
+        "reacao": "Lei 14.701/2023",
+        "depois": "O marco caiu; o resto da lei ficou (ADC 87, 2025)"
+      }
+    ],
+    "omissoes": [
+      {
+        "processo": "ADO 82",
+        "o_que": "Crime de retenção dolosa do salário (CF, art. 7º, X): prazo de 180 dias, de 2025."
+      },
+      {
+        "processo": "ADO 74",
+        "o_que": "Adicional de penosidade (CF, art. 7º, XXIII): prazo de 18 meses, de 2024."
+      },
+      {
+        "processo": "ADO 73",
+        "o_que": "Proteção do trabalhador diante da automação (CF, art. 7º, XXVII): prazo de 24 meses, de 2025."
+      }
+    ]
+  },
+  "correlacoes": {
+    "projetosComAchado": 54,
+    "alteram": [
+      50,
+      105
+    ],
+    "naoAlteram": [
+      4,
+      70
+    ],
+    "especies": [
+      {
+        "grupo": "DEL",
+        "taxa": 12.2
+      },
+      {
+        "grupo": "LEI",
+        "taxa": 8.1
+      },
+      {
+        "grupo": "LCP",
+        "taxa": 3.6
+      }
+    ],
+    "tamanho": [
+      {
+        "grupo": "1–9",
+        "taxa": 13.0
+      },
+      {
+        "grupo": "10–49",
+        "taxa": 10.4
+      },
+      {
+        "grupo": "50–199",
+        "taxa": 8.0
+      },
+      {
+        "grupo": "200+",
+        "taxa": 6.3
+      }
+    ],
+    "decadas": [
+      {
+        "grupo": "anos 1940",
+        "taxa": 9.0
+      },
+      {
+        "grupo": "anos 1950",
+        "taxa": 10.3
+      },
+      {
+        "grupo": "anos 1960",
+        "taxa": 11.4
+      },
+      {
+        "grupo": "anos 1970",
+        "taxa": 11.3
+      },
+      {
+        "grupo": "anos 1980",
+        "taxa": 12.9
+      },
+      {
+        "grupo": "anos 1990",
+        "taxa": 9.2
+      },
+      {
+        "grupo": "anos 2000",
+        "taxa": 6.3
+      },
+      {
+        "grupo": "anos 2010",
+        "taxa": 8.0
+      },
+      {
+        "grupo": "anos 2020",
+        "taxa": 5.2
+      }
+    ],
+    "revogadasCitadas": [
+      {
+        "lei": "Lei 8.666/1993 (licitações)",
+        "citacoes": 318,
+        "normas": 81
+      },
+      {
+        "lei": "Lei 1.711/1952 (servidores)",
+        "citacoes": 252,
+        "normas": 112
+      },
+      {
+        "lei": "CPC de 1973",
+        "citacoes": 127,
+        "normas": 64
+      }
+    ],
+    "projetosQuebrada": [
+      {
+        "projeto": "PL 479/2015",
+        "o_que": "Reescreve o art. 35-A da LDB, revogado em 2024 pela Lei 14.945."
+      },
+      {
+        "projeto": "PL 5854/2026",
+        "o_que": "Reescreve o art. 10 da Lei 9.249/1995, que já cita um art. 6º-A inexistente, e cita um art. 16-A que também não existe."
+      },
+      {
+        "projeto": "PL 5966/2026",
+        "o_que": "Cita o inciso IV do § 2º do art. 55 da Lei de Crimes Ambientais; o art. 55 só tem parágrafo único."
+      },
+      {
+        "projeto": "PL 6040/2026",
+        "o_que": "Cita um art. 4º-B da Lei 15.392/2026 que não existe."
+      },
+      {
+        "projeto": "PLP 299/2026",
+        "o_que": "Cita o art. 3º da LC 200/2023, que o STF mandou ler de um só jeito (ADI 7641); o texto não avisa."
+      },
+      {
+        "projeto": "PL 5864/2026",
+        "o_que": "Cita o art. 20 do Código Civil, com interpretação fixada pelo STF (ADI 4815)."
+      }
+    ]
+  }
+}

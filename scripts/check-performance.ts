@@ -112,6 +112,7 @@ const checkPerformance = Effect.gen(function* () {
   const staticPages = [
     "sobre",
     "transparencia",
+    "leis",
     ...(yield* numbered(fs, "proposta")),
     ...(yield* numbered(fs, "deputados")),
   ];

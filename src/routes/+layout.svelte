@@ -30,6 +30,12 @@
         icon: "M4 5h16v14H4zM8 12l3 3 5-6",
       },
       {
+        href: resolve("leis/"),
+        label: "Leis",
+        section: "/leis",
+        icon: "M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5",
+      },
+      {
         href: resolve("sobre/"),
         label: "Sobre",
         section: "/sobre",
