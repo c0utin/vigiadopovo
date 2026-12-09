@@ -1,0 +1,8 @@
+.fontes/
+__pycache__/
+lean/dados/todas/
+resultados/grafo/edges.tsv
+resultados/grafo/nodes.tsv
+lean/dados/kernel/
+inventario.json
+todas.lock.json

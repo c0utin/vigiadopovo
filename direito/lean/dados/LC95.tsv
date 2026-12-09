@@ -1,0 +1,100 @@
+D	art.1	V	50	
+D	art.1/par.unico	V	51	
+D	art.2	X	52	
+D	art.2/par.1	X	53	
+D	art.2/par.2	V	54	
+D	art.2/par.2/inc.I	V	55	
+D	art.2/par.2/inc.II	V	56	
+D	art.3	V	61	
+D	art.3/inc.I	V	62	
+D	art.3/inc.II	V	63	
+D	art.3/inc.III	V	64	
+D	art.4	V	65	
+D	art.5	V	66	
+D	art.6	V	67	
+D	art.7	V	68	
+D	art.7/inc.I	V	69	
+D	art.7/inc.II	V	70	
+D	art.7/inc.III	V	71	
+D	art.7/inc.IV	V	72	
+D	art.8	V	73	
+D	art.8/par.1	V	74	LC 107/2001
+D	art.8/par.2	V	75	LC 107/2001
+D	art.9	V	76	LC 107/2001
+D	art.9/par.unico	X	77	
+D	art.10	V	80	
+D	art.10/inc.I	V	81	
+D	art.10/inc.II	V	82	
+D	art.10/inc.III	V	83	
+D	art.10/inc.IV	V	84	
+D	art.10/inc.V	V	85	
+D	art.10/inc.VI	V	86	
+D	art.10/inc.VII	V	87	
+D	art.10/inc.VIII	V	88	
+D	art.11	V	89	
+D	art.11/inc.I	V	90	
+D	art.11/inc.I/ali.a	V	91	
+D	art.11/inc.I/ali.b	V	92	
+D	art.11/inc.I/ali.c	V	93	
+D	art.11/inc.I/ali.d	V	94	
+D	art.11/inc.I/ali.e	V	95	
+D	art.11/inc.II	V	96	
+D	art.11/inc.II/ali.a	V	97	
+D	art.11/inc.II/ali.b	V	98	
+D	art.11/inc.II/ali.c	V	99	
+D	art.11/inc.II/ali.d	V	100	
+D	art.11/inc.II/ali.e	V	101	
+D	art.11/inc.II/ali.f	V	102	LC 107/2001
+D	art.11/inc.II/ali.g	V	103	LC 107/2001
+D	art.11/inc.III	V	104	
+D	art.11/inc.III/ali.a	V	105	
+D	art.11/inc.III/ali.b	V	106	
+D	art.11/inc.III/ali.c	V	107	
+D	art.11/inc.III/ali.d	V	108	
+D	art.12	V	111	
+D	art.12/inc.I	V	112	
+D	art.12/inc.II	V	113	LC 107/2001
+D	art.12/inc.III	V	114	
+D	art.12/inc.III/ali.a	R	115	LC 107/2001
+D	art.12/inc.III/ali.b	V	116	LC 107/2001
+D	art.12/inc.III/ali.c	V	117	LC 107/2001
+D	art.12/inc.III/ali.d	V	118	LC 107/2001
+D	art.12/par.unico	V	119	LC 107/2001
+D	art.13	V	124	LC 107/2001
+D	art.13/par.1	V	125	LC 107/2001
+D	art.13/par.2	V	126	
+D	art.13/par.2/inc.I	V	127	
+D	art.13/par.2/inc.II	V	128	
+D	art.13/par.2/inc.III	V	129	
+D	art.13/par.2/inc.IV	V	130	
+D	art.13/par.2/inc.V	V	131	
+D	art.13/par.2/inc.VI	V	132	
+D	art.13/par.2/inc.VII	V	133	
+D	art.13/par.2/inc.VIII	V	134	
+D	art.13/par.2/inc.IX	V	135	
+D	art.13/par.2/inc.X	V	136	
+D	art.13/par.2/inc.XI	V	137	LC 107/2001
+D	art.13/par.3	V	138	LC 107/2001
+D	art.14	V	139	LC 107/2001
+D	art.14/inc.I	V	140	LC 107/2001
+D	art.14/inc.II	V	141	LC 107/2001
+D	art.14/inc.III	R	142	LC 107/2001
+D	art.14/par.1	V	143	LC 107/2001
+D	art.14/par.2	V	144	LC 107/2001
+D	art.14/par.3	V	145	
+D	art.14/par.3/inc.I	V	146	
+D	art.14/par.3/inc.II	V	147	LC 107/2001
+D	art.14/par.4	X	148	
+D	art.15	V	149	
+D	art.16	V	152	
+D	art.17	V	153	
+D	art.18-A	X	154	
+D	art.18	V	157	
+D	art.19	V	158	
+R	art.1/par.unico	CF	art.59	art. 59
+R	art.12/inc.III/ali.b	LC95	art.10/inc.V	inciso V do art. 10
+R	art.12/inc.III/ali.c	CF	art.52/inc.X	art. 52, X
+R	art.13/par.2/inc.IX	CF	art.52/inc.X	art. 52, X
+R	art.14	LC95	art.13	art. 13
+R	art.14/par.3/inc.II	LC95	art.13/par.1	§ 1o do art. 13
+R	art.16	LC95	art.14	art. 14

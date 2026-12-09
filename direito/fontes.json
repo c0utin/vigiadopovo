@@ -1,0 +1,77 @@
+{
+  "nota": "Textos oficiais formalizados em Lean. 'senado' é o código da norma no LexML/Senado (legis.senado.leg.br/norma/<código>); usa-se a compilação vigente.",
+  "normas": [
+    { "id": "CF", "nome": "Constituição Federal de 1988", "senado": 579494 },
+    {
+      "id": "ADCT",
+      "nome": "Ato das Disposições Constitucionais Transitórias",
+      "senado": 604119
+    },
+    {
+      "id": "LC95",
+      "nome": "Lei Complementar nº 95/1998 (elaboração das leis)",
+      "senado": 572850
+    },
+    {
+      "id": "CC",
+      "nome": "Código Civil (Lei nº 10.406/2002)",
+      "senado": 552282
+    },
+    {
+      "id": "CPC",
+      "nome": "Código de Processo Civil (Lei nº 13.105/2015)",
+      "senado": 584917
+    },
+    {
+      "id": "CP",
+      "nome": "Código Penal (Decreto-Lei nº 2.848/1940)",
+      "senado": 527942
+    },
+    {
+      "id": "CPP",
+      "nome": "Código de Processo Penal (Decreto-Lei nº 3.689/1941)",
+      "senado": 528776
+    },
+    {
+      "id": "CLT",
+      "nome": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452/1943)",
+      "senado": 530547
+    },
+    {
+      "id": "CTN",
+      "nome": "Código Tributário Nacional (Lei nº 5.172/1966)",
+      "senado": 547034
+    },
+    {
+      "id": "CDC",
+      "nome": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+      "senado": 549954
+    },
+    {
+      "id": "ECA",
+      "nome": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+      "senado": 549945
+    },
+    {
+      "id": "L8112",
+      "nome": "Regime dos servidores públicos federais (Lei nº 8.112/1990)",
+      "senado": 549988
+    },
+    {
+      "id": "LE",
+      "nome": "Lei das Eleições (Lei nº 9.504/1997)",
+      "senado": 551380
+    },
+    {
+      "id": "LRF",
+      "nome": "Lei de Responsabilidade Fiscal (LC nº 101/2000)",
+      "senado": 572856
+    },
+    {
+      "id": "CESP",
+      "nome": "Constituição do Estado de São Paulo",
+      "url": "https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html",
+      "federal": "CF"
+    }
+  ]
+}
