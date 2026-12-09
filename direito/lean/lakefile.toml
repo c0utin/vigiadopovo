@@ -1,0 +1,17 @@
+name = "direito"
+defaultTargets = ["Direito", "relatorio", "lint", "todas"]
+
+[[lean_lib]]
+name = "Direito"
+
+[[lean_exe]]
+name = "relatorio"
+root = "Relatorio"
+
+[[lean_exe]]
+name = "lint"
+root = "Lint"
+
+[[lean_exe]]
+name = "todas"
+root = "Todas"

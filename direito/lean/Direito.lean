@@ -1,0 +1,9 @@
+import Direito.Basico
+import Direito.Verificacao
+import Direito.Norma
+import Direito.Corpus
+import Direito.Resultados
+import Direito.Teoremas
+import Direito.Hierarquia
+import Direito.Alcance
+import Direito.Brechas
