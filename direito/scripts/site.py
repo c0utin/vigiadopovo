@@ -10,6 +10,7 @@ import csv
 import json
 import pathlib
 import re
+import sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 RES = RAIZ / "resultados"
@@ -138,7 +139,51 @@ def grafo(sub: list[dict], decisoes: list[list[str]]) -> dict:
     }
 
 
+# As votações em que a regra não dá o resultado declarado, conferidas no registro da Câmara.
+DIVERGENCIAS = {
+    "2613731-65": "Destaque de emenda a projeto de lei, 20/5/2026: 182 a 182, registrado como aprovado. "
+                  "Empate cabe ao Presidente desempatar (RICD, art. 180, § 3º), e o painel não traz o voto dele.",
+    "2236326-19": "Medida cautelar do STF contra deputado, 5/2/2020: o parecer passou com 233 votos, abaixo de 257, "
+                  "40 minutos depois de a Câmara votar, por 407 a 5, que manter a medida exigia maioria absoluta. "
+                  "A maioria qualificada pesava sobre quem queria manter, e o registro não diz para que lado ia o parecer.",
+}
+LACUNAS = [
+    ("Que contagem vale", "A proclamada pelo Presidente, não a do painel", "RICD, art. 182", "muda_fonte"),
+    ("Quem conta para o quórum", "Quem votou e o Presidente; obstrução não", "RICD, art. 82, § 6º, e a prática", "muda_presenca"),
+    ("O que é \"maioria dos votos\"", "Mais Sim do que Não; abstenção só dá quórum", "RICD, art. 183, § 2º", "muda_maioria"),
+]
+API_VOTACAO = "https://dadosabertos.camara.leg.br/api/v2/votacoes/{}"
+
+
+def sentido() -> dict:
+    """Resumo de `lake exe sentido` (resultados/sentido/votacoes.tsv)."""
+    res = tsv("sentido/votacoes.tsv")
+    fatos = {r["id"]: r for r in csv.DictReader(open(LEAN / "dados" / "sentido" / "votacoes.tsv", encoding="utf-8"),
+                                                delimiter="\t")}
+    divergem = [r["id"] for r in res if r["diverge"] == "1"]
+    assert set(divergem) == set(DIVERGENCIAS), divergem  # uma divergência nova precisa ser lida antes
+    vencidas = [fatos[r["id"]] for r in res if r["vencida_pelo_quorum"] == "1"]
+    datas = sorted(f["data"] for f in fatos.values())
+    return {
+        "votacoes": len(res), "de": datas[0][:4], "ate": datas[-1][:4],
+        "batem": len(res) - len(divergem),
+        "dependem": sum(any(r[k] == "1" for _, _, _, k in LACUNAS) for r in res),
+        "lacunas": [{"lacuna": l, "escolha": e, "fonte": f, "votacoes": sum(r[k] == "1" for r in res)}
+                    for l, e, f, k in LACUNAS],
+        "divergencias": [{"id": i, "texto": DIVERGENCIAS[i], "url": API_VOTACAO.format(i)} for i in divergem],
+        "vencidas": len(vencidas),
+        "vencidasPor": dict(collections.Counter(
+            {"urgencia-155": "urgência", "emenda-constitucional": "PEC", "lei-complementar": "lei complementar"}
+            .get(f["regra_materia"], "outras") for f in vencidas).most_common()),
+    }
+
+
 def main() -> None:
+    if sys.argv[1:] == ["--sentido"]:  # só esta parte; o resto exige as fontes do STF e do Senado
+        dados = json.loads(SAIDA.read_text(encoding="utf-8"))
+        dados["sentido"] = sentido()
+        SAIDA.write_text(json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        return
     corpus, todas, projetos, norma = tsv("corpus.tsv"), tsv("todas.tsv"), tsv("projetos.tsv"), tsv("norma.tsv")
     sub, tj = tsv("stf-estados-municipios.tsv"), tsv("tj-adi.tsv")
     nucleo = sorted((LEAN / "dados").glob("*.tsv"))
@@ -234,6 +279,7 @@ def main() -> None:
                                   "normas": int(r["normas_vigentes_que_citam"])} for r in revogadas[:3]],
             "projetosQuebrada": [{"projeto": p, "o_que": o} for p, o in PROJETOS_QUEBRADA],
         },
+        "sentido": sentido(),
     }
     SAIDA.write_text(json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{SAIDA}: {SAIDA.stat().st_size} bytes")

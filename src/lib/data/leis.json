@@ -6,16 +6,16 @@
     "falhas": 82
   },
   "todas": {
-    "leis": 29161,
-    "dispositivos": 513530,
-    "remissoes": 55585,
-    "falhas": 4966,
-    "falhasRemissao": 4473,
+    "leis": 29163,
+    "dispositivos": 513472,
+    "remissoes": 55591,
+    "falhas": 4967,
+    "falhasRemissao": 4470,
     "leisComFalha": 1588,
     "tipos": [
       {
         "tipo": "lei-revogada",
-        "n": 2571
+        "n": 2568
       },
       {
         "tipo": "revogado",
@@ -31,7 +31,7 @@
       },
       {
         "tipo": "repeticao",
-        "n": 142
+        "n": 146
       },
       {
         "tipo": "unico-com-outros",
@@ -431,7 +431,7 @@
       {
         "id": "mesmo-ano",
         "rotulo": "Escrita e quebrada no mesmo ano",
-        "n": 966
+        "n": 962
       },
       {
         "id": "nasceu-quebrada",
@@ -441,7 +441,7 @@
       {
         "id": "indeterminado",
         "rotulo": "Sem data (quase toda na Constituição)",
-        "n": 259
+        "n": 260
       }
     ],
     "quebradores": [
@@ -466,8 +466,8 @@
       {
         "lei": "Lei 15.257/2025",
         "ementa": "Revogou a Lei Orgânica da Previdência",
-        "citacoes": 112,
-        "normas": 37
+        "citacoes": 113,
+        "normas": 38
       },
       {
         "lei": "Lei 9.649/1998",
@@ -478,8 +478,8 @@
       {
         "lei": "Lei 10.406/2002",
         "ementa": "Código Civil",
-        "citacoes": 87,
-        "normas": 60
+        "citacoes": 86,
+        "normas": 59
       }
     ],
     "totalQuebradores": 2703,
@@ -936,8 +936,8 @@
     }
   },
   "cadeias": {
-    "2": 421,
-    "3": 91,
+    "2": 422,
+    "3": 92,
     "4": 15,
     "5": 5,
     "6": 6
@@ -1108,7 +1108,7 @@
       },
       {
         "grupo": "anos 1960",
-        "taxa": 11.4
+        "taxa": 11.3
       },
       {
         "grupo": "anos 1970",
@@ -1178,5 +1178,51 @@
         "o_que": "Cita o art. 20 do Código Civil, com interpretação fixada pelo STF (ADI 4815)."
       }
     ]
+  },
+  "sentido": {
+    "votacoes": 3118,
+    "de": "2019",
+    "ate": "2026",
+    "batem": 3116,
+    "dependem": 9,
+    "lacunas": [
+      {
+        "lacuna": "Que contagem vale",
+        "escolha": "A proclamada pelo Presidente, não a do painel",
+        "fonte": "RICD, art. 182",
+        "votacoes": 3
+      },
+      {
+        "lacuna": "Quem conta para o quórum",
+        "escolha": "Quem votou e o Presidente; obstrução não",
+        "fonte": "RICD, art. 82, § 6º, e a prática",
+        "votacoes": 4
+      },
+      {
+        "lacuna": "O que é \"maioria dos votos\"",
+        "escolha": "Mais Sim do que Não; abstenção só dá quórum",
+        "fonte": "RICD, art. 183, § 2º",
+        "votacoes": 2
+      }
+    ],
+    "divergencias": [
+      {
+        "id": "2236326-19",
+        "texto": "Medida cautelar do STF contra deputado, 5/2/2020: o parecer passou com 233 votos, abaixo de 257, 40 minutos depois de a Câmara votar, por 407 a 5, que manter a medida exigia maioria absoluta. A maioria qualificada pesava sobre quem queria manter, e o registro não diz para que lado ia o parecer.",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2236326-19"
+      },
+      {
+        "id": "2613731-65",
+        "texto": "Destaque de emenda a projeto de lei, 20/5/2026: 182 a 182, registrado como aprovado. Empate cabe ao Presidente desempatar (RICD, art. 180, § 3º), e o painel não traz o voto dele.",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2613731-65"
+      }
+    ],
+    "vencidas": 31,
+    "vencidasPor": {
+      "urgência": 13,
+      "PEC": 10,
+      "lei complementar": 6,
+      "outras": 2
+    }
   }
 }

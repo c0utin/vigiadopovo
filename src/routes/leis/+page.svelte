@@ -79,7 +79,9 @@
   <title>A lei escrita e a lei que vale — Vigia do Povo</title>
   <meta
     name="description"
-    content="Inspirados na Lexifina, conferimos 29 mil leis federais com o provador Lean e cruzamos o texto oficial com 7.806 decisões do STF: 4.966 falhas no texto e dispositivos declarados inconstitucionais que seguem no texto sem aviso."
+    content="Inspirados na Lexifina, conferimos 29 mil leis federais com o provador Lean e cruzamos o texto oficial com 7.806 decisões do STF: {n(
+      leis.todas.falhas,
+    )} falhas no texto e dispositivos declarados inconstitucionais que seguem no texto sem aviso."
   />
 </svelte:head>
 
@@ -714,6 +716,94 @@
     {/if}
   </section>
 
+  <section aria-labelledby="sentido">
+    <h2 id="sentido">O que a regra quer dizer</h2>
+    <div class="prose">
+      <p>
+        Conferir remissões e numeração prova que o texto se encaixa, não o que
+        ele quer dizer. O passo seguinte, como escreveu
+        <a
+          href="https://mjdotblog.ai/formalization/formalizing-informal-domains/"
+          >Michael Jordan</a
+        >, é decidir o sentido de cada regra onde o texto não decide, e dizer
+        quem decidiu. Fizemos isso num domínio pequeno, em que dá para conferir:
+        quando uma votação da Câmara aprova o que foi posto a voto.
+      </p>
+      <p>
+        A Constituição diz "maioria dos votos, presente a maioria absoluta". Não
+        diz se a abstenção conta, se o Presidente está presente, nem que
+        contagem vale quando o painel e a ata discordam. Escrevemos cada lacuna
+        como uma escolha no Lean, com as alternativas, e aplicamos as regras às {n(
+          leis.sentido.votacoes,
+        )} votações nominais do Plenário de {leis.sentido.de} a {leis.sentido
+          .ate}.
+      </p>
+    </div>
+    <ul class="kpis">
+      <li class="kpi">
+        <span class="kpi-value">{n(leis.sentido.batem)}</span>
+        <span class="kpi-label"
+          >de {n(leis.sentido.votacoes)} dão o resultado que a Câmara declarou</span
+        >
+      </li>
+      <li class="kpi">
+        <span class="kpi-value">{leis.sentido.dependem}</span>
+        <span class="kpi-label">mudam de resultado conforme a leitura</span>
+      </li>
+      <li class="kpi">
+        <span class="kpi-value">{leis.sentido.vencidas}</span>
+        <span class="kpi-label"
+          >tiveram mais Sim do que Não e caíram pela maioria qualificada</span
+        >
+      </li>
+    </ul>
+    <div class="tabela">
+      <table>
+        <thead>
+          <tr
+            ><th scope="col">Lacuna</th><th scope="col">Nossa leitura</th><th
+              scope="col">Quem decide</th
+            ><th scope="col">Votações que ela decide</th></tr
+          >
+        </thead>
+        <tbody>
+          {#each leis.sentido.lacunas as l (l.lacuna)}
+            <tr>
+              <th scope="row">{l.lacuna}</th>
+              <td data-label="Nossa leitura">{l.escolha}</td>
+              <td data-label="Quem decide">{l.fonte}</td>
+              <td data-label="Votações que ela decide">{l.votacoes}</td>
+            </tr>
+          {/each}
+        </tbody>
+      </table>
+    </div>
+    <p class="prose">
+      Nas votações que dependiam dessas leituras, o resultado declarado é o que
+      elas dão. Em quatro, 256 deputados votaram e só o Presidente completava o
+      quórum de 257, e a Câmara declarou o resultado. Isso não é prova
+      independente: algumas regras que leem o registro foram ajustadas depois de
+      vermos as divergências.
+    </p>
+    <h3>Onde a regra e o registro não batem</h3>
+    <ul class="rows">
+      {#each leis.sentido.divergencias as d (d.id)}
+        <li class="row">
+          <div class="row-main">
+            <a class="row-title" href={d.url}>Votação {d.id}</a>
+            <span class="row-text">{d.texto}</span>
+          </div>
+        </li>
+      {/each}
+    </ul>
+    <p class="caveat">
+      O Lean prova as regras para qualquer contagem, fixa estas listas num
+      teorema e prova o critério de cada uma. Qual regra vale para cada votação,
+      e para que lado foi o Sim, é lido do texto do registro por um script, fora
+      da prova.
+    </p>
+  </section>
+
   <section aria-labelledby="comparacao">
     <h2 id="comparacao">Estados Unidos e Brasil</h2>
     <div class="prose">
@@ -771,6 +861,15 @@
             <th scope="row">Erros de sentido</th>
             <td data-label="Lexifina (EUA)">2.365, por leitura confirmada</td>
             <td data-label="Vigia do Povo (Brasil)">Não procurados</td>
+          </tr>
+          <tr>
+            <th scope="row">Sentido das regras</th>
+            <td data-label="Lexifina (EUA)">Não formalizado</td>
+            <td data-label="Vigia do Povo (Brasil)"
+              >Regras de votação da Câmara, com cada lacuna como escolha
+              nomeada:
+              {n(leis.sentido.votacoes)} votações</td
+            >
           </tr>
           <tr>
             <th scope="row">Decisões judiciais</th>
@@ -854,10 +953,11 @@
             O verificador também é completo: uma numeração passa se e só se é 1,
             2, …, n (alíneas: a, b, c, pulando k, w e y), com as letras de
             artigo acrescido no lugar certo. Toda falha aponta o artigo que
-            cita, e a causa é a lei que, pelo texto oficial, revogou o alvo.
-            Aplicar as mesmas decisões do STF duas vezes, ou em outra ordem, dá
-            a mesma situação para cada artigo, e uma decisão a mais nunca apaga
-            uma falha. O conferidor de projetos acusa "acrescenta artigo que já
+            cita. Quando o alvo foi revogado, vetado ou derrubado, a causa é a
+            lei que, pelo texto oficial, lhe deu essa situação. Aplicar as
+            mesmas decisões do STF duas vezes, ou em outra ordem, dá a mesma
+            situação para cada artigo, e uma decisão a mais nunca apaga uma
+            falha. O conferidor de projetos acusa "acrescenta artigo que já
             existe" exatamente quando o artigo já existe.
           </p>
           <p>
@@ -868,6 +968,28 @@
             )} remissões quebradas de todas as leis federais. Se uma lei mudar e uma
             falha surgir ou sumir, a prova deixa de valer até alguém revisar. A numeração
             das outras leis é conferida pelo programa que roda as mesmas funções provadas.
+          </p>
+        </div>
+      </details>
+      <details class="disclosure">
+        <summary>Provado pelo Lean, sobre as regras de votação</summary>
+        <div class="prose">
+          <p>
+            Para qualquer contagem e qualquer das 12 leituras: 257 e 308 são o
+            menor número acima da metade e o menor que alcança três quintos de
+            513; o que passa por três quintos passa por maioria absoluta, e o
+            que passa por maioria absoluta passa por maioria simples; trocar um
+            Não por um Sim nunca tira uma aprovação. Na maioria qualificada,
+            obstruir é o mesmo que votar Não; na simples, a obstrução pode
+            derrubar o quórum que o Não manteria. Abster-se em vez de faltar
+            nunca prejudica a aprovação na leitura do Regimento, mas
+            prejudicaria se a maioria fosse sobre todos os votantes.
+          </p>
+          <p>
+            As listas exatas das {leis.sentido.votacoes - leis.sentido.batem} divergências,
+            das {leis.sentido.dependem} votações que dependem da leitura e das {leis
+              .sentido.vencidas} vencidas pela maioria qualificada são teoremas conferidos
+            pelo núcleo do Lean, sem atalhos.
           </p>
         </div>
       </details>
@@ -898,7 +1020,10 @@
             >, acórdãos de ADI, ADC, ADO e ADPF{#if tj}; Tribunais de Justiça:
               <a href="https://datajud-wiki.cnj.jus.br/api-publica/"
                 >DataJud, CNJ</a
-              >{/if}. Código, dados e todas as listas:
+              >{/if}. Votações:
+            <a href="https://dadosabertos.camara.leg.br/"
+              >dados abertos da Câmara</a
+            >. Código, dados e todas as listas:
             <a href={repo}>pasta direito do repositório</a>.
           </p>
         </div>
@@ -931,8 +1056,12 @@
   .rows + .disclosure,
   .rows + .caveat,
   .rows + .prose,
-  .tabela + .caveat {
+  .tabela + .caveat,
+  .tabela + .prose {
     margin-top: 12px;
+  }
+  .kpis + .tabela {
+    margin-top: 18px;
   }
   .chart .row {
     min-height: 44px;

@@ -50,7 +50,7 @@ e do seu confronto com as decisões do Supremo Tribunal Federal}
 \maketitle
 
 \begin{abstract}
-\noindent Inspirados no trabalho da Lexifina sobre a lei federal dos Estados Unidos~\cite{lexifina-blog,lexifina-x}, formalizamos em Lean~4 a Constituição Federal, o ADCT, a Constituição do Estado de São Paulo, os principais códigos e, depois, todas as 29.161 leis, leis complementares e decretos-leis federais com texto no Senado: 513.530 dispositivos e 55.585 remissões entre eles. O Lean verifica que toda remissão do texto vigente aponta para um dispositivo que existe e está em vigor, e que a numeração segue a Lei Complementar 95/1998. Encontramos \textbf{4.966 falhas em 1.588 leis vigentes}. A lista exata é um teorema verificado pelo kernel do Lean: as 82 falhas das 15 normas principais e as 4.473 falhas de remissão de todas as leis. Em seguida aplicamos ao texto os 7.806 acórdãos de controle concentrado do STF e as suspensões do Senado, e provamos que, sem repristinação, a norma resultante só pode acrescentar falhas ao texto. \textbf{31 dispositivos aparecem no texto oficial como vigentes, sem nenhuma nota, embora o STF os tenha declarado inconstitucionais ou suspendido}; outros 40 valem só com uma leitura que o texto não menciona. Modelamos em Lean a hierarquia das normas e a competência de cada tribunal, da Constituição aos municípios, e provamos que ela não tem ciclo. Datamos cada remissão quebrada: 64\% estavam certas quando foram escritas e quebraram quando um código novo substituiu o antigo; seis leis respondem por 36\% dessas quebras, e 43 correções podem ser feitas já. Também provamos que o verificador é completo (uma numeração passa se e só se é a sequência esperada) e que a aplicação das decisões é idempotente e independe da ordem. Ao contrário do trabalho americano, nenhuma falha aqui depende de leitura humana ou de modelo de linguagem: todas saem de verificações mecânicas reprodutíveis.
+\noindent Inspirados no trabalho da Lexifina sobre a lei federal dos Estados Unidos~\cite{lexifina-blog,lexifina-x}, formalizamos em Lean~4 a Constituição Federal, o ADCT, a Constituição do Estado de São Paulo, os principais códigos e, depois, todas as 29.163 leis, leis complementares e decretos-leis federais com texto no Senado: 513.472 dispositivos e 55.591 remissões entre eles. O Lean verifica que toda remissão do texto vigente aponta para um dispositivo que existe e está em vigor, e que a numeração segue a Lei Complementar 95/1998. Encontramos \textbf{4.967 falhas em 1.588 leis vigentes}. A lista exata é um teorema verificado pelo kernel do Lean: as 82 falhas das 15 normas principais e as 4.470 falhas de remissão de todas as leis. Em seguida aplicamos ao texto os 7.806 acórdãos de controle concentrado do STF e as suspensões do Senado, e provamos que, sem repristinação, a norma resultante só pode acrescentar falhas ao texto. \textbf{31 dispositivos aparecem no texto oficial como vigentes, sem nenhuma nota, embora o STF os tenha declarado inconstitucionais ou suspendido}; outros 40 valem só com uma leitura que o texto não menciona. Modelamos em Lean a hierarquia das normas e a competência de cada tribunal, da Constituição aos municípios, e provamos que ela não tem ciclo. Datamos cada remissão quebrada: 64\% estavam certas quando foram escritas e quebraram quando um código novo substituiu o antigo; seis leis respondem por 36\% dessas quebras, e 43 correções podem ser feitas já. Também provamos que o verificador é completo (uma numeração passa se e só se é a sequência esperada) e que a aplicação das decisões é idempotente e independe da ordem. Ao contrário do trabalho americano, nenhuma falha aqui depende de leitura humana ou de modelo de linguagem: todas saem de verificações mecânicas reprodutíveis.
 \end{abstract}
 
 \section{Introdução}
@@ -65,10 +65,10 @@ Este artigo descreve o mesmo exercício para o Brasil, com uma diferença que o 
   caixa/.style={draw=linha,fill=white,rounded corners=6pt,minimum width=4.2cm,minimum height=1.25cm,align=center,font=\small},
   centro/.style={caixa,draw=verde2,fill=lima,minimum width=6cm},
   seta/.style={-{Stealth[length=7pt]},thick,draw=verde2}]
-\node[caixa] (senado) {\textbf{Texto do Senado}\\29.161 leis, compilação vigente};
+\node[caixa] (senado) {\textbf{Texto do Senado}\\29.163 leis, compilação vigente};
 \node[caixa,right=1.4cm of senado] (stf) {\textbf{Decisões do STF}\\7.806 acórdãos (ADI, ADC, ADO, ADPF)};
 \node[centro,below=1.1cm of $(senado)!0.5!(stf)$] (lean) {\textbf{Lean 4}\\remissões, numeração, aplicação das decisões};
-\node[caixa,below left=1.1cm and -1.6cm of lean] (texto) {\textbf{O texto}\\4.966 falhas};
+\node[caixa,below left=1.1cm and -1.6cm of lean] (texto) {\textbf{O texto}\\4.967 falhas};
 \node[caixa,below right=1.1cm and -1.6cm of lean] (norma) {\textbf{A norma que vale}\\diferenças com o texto};
 \draw[seta] (senado) -- (lean); \draw[seta] (stf) -- (lean);
 \draw[seta] (lean) -- (texto); \draw[seta] (lean) -- (norma);
@@ -84,9 +84,9 @@ Este artigo descreve o mesmo exercício para o Brasil, com uma diferença que o 
 
 \paragraph{Verificações.} (i) \emph{Remissão}: o alvo existe e está vigente; a remissão a uma lei revogada por inteiro também falha. (ii) \emph{Numeração} (LC 95/1998, art.~10): irmãos começam em 1, andam de um em um, acréscimos levam letra (\texttt{54-A}), parágrafo único não convive com parágrafos numerados. A numeração só é verificada nas 2.130 leis vigentes com compilação atualizada; as 25.853 que só têm o texto original mostrariam as alterações posteriores como falhas.
 
-\paragraph{O que é teorema.} O kernel prova, para qualquer norma, que a verificação significa o que o relatório diz (Tabela~\ref{tab:provas}). A lista exata de falhas também é teorema, verificado pelo kernel sem \texttt{native\_decide}: as 82 do núcleo e as 4.473 falhas de remissão das 29 mil leis. Se uma nova versão de uma lei cria ou corrige uma falha, a compilação falha até alguém revisar. O kernel não reduz as funções de texto do Lean, então um script transcreve os dados para números e máscaras de bits; no núcleo, uma ponte provada liga o verificador em números ao verificador sobre textos, e a transcrição é conferida por um programa. Nas 29 mil leis não há ponte: os 146 lotes custam cerca de 7 minutos e 1,9~GB por processo, e sua união é conferida contra a saída do programa \texttt{todas}, que roda as funções provadas em menos de um segundo.
+\paragraph{O que é teorema.} O kernel prova, para qualquer norma, que a verificação significa o que o relatório diz (Tabela~\ref{tab:provas}). A lista exata de falhas também é teorema, verificado pelo kernel sem \texttt{native\_decide}: as 82 do núcleo e as 4.470 falhas de remissão das 29 mil leis. Se uma nova versão de uma lei cria ou corrige uma falha, a compilação falha até alguém revisar. O kernel não reduz as funções de texto do Lean, então um script transcreve os dados para números e máscaras de bits; no núcleo, uma ponte provada liga o verificador em números ao verificador sobre textos, e a transcrição é conferida por um programa. Nas 29 mil leis a ponte também é provada: o programa \texttt{todas} chama uma função, \texttt{verificarRemissaoTodas}, e o teorema \texttt{lote\_ponte} prova que, nas leis de cada lote, ela dá as falhas que o kernel calcula em números. A transcrição de cada um dos 146 lotes é conferida por um programa (\texttt{conferir-todas}). Os lotes custam cerca de 8 minutos de relógio.
 
-\section{O texto oficial tem 4.966 falhas}
+\section{O texto oficial tem 4.967 falhas}
 
 A causa típica é uma lei posterior que renumera ou reescreve um dispositivo sem atualizar os que o citam. A reforma do Código Penal de 1984, sozinha, deixou seis artigos do CPP citando numeração que não existe mais.
 
@@ -99,7 +99,7 @@ A causa típica é uma lei posterior que renumera ou reescreve um dispositivo se
   ytick=data,yticklabel style={font=\small},xticklabel style={font=\small},
   nodes near coords,nodes near coords style={font=\small\bfseries,color=verde},
   every axis plot/.append style={fill=verde2,draw=none}]
-\addplot[fill=verde2,draw=none] coordinates {(3,Cita dispositivo inconstitucional) (68,Numeração fora de ordem) (72,Cita dispositivo vetado) (74,Parágrafo único com §§ numerados) (142,Mesmo número duas vezes) (209,Numeração que pula) (475,Cita dispositivo inexistente) (1352,Cita dispositivo revogado) (2571,Cita lei revogada por inteiro)};
+\addplot[fill=verde2,draw=none] coordinates {(3,Cita dispositivo inconstitucional) (68,Numeração fora de ordem) (72,Cita dispositivo vetado) (74,Parágrafo único com §§ numerados) (146,Mesmo número duas vezes) (209,Numeração que pula) (475,Cita dispositivo inexistente) (1352,Cita dispositivo revogado) (2568,Cita lei revogada por inteiro)};
 \end{axis}
 \end{tikzpicture}
 \caption{Falhas nas leis federais vigentes, por tipo (\texttt{resultados/todas.tsv}).}
@@ -127,7 +127,7 @@ A compilação do Senado também tem erros de digitação na numeração: ``Art.
 
 \subsection{Quando e por quem as remissões quebraram}
 
-A ficha de cada lei na API do Senado registra quem revogou ou alterou cada dispositivo e quando. Com ela datamos as 4.473 falhas de remissão: o ano em que a remissão foi escrita (pela nota ``redação dada pela Lei~X'' ou pela data da lei) e o ano em que o alvo deixou de existir ou de valer, contando revogações com efeito adiado, como a da Lei 8.666/1993, que vigorou até 30/12/2023.
+A ficha de cada lei na API do Senado registra quem revogou ou alterou cada dispositivo e quando. Com ela datamos as 4.470 falhas de remissão: o ano em que a remissão foi escrita (pela nota ``redação dada pela Lei~X'' ou pela data da lei) e o ano em que o alvo deixou de existir ou de valer, contando revogações com efeito adiado, como a da Lei 8.666/1993, que vigorou até 30/12/2023.
 
 \begin{table}[h]
 \centering\small
@@ -136,12 +136,12 @@ A ficha de cada lei na API do Senado registra quem revogou ou alterou cada dispo
 Classe & Remissões & \% \\
 \midrule
 Escrita certa, quebrou depois & 2.844 & 64 \\
-Escrita e quebrada no mesmo ano & 966 & 22 \\
+Escrita e quebrada no mesmo ano & 962 & 22 \\
 Já nasceu quebrada & 404 & 9 \\
-Sem data (quase toda na CF e no ADCT, sem notas) & 259 & 6 \\
+Sem data (quase toda na CF e no ADCT, sem notas) & 260 & 6 \\
 \bottomrule
 \end{tabular}
-\caption{Quando cada remissão quebrou (\texttt{resultados/quebras.tsv}). Das 966 do mesmo ano, 628 são cláusulas de revogação que citam o que revogam; das 404 que nasceram quebradas, a maioria é referência histórica deliberada (``instituído pela Lei~10.836'').}
+\caption{Quando cada remissão quebrou (\texttt{resultados/quebras.tsv}). Das 962 do mesmo ano, 624 são cláusulas de revogação que citam o que revogam; das 404 que nasceram quebradas, a maioria é referência histórica deliberada (``instituído pela Lei~10.836'').}
 \end{table}
 
 Nos Estados Unidos, a Lexifina atribui as quebras sobretudo a leis que alteram dezenas de outras~\cite{lexifina-blog}. Aqui o padrão é outro: só 13,9\% das 2.703 quebras posteriores vêm de leis cuja ementa começa por ``Altera'', ``Revoga'' ou ``Acrescenta''. As quebras se concentram em leis que substituem um código ou um regime inteiro:
@@ -329,14 +329,14 @@ Seis projetos mexem em lei que já está quebrada ou foi decidida pelo STF. O PL
 \toprule
  & Lexifina (EUA)~\cite{lexifina-blog,lexifina-repo} & Este trabalho (Brasil) \\
 \midrule
-Corpus & Constituição, US Code e CFR: 302.443 seções & CF, Constituição de SP e 29.161 leis federais: 513.530 dispositivos \\
-Remissões verificadas & 1.214.903 & 55.585 \\
-Falhas de estrutura & 26.186 provadas no Lean & 4.966, todas as de remissão e as 82 do núcleo fixadas num teorema do kernel \\
+Corpus & Constituição, US Code e CFR: 302.443 seções & CF, Constituição de SP e 29.163 leis federais: 513.472 dispositivos \\
+Remissões verificadas & 1.214.903 & 55.591 \\
+Falhas de estrutura & 26.186 provadas no Lean & 4.967, todas as de remissão e as 82 do núcleo fixadas num teorema do kernel \\
 Erros de sentido & 2.365, por leitura confirmada por segunda leitura & Não procurados \\
 Decisões judiciais & Precedentes da Suprema Corte no conjunto & 7.806 acórdãos do STF aplicados ao texto, com teorema de monotonicidade \\
 Origem das quebras & Leis que alteram dezenas de outras & Códigos e regimes novos que substituem os antigos \\
 Projetos de lei & Um projeto (H.R.~930): 7 erros & 175 projetos: 87 achados em 54 \\
-Lean & 4.35, sem \texttt{native\_decide} & 4.36; listas de falhas por \texttt{decide}; \texttt{native\_decide} só para os textos de detalhe \\
+Lean & 4.35, sem \texttt{native\_decide} & 4.36; tudo pelo kernel, sem \texttt{native\_decide} \\
 \bottomrule
 \end{tabularx}
 \caption{Números da Lexifina segundo o texto de 5/12/2026; o repositório deles foi revisto depois, com contagens diferentes~\cite{lexifina-repo}.}
@@ -372,13 +372,13 @@ Teorema & Enunciado \\
 \texttt{cadeia\_correta}, \texttt{cadeia\_completa} & A busca de cadeias devolve um caminho real e mínimo até a falha, e acha todo caminho. \\
 \texttt{msort\_eq}, \texttt{falhas\_ponte} & O verificador em números (máscaras de bits, merge sort com combustível) dá as mesmas falhas que o verificador sobre textos. \\
 \texttt{falhas\_do\_corpus\_kernel} & As falhas do núcleo são exatamente as 82 listadas, em tipo, norma e dispositivo (\texttt{decide}, dada a transcrição conferida por \texttt{lake exe conferir}). \\
-lotes de \texttt{KTodas} & Em 146 lotes de 200 leis, a lista exata de falhas de remissão de cada lote (\texttt{decide}); a união é igual às 4.473 de \texttt{todas.tsv}. \\
+lotes de \texttt{KTodas} & Em 146 lotes de 200 leis, a lista exata de falhas de remissão de cada lote (\texttt{decide}); a união é igual às 4.470 de \texttt{todas.tsv}, e \texttt{lote\_ponte} as liga à função que o programa usa. \\
 \bottomrule
 \end{tabularx}
 \caption{\label{tab:provas}Os teoremas sobre o verificador usam só os axiomas padrão do Lean (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}).}
 \end{table}
 
-\noindent As provas de completude acharam dois comportamentos do verificador que talvez não sejam os desejados: um grupo com dois parágrafos únicos não recebe falha, e um grupo pode começar em \texttt{1-A} sem ter \texttt{1}. Ficam registrados como achados sobre o verificador. Para levar as listas ao kernel, não reescrevemos o leitor de arquivos: transcrevemos os dados já lidos para números e provamos a equivalência no ponto em que importa, a função que calcula as falhas.
+\noindent As provas de completude acharam dois casos que o verificador deixava passar: um grupo com dois parágrafos únicos e um grupo que começa em \texttt{1-A} sem ter \texttt{1}. Corrigimos o verificador: o primeiro é repetição e o segundo é lacuna (LC 95/1998, art.~12, III, b), e uma numeração passa se e só se é 1, 2, \ldots, n, sem exceção. Para levar as listas ao kernel, não reescrevemos o leitor de arquivos: transcrevemos os dados já lidos para números e provamos a equivalência no ponto em que importa, a função que calcula as falhas.
 
 \noindent Não está provado:
 \begin{itemize}[nosep]
