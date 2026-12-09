@@ -1,0 +1,38 @@
+questao	teste	n	estatistica	p	p_holm	q_bh
+Q1	partido do 1º autor × ter achado (qui² por permutação, partidos ≥5 projetos + outros)	158	X²=17.33	0.1791	1	0.3314
+Q1	autor deputado × demais (Fisher)	175	OR=2.22	0.2764	1	0.4504
+Q1	tema «Direitos Humanos e Minorias» × resto (Fisher)	175	OR=0.53	0.0911	1	0.1983
+Q1	tema «Saúde» × resto (Fisher)	175	OR=0.78	0.6683	1	0.8134
+Q1	tema «Direito Penal e Processual Penal» × resto (Fisher)	175	OR=4.21	0.0011	0.0258	0.0028
+Q1	tema «Finanças Públicas e Orçamento» × resto (Fisher)	175	OR=0.67	0.4907	1	0.7122
+Q1	tema «Administração Pública» × resto (Fisher)	175	OR=0.58	0.4675	1	0.7122
+Q1	tema «Defesa e Segurança» × resto (Fisher)	175	OR=0.82	0.8082	1	0.8307
+Q1	tema «Homenagens e Datas Comemorativas» × resto (Fisher)	175	OR=0.42	0.28	1	0.4504
+Q1	tema «Educação» × resto (Fisher)	175	OR=1.14	0.7927	1	0.8307
+Q1	tema «Trabalho e Emprego» × resto (Fisher)	175	OR=1.44	0.543	1	0.7175
+Q1	tema «Arte, Cultura e Religião» × resto (Fisher)	175	OR=0.19	0.1079	1	0.215
+Q1	tema «Viação, Transporte e Mobilidade» × resto (Fisher)	175	OR=0.73	0.757	1	0.8307
+Q1	tema «Direito Civil e Processual Civil» × resto (Fisher)	175	OR=1.53	0.5005	1	0.7122
+Q1	tema «Economia» × resto (Fisher)	175	OR=0.27	0.2778	1	0.4504
+Q1	tema «Meio Ambiente e Desenvolvimento Sustentável» × resto (Fisher)	175	OR=1.36	0.7035	1	0.8134
+Q1	tema «Direito Penal e Processual Penal» × resto, só projetos que alteram norma (Fisher)	105	OR=2.76	0.0388	0.8531	0.0897
+Q1	altera norma × não altera (Fisher)	175	OR=15.00	5.593e-10	1.622e-08	2.299e-09
+Q1/Q3	teve votação × não teve (Fisher)	175	OR=1.22	0.6836	1	0.8134
+Q1/Q3	aprovado em votação × não (Fisher)	175	OR=1.36	0.5307	1	0.7175
+Q1	apresentado antes de 2026 × em 2026 (Fisher)	175	OR=1.24	0.7974	1	0.8307
+Q1	Spearman achados × artigos (permutação)	175	rho=0.036	0.6391	1	0.8134
+Q1	Spearman achados × dispositivos alterados (permutação)	175	rho=0.426	0.0002	0.0052	0.0005691
+Q1	Spearman achados × remissões (permutação)	175	rho=0.302	0.0002	0.0052	0.0005691
+Q4	norma com falha de remissão × década (qui², normas com ≥1 remissão)	6011	X²=153.7, gl=9	1.477e-28	4.725e-27	9.105e-28
+Q4	norma com falha de remissão × governo (qui², normas com ≥1 remissão)	6023	X²=184.9, gl=20	1.087e-28	3.586e-27	8.042e-28
+Q4	taxa de falhas por remissão DEL ÷ LEI	5879	RR=1.52	5.133e-07	1.437e-05	1.752e-06
+Q4	taxa de falhas por remissão LCP ÷ LEI	4918	RR=0.45	0.000598	0.0144	0.0016
+Q4	taxa de falhas por remissão compiladas ÷ só original	6023	RR=0.70	5.209e-07	1.437e-05	1.752e-06
+Q4	Spearman ano × falhas/100 remissões (normas com ≥1 remissão)	6023	rho=0.021	0.1104	1	0.215
+Q4	Spearman dispositivos × falhas/100 remissões (normas com ≥1 remissão)	6023	rho=0.230	3.11e-71	1.12e-69	5.754e-70
+Q4	Spearman remissões × falhas de remissão (contagem; normas com ≥1 remissão)	6023	rho=0.408	7.949e-220	2.941e-218	2.941e-218
+Q4	Spearman emendas × falhas/100 remissões (compiladas com ≥1 remissão)	1736	rho=0.271	1.465e-29	4.982e-28	1.355e-28
+Q4	Spearman emendas × falhas de numeração/100 dispositivos (compiladas)	2084	rho=0.214	1.374e-22	4.26e-21	7.264e-22
+Q4	Spearman dispositivos × falhas de numeração/100 dispositivos (compiladas)	2084	rho=0.291	2.866e-40	1.003e-38	3.535e-39
+Q4	Spearman ano × falhas de numeração/100 dispositivos (compiladas)	2084	rho=0.004	0.8628	1	0.8628
+Q4	dispositivo atingido pelo STF: norma anterior × posterior a 5/10/1988 (Fisher)	460321	OR=0.32	1.891e-12	5.674e-11	8.748e-12

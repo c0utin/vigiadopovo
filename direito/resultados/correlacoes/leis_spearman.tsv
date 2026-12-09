@@ -1,0 +1,8 @@
+correlacao	n	rho	ic95_inf	ic95_sup	p_normal
+ano × falhas/100 remissões (normas com ≥1 remissão)	6023	0.0206	-0.0062	0.0473	0.1104
+dispositivos × falhas/100 remissões (normas com ≥1 remissão)	6023	0.23	0.2045	0.2552	3.11e-71
+remissões × falhas de remissão (contagem; normas com ≥1 remissão)	6023	0.4078	0.3853	0.4299	7.949e-220
+emendas × falhas/100 remissões (compiladas com ≥1 remissão)	1736	0.2711	0.2242	0.3166	1.465e-29
+emendas × falhas de numeração/100 dispositivos (compiladas)	2084	0.2143	0.1704	0.2573	1.374e-22
+dispositivos × falhas de numeração/100 dispositivos (compiladas)	2084	0.2911	0.2488	0.3322	2.866e-40
+ano × falhas de numeração/100 dispositivos (compiladas)	2084	0.0038	-0.0417	0.0493	0.8628
