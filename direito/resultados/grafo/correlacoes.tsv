@@ -1,0 +1,8 @@
+teste	amostra	spearman_rho	p_permutacao_1999	p_holm
+leis: dispositivos derrubados pelo STF x falhas de remissão por remissão	1349 leis vigentes com 10+ remissões	0.047	0.0835	0.2505
+leis: decisões do STF (inclui interpretação conforme) x falhas por remissão	1349 leis vigentes com 10+ remissões	0.058	0.0375	0.1500
+leis: tem dispositivo derrubado (0/1) x falhas por remissão	1349 leis vigentes com 10+ remissões	0.047	0.0955	0.2505
+artigos da CF: emendas x remissões quebradas que recebem	276 artigos	0.183	0.0025	0.0125
+artigos da CF: emendas x remissões quebradas por remissão recebida	88 artigos com 5+ remissões	0.147	0.1685	0.2505
+artigos da CF: emendas x remissões recebidas (controle)	276 artigos	0.553	0.0005	0.0035
+artigos da CF: emendas x decisões que derrubam norma estadual/municipal	276 artigos	0.356	0.0005	0.0035

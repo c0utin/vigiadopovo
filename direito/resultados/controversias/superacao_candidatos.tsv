@@ -1,0 +1,128 @@
+gerador	processo	data	norma_derrubada	norma_posterior	data_ou_ano_posterior	o_que_mudou	similaridade	rotulo	motivo
+A	ADI 513	1991-06-14	LEI-8134-1990 art.11/par.unico (nula)	Lei nº 8.383 de 30/12/1991	1991-12-30	Revogação art.11/par.unico		adequacao	revoga o parágrafo anulado
+A	ADI 571 MC	1991-11-28	LEI-8197-1991 art.4/par.unico (suspensa)	Lei nº 9.081 de 19/07/1995	1995-07-19	Alteração art.4		sem-relacao	só o caput do art. 4º: «O caput do art. 4º da Lei nº 8.197 ... passa a vigorar»; a cautelar era sobre o parágrafo único
+A	ADI 492	1992-11-12	L8112 art.240 (expressao)	Lei nº 9.527 de 10/12/1997	1997-12-10	Alteração art.240/ali.d		adequacao	alínea anulada revogada: «d) (Revogada pela Lei nº 9.527, de 10/12/1997)»
+A	ADI 492	1992-11-12	L8112 art.240 (expressao)	Lei nº 9.527 de 10/12/1997	1997-12-10	Alteração art.240/ali.e		adequacao	alínea anulada revogada
+A	ADI 492	1992-11-12	L8112 art.240 (expressao)	Medida Provisória nº 873 de 01/03/2019	2019-03-01	Revogação art.240/ali.c		sem-relacao	alínea c (desconto em folha), não a anulada
+A	ADI 790	1993-02-26	LEI-8162-1991 art.9 (nula)	Lei nº 8.688 de 21/07/1993	1993-07-21	Revogação art.9		nao-rotulado	
+A	ADI 574	1993-06-03	LEI-3765-1960 art.7 (nula)	Medida Provisória nº 2.131 de 28/12/2000	2000-12-28	Alteração art.7		nao-rotulado	
+A	ADI 574	1993-06-03	LEI-3765-1960 art.7 (nula)	Medida Provisória nº 2.188-7 de 28/06/2001	2001-06-28	Alteração art.7		nao-rotulado	
+A	ADI 574	1993-06-03	LEI-3765-1960 art.7 (nula)	Medida Provisória nº 2.215-10 de 31/08/2001	2001-08-31	Alteração art.7		nao-rotulado	
+A	ADI 574	1993-06-03	LEI-3765-1960 art.7 (nula)	Lei nº 13.954 de 16/12/2019	2019-12-16	Alteração art.7		nao-rotulado	
+A	ADI 574	1993-06-03	LEI-3765-1960 art.7 (nula)	Lei nº 13.954 de 16/12/2019	2019-12-16	Revogação art.7/inc.I/ali.b		nao-rotulado	
+A	ADI 574	1993-06-03	LEI-3765-1960 art.7 (nula)	Lei nº 13.954 de 16/12/2019	2019-12-16	Revogação art.7/inc.III/ali.b		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.516-2 de 24/10/1996	1996-10-24	Alteração art.22		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.485-31 de 31/10/1996	1996-10-31	Alteração art.22		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.523-1 de 12/11/1996	1996-11-12	Alteração art.22		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.537 de 18/12/1996	1996-12-18	Alteração art.22		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.546-21 de 10/07/1997	1997-07-10	Alteração art.22		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.596-14 de 10/11/1997	1997-11-10	Alteração art.22		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.729 de 02/12/1998	1998-12-02	Alteração art.22		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Lei nº 9.876 de 26/11/1999	1999-11-26	Alteração art.22		nao-rotulado	
+A	ADI 1116	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 680 de 06/07/2015	2015-07-06	Alteração art.22/inc.I		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.516-2 de 24/10/1996	1996-10-24	Alteração art.22		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.485-31 de 31/10/1996	1996-10-31	Alteração art.22		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.523-1 de 12/11/1996	1996-11-12	Alteração art.22		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.537 de 18/12/1996	1996-12-18	Alteração art.22		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.546-21 de 10/07/1997	1997-07-10	Alteração art.22		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.596-14 de 10/11/1997	1997-11-10	Alteração art.22		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.729 de 02/12/1998	1998-12-02	Alteração art.22		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Lei nº 9.876 de 26/11/1999	1999-11-26	Alteração art.22		nao-rotulado	
+A	ADI 1108	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 680 de 06/07/2015	2015-07-06	Alteração art.22/inc.I		nao-rotulado	
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.516-2 de 24/10/1996	1996-10-24	Alteração art.22		nao-lido	reedição de MP
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.485-31 de 31/10/1996	1996-10-31	Alteração art.22		nao-lido	reedição de MP
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.523-1 de 12/11/1996	1996-11-12	Alteração art.22		nao-lido	reedição de MP
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.537 de 18/12/1996	1996-12-18	Alteração art.22		nao-lido	reedição de MP
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.546-21 de 10/07/1997	1997-07-10	Alteração art.22		nao-lido	reedição de MP
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.596-14 de 10/11/1997	1997-11-10	Alteração art.22		nao-lido	reedição de MP
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 1.729 de 02/12/1998	1998-12-02	Alteração art.22		nao-lido	reedição de MP
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Lei nº 9.876 de 26/11/1999	1999-11-26	Alteração art.22		superacao	inciso III volta a tributar contribuintes individuais, depois da EC 20/1998 (caso na lista de casos)
+A	ADI 1102	1995-10-05	LEI-8212-1991 art.22/inc.I (expressao)	Medida Provisória nº 680 de 06/07/2015	2015-07-06	Alteração art.22/inc.I		nao-lido	MP do Programa de Proteção ao Emprego
+A	ADI 609	1996-02-08	L8112 art.101/par.unico (nula)	Medida Provisória nº 1.522-6 de 03/04/1997	1997-04-03	Revogação art.101/par.unico		adequacao	revoga o parágrafo anulado
+A	ADI 609	1996-02-08	L8112 art.101/par.unico (nula)	Medida Provisória nº 1.573-7 de 02/05/1997	1997-05-02	Revogação art.101/par.unico		adequacao	revoga o parágrafo anulado
+A	ADI 609	1996-02-08	L8112 art.101/par.unico (nula)	Medida Provisória nº 1.573-12 de 26/09/1997	1997-09-26	Alteração art.101		adequacao	mesma cadeia de MPs que revogou o parágrafo
+A	ADI 609	1996-02-08	L8112 art.101/par.unico (nula)	Medida Provisória nº 1.595-14 de 10/11/1997	1997-11-10	Revogação art.101/par.unico		adequacao	revoga o parágrafo anulado; hoje «(Revogado pela Lei nº 9.527, de 10/12/1997)»
+A	ADI 609	1996-02-08	L8112 art.101/par.unico (nula)	Medida Provisória nº 2.129-7 de 27/03/2001	2001-03-27	Alteração art.101/par.unico		nao-lido	reedição de MP
+A	ADI 449	1996-08-29	L8112 art.251 (nula)	Medida Provisória nº 1.522-6 de 03/04/1997	1997-04-03	Revogação art.251		adequacao	revoga o artigo anulado
+A	ADI 449	1996-08-29	L8112 art.251 (nula)	Medida Provisória nº 1.573-7 de 02/05/1997	1997-05-02	Revogação art.251		adequacao	revoga o artigo anulado
+A	ADI 449	1996-08-29	L8112 art.251 (nula)	Medida Provisória nº 1.595-14 de 10/11/1997	1997-11-10	Revogação art.251		adequacao	revoga o artigo anulado
+A	ADI 449	1996-08-29	L8112 art.251 (nula)	Lei nº 9.527 de 10/12/1997	1997-12-10	Alteração art.251		adequacao	hoje «Art. 251. (Revogado pela Lei nº 9.527, de 10/12/1997)»
+A	ADI 1103	1996-12-18	LEI-8870-1994 art.25/par.2 (nula)	Lei nº 10.256 de 09/07/2001	2001-07-09	Alteração art.25		reedicao-corrigida	a mesma lei criou o art. 22-A da Lei 8.212 (agroindústria sobre receita bruta) depois da EC 20 (caso na lista)
+A	ADI 1103	1996-12-18	LEI-8870-1994 art.25/par.2 (nula)	Lei nº 10.256 de 09/07/2001	2001-07-09	Revogação art.25/par.2		adequacao	revoga o parágrafo anulado
+A	ADI 1758	2004-11-10	LEI-9532-1997 art.28 (expressao)	Medida Provisória nº 1.184 de 28/08/2023	2023-08-28	Revogação art.28		adequacao	revoga o artigo
+A	ADI 1758	2004-11-10	LEI-9532-1997 art.28 (expressao)	Lei nº 14.754 de 12/12/2023	2023-12-12	Revogação art.28		adequacao	revoga o artigo
+A	ADI 1105	2006-05-17	LEI-8906-1994 art.7/inc.IX (nula)	Lei nº 11.767 de 07/08/2008	2008-08-07	Alteração art.7		sem-relacao	inciso II (inviolabilidade do escritório), não o IX
+A	ADI 1105	2006-05-17	LEI-8906-1994 art.7/inc.IX (nula)	Lei nº 13.245 de 12/01/2016	2016-01-12	Alteração art.7		sem-relacao	inciso XIV (acesso a autos de investigação)
+A	ADI 1105	2006-05-17	LEI-8906-1994 art.7/inc.IX (nula)	Lei nº 14.365 de 02/06/2022	2022-06-02	Alteração art.7		nao-verificavel	acrescentou «IX-A – (VETADO)» ao lado do IX anulado; o texto vetado não foi lido
+A	ADI 1194	2009-05-20	LEI-8906-1994 art.24/par.3 (nula)	Lei nº 14.365 de 02/06/2022	2022-06-02	Alteração art.24		nao-rotulado	
+A	ADI 1194	2009-05-20	LEI-8906-1994 art.24/par.3 (nula)	Lei nº 15.472 de 21/07/2026	2026-07-21	Alteração art.24		nao-rotulado	
+A	ADI 3096	2010-06-16	LEI-10741-2003 art.94 (expressao)	Lei nº 15.163 de 03/07/2025	2025-07-03	Alteração art.94		nao-rotulado	
+A	ADI 3096	2010-06-16	LEI-10741-2003 art.94 (expressao)	Lei nº 15.163 de 03/07/2025	2025-07-03	Acréscimo art.94/par.unico		nao-rotulado	
+A	ADPF 156	2011-08-18	CLT art.636/par.1 (nao-recepcionada)	Medida Provisória nº 905 de 11/11/2019	2019-11-11	Alteração art.636		nao-rotulado	
+A	ADI 3237	2014-03-26	LEI-8745-1993 art.2/inc.VI (expressao)	Medida Provisória nº 885 de 17/06/2019	2019-06-17	Acréscimo art.2/inc.VI/ali.n		sem-relacao	nova hipótese de contratação temporária
+A	ADI 3237	2014-03-26	LEI-8745-1993 art.2/inc.VI (expressao)	Lei nº 13.886 de 17/10/2019	2019-10-17	Acréscimo art.2/inc.VI/ali.n		sem-relacao	nova hipótese de contratação temporária
+A	ADI 3237	2014-03-26	LEI-8745-1993 art.2/inc.VI (expressao)	Medida Provisória nº 922 de 28/02/2020	2020-02-28	Alteração art.2		nao-lido	MP que alterou o art. 2º
+A	ADI 3237	2014-03-26	LEI-8745-1993 art.2/inc.VI (expressao)	Lei nº 14.600 de 19/06/2023	2023-06-19	Alteração art.2/inc.VI/ali.m		sem-relacao	alínea m, não d nem g
+A	ADI 4650	2015-09-17	LEI-9096-1995 art.39 (expressao)	Lei nº 13.165 de 29/09/2015	2015-09-29	Alteração art.39/par.3		nao-rotulado	
+A	ADI 4650	2015-09-17	LEI-9096-1995 art.39 (expressao)	Lei nº 13.165 de 29/09/2015	2015-09-29	Acréscimo art.39/par.3/inc.I		nao-rotulado	
+A	ADI 4650	2015-09-17	LEI-9096-1995 art.39 (expressao)	Lei nº 13.165 de 29/09/2015	2015-09-29	Acréscimo art.39/par.3/inc.II		nao-rotulado	
+A	ADI 4650	2015-09-17	LEI-9096-1995 art.39 (expressao)	Lei nº 13.165 de 29/09/2015	2015-09-29	Acréscimo art.39/par.3/inc.III		nao-rotulado	
+A	ADI 4650	2015-09-17	LEI-9096-1995 art.39 (expressao)	Lei nº 13.877 de 27/09/2019	2019-09-27	Alteração art.39		nao-rotulado	
+A	ADI 5105	2015-10-01	LE art.47/par.2 (expressao)	Lei nº 14.211 de 01/10/2021	2021-10-01	Alteração art.47/par.2/inc.I		nao-rotulado	
+A	ADI 1627	2016-08-18	LEI-9424-1996 art.10/inc.II (expressao)	Lei nº 14.817 de 16/01/2024	2024-01-16	Revogação art.10/inc.II		nao-rotulado	
+A	ADI 1931	2018-02-07	LEI-9656-1998 art.10/par.2 (nula)	Medida Provisória nº 1.067 de 02/09/2021	2021-09-02	Alteração art.10		sem-relacao	rol de procedimentos da ANS, não o § 2º anulado
+A	ADI 1931	2018-02-07	LEI-9656-1998 art.10/par.2 (nula)	Lei nº 14.307 de 03/03/2022	2022-03-03	Alteração art.10		sem-relacao	idem
+A	ADI 5617	2018-03-15	LEI-9096-1995 art.44/par.7 (nula)	Lei nº 13.877 de 27/09/2019	2019-09-27	Alteração art.44		sem-relacao	inciso V; os §§ 5º-A e 7º seguem marcados como inconstitucionais
+A	ADI 5394	2018-03-22	LE art.28/par.12 (expressao)	Lei nº 13.877 de 27/09/2019	2019-09-27	Alteração art.28/par.12		adequacao	nova redação do § 12 sem a expressão «sem individualização dos doadores»
+A	ADI 5855	2019-04-10	LEI-6015-1973 art.29 (expressao)	Lei nº 14.382 de 27/06/2022	2022-06-27	Acréscimo Vetado art.29/par.5		nao-rotulado	
+A	ADI 5855	2019-04-10	LEI-6015-1973 art.29 (expressao)	Lei nº 14.711 de 30/10/2023	2023-10-30	Acréscimo art.29/par.6		nao-rotulado	
+A	ADI 1220	2019-12-19	LEI-8177-1991 art.39/par.2 (nula)	Lei nº 14.020 de 06/07/2020	2020-07-06	Alteração Vetada art.39		nao-verificavel	alteração vetada do caput; texto vetado não lido
+A	ADI 5628	2020-08-24	LEI-10336-2001 art.1-A (expressao)	Medida Provisória nº 1.112 de 31/03/2022	2022-03-31	Acréscimo art.1-A/par.16		nao-rotulado	
+A	ADI 5628	2020-08-24	LEI-10336-2001 art.1-A (expressao)	Lei nº 14.440 de 02/09/2022	2022-09-02	Acréscimo art.1-A/par.16		nao-rotulado	
+A	ADPF 492	2020-09-30	DEL-204-1967 art.1 (expressao)	Lei nº 14.790 de 29/12/2023	2023-12-29	Revogação art.1		adequacao	revoga o monopólio da União sobre loterias derrubado na ADPF 492
+A	ADPF 492	2020-09-30	DEL-204-1967 art.1 (expressao)	Lei nº 14.790 de 29/12/2023	2023-12-29	Revogação art.1/par.unico		adequacao	idem
+A	ADPF 492	2020-09-30	DEL-204-1967 art.32 (expressao)	Lei nº 14.790 de 29/12/2023	2023-12-29	Revogação art.32		nao-rotulado	
+A	ADPF 492	2020-09-30	DEL-204-1967 art.32 (expressao)	Lei nº 14.790 de 29/12/2023	2023-12-29	Revogação art.32/par.1		nao-rotulado	
+A	ADPF 492	2020-09-30	DEL-204-1967 art.32 (expressao)	Lei nº 14.790 de 29/12/2023	2023-12-29	Revogação art.32/par.2		nao-rotulado	
+A	ADI 5337	2021-03-01	LEI-12587-2012 art.12-A (expressao)	Lei nº 15.271 de 26/11/2025	2025-11-26	Alteração art.12-A		nao-rotulado	
+A	ADI 5337	2021-03-01	LEI-12587-2012 art.12-A (expressao)	Lei nº 15.271 de 26/11/2025	2025-11-26	Revogação art.12-A/par.1		nao-rotulado	
+A	ADI 5337	2021-03-01	LEI-12587-2012 art.12-A (expressao)	Lei nº 15.271 de 26/11/2025	2025-11-26	Revogação art.12-A/par.2		nao-rotulado	
+A	ADI 5337	2021-03-01	LEI-12587-2012 art.12-A (expressao)	Lei nº 15.271 de 26/11/2025	2025-11-26	Revogação art.12-A/par.3		nao-rotulado	
+A	ADI 7020	2022-12-17	LEI-8906-1994 art.37 (nula)	Lei nº 14.612 de 03/07/2023	2023-07-03	Alteração art.37/inc.I		sem-relacao	nova redação do inciso I; ainda cita o intervalo «XVII a XXV» do art. 34, que inclui o XXIII anulado
+A	ADI 5835	2023-06-05	LCP-116-2003 art.3 (expressao)	Lei Complementar nº 218 de 24/09/2025	2025-09-24	Alteração art.3/inc.III		nao-rotulado	
+A	Res. SF 5/2012	2012-02-15	LEI-11343-2006 art.33/par.4 (expressao)	Lei nº 13.840 de 05/06/2019	2019-06-05	Alteração Vetada art.33/par.4		nao-rotulado	
+A	Res. SF 26/2005	2005-06-21	LEI-8212-1991 art.12/inc.I/ali.h (suspensa)	Lei nº 11.718 de 20/06/2008	2008-06-20	Alteração art.12		nao-rotulado	
+A	Res. SF 26/2005	2005-06-21	LEI-8212-1991 art.12/inc.I/ali.h (suspensa)	Lei nº 12.873 de 24/10/2013	2013-10-24	Alteração art.12		nao-rotulado	
+A	Res. SF 26/2005	2005-06-21	LEI-8212-1991 art.12/inc.I/ali.h (suspensa)	Lei nº 15.072 de 26/12/2024	2024-12-26	Alteração art.12		nao-rotulado	
+B	ADC 49	2021-04-19	LCP-87-1996	LCP-204-2023	2023	Altera a Lei Complementar nº 87, de 13 de setembro de 1996 (Lei Kandir), para vedar a incidência do Imposto sobre Operações relativas à Circulação de Mercadoria	0.261	adequacao	veda o ICMS no deslocamento entre estabelecimentos do mesmo titular, como decidiu a ADC 49
+B	ADI 1105	2006-05-17	LEI-8906-1994	LEI-13245-2016	2016	Altera o art. 7º da Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Ordem dos Advogados do Brasil).	0.266	sem-relacao	outro inciso do art. 7º
+B	ADI 1417	1999-08-02	LEI-9715-1998	LEI-10676-2003	2003	Dispõe sobre a contribuição para o Programa de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e da Contribuição para Seguridade S	0.325	mesmo-tema	PIS/Pasep
+B	ADI 1627	2016-08-18	LEI-9424-1996	LEI-14337-2022	2022	Abre ao Orçamento Fiscal da União, em favor de Transferências a Estados, Distrito Federal e Municípios, crédito especial no valor de R$ 7.676.200.000,00, para o	0.206	sem-relacao	crédito orçamentário
+B	ADI 1758	2004-11-10	LEI-9532-1997	LEI-12469-2011	2011	Altera os valores constantes da tabela do Imposto sobre a Renda da Pessoa Física e altera as Leis nºs 11.482, de 31 de maio de 2007, 7.713, de 22 de dezembro de	0.203	sem-relacao	tabela do IR
+B	ADI 2348 MC	2000-12-07	MPV-2037	LCP-134-2010	2010	Dispõe sobre a composição do Conselho de Administração da Superintendência da Zona Franca de Manaus; revoga a Lei Complementar no 68, de 13 de junho de 1991; e	0.328	mesmo-tema	Zona Franca de Manaus
+B	ADI 2446	2022-04-11	LCP-104-2001	EMC-132-2023	2023	Altera o Sistema Tributário Nacional.	0.257	sem-relacao	reforma tributária
+B	ADI 2588	2013-04-10	MPV-2158	LEI-12832-2013	2013	Altera dispositivos das Leis nºs 10.101, de 19 de dezembro de 2000, que dispõe sobre a participação dos trabalhadores nos lucros ou resultados da empresa, e 9.2	0.226	sem-relacao	PLR
+B	ADI 306	1996-10-23	LEI-7872-1989	LEI-9697-1998	1998	Cria Juntas de Conciliação e Julgamento na 2ª Região da Justiça do Trabalho, define jurisdição e dá outras providências.	0.239	mesmo-tema	juntas de conciliação
+B	ADI 3273	2005-03-16	LEI-9478-1997	LEI-13586-2017	2017	Dispõe sobre o tratamento tributário das atividades de exploração e de desenvolvimento de campo de petróleo ou de gás natural; institui regime tributário especi	0.306	mesmo-tema	petróleo; tributação
+B	ADI 3964 MC	2007-12-12	MPV-394	LEI-11706-2008	2008	Altera e acresce dispositivos à Lei nº 10.826, de 22 de dezembro de 2003, que dispõe sobre registro, posse e comercialização de armas de fogo e munição e sobre	0.271	mesmo-tema	Estatuto do Desarmamento; a prorrogação de prazo suspensa na MP 394 não foi achada no texto da lei
+B	ADI 4151	2023-11-27	LEI-11457-2007, LEI-11907-2009, MPV-440	LEI-15095-2025	2025	Dispõe sobre a criação de cargos em comissão e a transformação de cargos de Técnico e de Analista em cargos em comissão, no âmbito do Conselho Nacional do Minis	0.222	sem-relacao	cargos do CNJ
+B	ADI 4173	2018-12-19	LEI-10029-2000	LEI-14751-2023	2023	Institui a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares dos Estados, do Distrito Federal e dos Territórios, nos termos do in	0.233	mesmo-tema	polícias militares
+B	ADI 4480	2020-03-27	LEI-12101-2009, LEI-12868-2013	LCP-187-2021	2021	Dispõe sobre a certificação das entidades beneficentes e regula os procedimentos referentes à imunidade de contribuições à seguridade social de que trata o § 7º	0.342	reedicao-corrigida	a ADI 4480 exigiu lei complementar para os requisitos da imunidade; a LC 187/2021 os regulou por LC
+B	ADI 449	1996-08-29	LEI-8112-1990	LEI-12253-2010	2010	Dispõe sobre a criação, no quadro de pessoal do Banco Central do Brasil, de cargos de Procurador do Banco Central do Brasil, alterando a Lei nº 9.650, de 27 de	0.356	mesmo-tema	pessoal do Banco Central; não reedita o art. 251
+B	ADI 492	1992-11-12	LEI-8112-1990	EMC-22-1999	1999	Acrescenta parágrafo único ao art. 98 e altera as alíneas "i" do inciso I do art. 102, e "c" do inciso I do art. 105 da Constituição Federal.	0.28	sem-relacao	juizados especiais federais
+B	ADI 5157	2024-12-09	LEI-10826-2003, LEI-12694-2012	LEI-15373-2026	2026	Estabelece o reajuste dos vencimentos básicos dos cargos efetivos, dos cargos em comissão e das funções comissionadas dos servidores do Ministério Público da Un	0.231	sem-relacao	reajuste do MPU
+B	ADI 526 MC	1991-12-12	MPV-296	LEI-8622-1993	1993	Dispõe sobre a revisão geral da remuneração dos servidores públicos civis e militares do Poder Executivo Federal e dá outras providências.	0.219	mesmo-tema	revisão geral de remuneração
+B	ADI 5278	2023-03-27	LEI-11697-2008	LEI-14836-2024	2024	Altera a Lei nº 8.038, de 28 de maio de 1990, e o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre o resultado de jul	0.292	sem-relacao	resultado de julgamento de habeas corpus
+B	ADI 5329	2020-12-15	LEI-11697-2008	EMC-122-2022	2022	Altera a Constituição Federal para elevar para setenta anos a idade máxima para a escolha e nomeação de membros do Supremo Tribunal Federal, do Superior Tribuna	0.214	sem-relacao	idade para tribunais superiores
+B	ADI 5529	2021-05-12	LEI-9279-1996	LEI-14200-2021	2021	Altera a Lei nº 9.279, de 14 de maio de 1996 (Lei de Propriedade Industrial), para dispor sobre a licença compulsória de patentes ou de pedidos de patente nos c	0.218	mesmo-tema	patentes (licença compulsória); não restabelece a extensão de prazo anulada
+B	ADI 5779	2021-10-14	LEI-13454-2017	LEI-15357-2026	2026	Altera a Lei nº 5.991, de 17 de dezembro de 1973, que dispõe sobre o Controle Sanitário do Comércio de Drogas, Medicamentos, Insumos Farmacêuticos e Correlatos,	0.2	sem-relacao	farmácias em supermercados; não reautoriza anorexígenos
+B	ADI 600 MC	1992-05-06	LCP-65-1991	LCP-102-2000	2000	Altera dispositivos da Lei Complementar nº 87, de 13 de setembro de 1996, que dispõe sobre o imposto dos Estados e do Distrito Federal sobre operações relativas	0.249	mesmo-tema	ICMS
+B	ADI 6347 MC-Ref	2020-04-30	LEI-13979-2020, MPV-928	LEI-14345-2022	2022	Altera as Leis nºs 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), e 13.019, de 31 de julho de 2014 (Marco Regulatório das Organizações da Socie	0.205	mesmo-tema	Lei de Acesso à Informação
+B	ADI 6387 MC-Ref	2020-05-07	MPV-954	EMC-115-2022	2022	Altera a Constituição Federal para incluir a proteção de dados pessoais entre os direitos e garantias fundamentais e para fixar a competência privativa da União	0.289	adequacao	proteção de dados vira direito fundamental, na linha da decisão
+B	ADI 6595	2022-05-23	LEI-13967-2019	LEI-14751-2023	2023	Institui a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares dos Estados, do Distrito Federal e dos Territórios, nos termos do in	0.331	mesmo-tema	Lei Orgânica das PMs; não traz a vedação de prisão disciplinar (procurado no texto, não achado)
+B	ADI 6603	2022-09-14	LEI-13109-2015	LEI-15222-2025	2025	Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para prorrogar a licença-maternidade em até 120 (ce	0.214	mesmo-tema	licença-maternidade
+B	ADI 722 MC	1992-04-23	LEI-8270-1991	LEI-8975-1995	1995	Dispõe sobre a transformação de cargos da carreira do Ministério Público Militar e dá outras providências.	0.204	mesmo-tema	transformação de cargos, outra carreira
+B	ADI 875	2010-02-24	LCP-62-1989	LCP-143-2013	2013	Altera a Lei Complementar nº 62, de 28 de dezembro de 1989, a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), e a Lei nº 8.443, de 16 de ju	0.322	adequacao	novos critérios do FPE, pedidos pelo STF ao declarar a LC 62/1989 inconstitucional sem nulidade
+B	ADI 994	1998-12-10	LCP-75-1993	LEI-10474-2002	2002	Dispõe sobre a remuneração da magistratura da União.	0.216	mesmo-tema	remuneração da magistratura
+B	ADO 30	2020-08-24	LEI-10690-2003, LEI-8989-1995	LEI-14287-2021	2021	Altera a Lei nº 8.989, de 24 de fevereiro de 1995, para prorrogar a isenção do Imposto sobre Produtos Industrializados (IPI) na aquisição de automóveis de passa	0.216	adequacao	«estender o benefício para as pessoas com deficiência auditiva», a omissão declarada na ADO 30
+B	ADPF 46	2009-08-05	LEI-6538-1978	LEI-12400-2011	2011	Altera a Lei nº 11.668, de 2 de maio de 2008, que dispõe sobre o exercício da atividade de franquia postal.	0.231	mesmo-tema	franquia postal
