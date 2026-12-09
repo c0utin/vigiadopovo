@@ -1,0 +1,118 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-02",
+      "dataHoraRegistro": "2026-12-02T21:22:25",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2026-12-02T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Aprovado o requerimento nº 3561/2026, Dos Srs. Rodrigo de Castro e Pedro Lucas Fernandes, que solicita urgência (art. 155) para o PL 4012/2021.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": null,
+          "tituloProposicao": "PL 4012/2021",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024",
+          "uriProposicaoCitada": null
+        },
+        {
+          "dataHoraResultado": "2026-12-02T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 3561/2026.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": null,
+          "tituloProposicao": "PL 4012/2021",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024",
+          "uriProposicaoCitada": null
+        },
+        {
+          "dataHoraResultado": "2026-12-02T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Realizar o encaminhamento do PL-4012/2021 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": null,
+          "tituloProposicao": "PL 4012/2021",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024",
+          "uriProposicaoCitada": null
+        },
+        {
+          "dataHoraResultado": "2026-12-02T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Realizar o encaminhamento do PL-4012/2021 à CFT (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": null,
+          "tituloProposicao": "PL 4012/2021",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024",
+          "uriProposicaoCitada": null
+        },
+        {
+          "dataHoraResultado": "2026-12-02T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Realizar o encaminhamento do PL-4012/2021 à CFT (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": null,
+          "tituloProposicao": "PL 4012/2021",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024",
+          "uriProposicaoCitada": null
+        }
+      ],
+      "id": "2633467-12",
+      "idEvento": 85597,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-06-17T17:26",
+          "ementa": "Nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, requeremos regime de urgência na apreciação do Projeto de Lei Nº 4012/2021.",
+          "id": 2633467,
+          "numero": 3561,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633467"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2021,
+          "codTipo": 139,
+          "dataApresentacao": "2021-11-12T11:48",
+          "ementa": "Estabelece que os pagamentos realizados pela Conta de Desenvolvimento Energético - CDE observem as provisões definidas na Lei Orçamentária Anual.",
+          "id": 2307024,
+          "numero": 4012,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": "Apresentação do REQ n. 3561/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelo Deputado(a) Rodrigo de Castro (UNIÃO-MG), que: \"Nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, requeremos regime de urgência na apreciação do Projeto de Lei Nº 4012/2021\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2633467-12",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2633467-12",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-08T21:32:13.902Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2633467-12"
+}

@@ -1,14 +1,127 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-07T22:58:10.824Z",
+  "collectedAt": "2026-12-08T21:26:33.781Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2662627,
+      "label": "PL 6154/2026",
+      "ementa": "Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662627",
+      "labels": [
+        {
+          "id": "camara:tema:52",
+          "name": "Previdência e Assistência Social",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:66",
+          "name": "Indústria, Comércio e Serviços",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2662619,
+      "label": "PL 6153/2026",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662619",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662619/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2662618,
+      "label": "PL 6152/2026",
+      "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662618",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2662617,
+      "label": "PL 6151/2026",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar o prazo prescricional de crimes graves, como os hediondos, relacionados à atuação de associações e organizações criminosas, os contra a administração pública e os contra a dignidade sexual.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662617",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662617/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662617/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2662614,
+      "label": "PL 6150/2026",
+      "ementa": "Institui o Auxílio Menopausa e estabelece medidas de apoio às mulheres no climatério e na menopausa, e altera a Consolidação das Leis do Trabalho e a Lei nº 9.656, de 3 de junho de 1998.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662614",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2662601,
+      "label": "PL 6149/2026",
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre a produção e a divulgação de dados sobre profissionais do magistério contratados por tempo determinado na educação básica pública e sobre a continuidade desses contratos durante o recesso e as férias escolares.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662601",
+      "labels": [],
+      "votingIds": []
+    },
     {
       "id": 2662401,
       "label": "PL 6131/2026",
       "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662401",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401/temas",
+          "relevance": 0
+        }
+      ],
       "votingIds": []
     },
     {
@@ -93,7 +206,20 @@
       "label": "PL 6115/2026",
       "ementa": "Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662227",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227/temas",
+          "relevance": 0
+        }
+      ],
       "votingIds": []
     },
     {
@@ -3800,6 +3926,7 @@
         }
       ],
       "votingIds": [
+        "2338753-119",
         "2338753-114",
         "2600339-18",
         "2600339-15",
@@ -4130,96 +4257,50 @@
       ]
     },
     {
-      "id": 2662627,
-      "label": "PL 6154/2026",
-      "ementa": "Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662627",
-      "labels": [
-        {
-          "id": "camara:tema:52",
-          "name": "Previdência e Assistência Social",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
-          "relevance": 2
-        },
-        {
-          "id": "camara:tema:61",
-          "name": "Viação, Transporte e Mobilidade",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:66",
-          "name": "Indústria, Comércio e Serviços",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/temas",
-          "relevance": 1
-        }
-      ],
-      "votingIds": []
-    },
-    {
-      "id": 2662619,
-      "label": "PL 6153/2026",
-      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662619",
-      "labels": [
-        {
-          "id": "camara:tema:43",
-          "name": "Direito Penal e Processual Penal",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662619/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": []
-    },
-    {
-      "id": 2662618,
-      "label": "PL 6152/2026",
-      "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662618",
-      "labels": [
-        {
-          "id": "camara:tema:43",
-          "name": "Direito Penal e Processual Penal",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": []
-    },
-    {
-      "id": 2662617,
-      "label": "PL 6151/2026",
-      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar o prazo prescricional de crimes graves, como os hediondos, relacionados à atuação de associações e organizações criminosas, os contra a administração pública e os contra a dignidade sexual.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662617",
-      "labels": [
-        {
-          "id": "camara:tema:43",
-          "name": "Direito Penal e Processual Penal",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662617/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:44",
-          "name": "Direitos Humanos e Minorias",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662617/temas",
-          "relevance": 1
-        }
-      ],
-      "votingIds": []
-    },
-    {
-      "id": 2662614,
-      "label": "PL 6150/2026",
-      "ementa": "Institui o Auxílio Menopausa e estabelece medidas de apoio às mulheres no climatério e na menopausa, e altera a Consolidação das Leis do Trabalho e a Lei nº 9.656, de 3 de junho de 1998.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662614",
+      "id": 2663053,
+      "label": "PL 6196/2026",
+      "ementa": "Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663053",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2662601,
-      "label": "PL 6149/2026",
-      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre a produção e a divulgação de dados sobre profissionais do magistério contratados por tempo determinado na educação básica pública e sobre a continuidade desses contratos durante o recesso e as férias escolares.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662601",
+      "id": 2663051,
+      "label": "PL 6195/2026",
+      "ementa": "Institui o Programa Nacional de Apoio ao Estudante com Deficiência nas instituições públicas de ensino, em todos os níveis e modalidades educacionais.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663051",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2663048,
+      "label": "PL 6194/2026",
+      "ementa": "Altera a Lei nº 9.394/1996 para incluir a educação inclusiva na formação docente",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663048",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2663044,
+      "label": "PL 6193/2026",
+      "ementa": "Institui o Plano de Acessibilidade Escolar nas instituições de educação básica.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663044",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2663041,
+      "label": "PL 6192/2026",
+      "ementa": "Dispõe sobre o acesso de estudantes com deficiência a tecnologia assistiva e a materiais didáticos acessíveis.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663041",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2663038,
+      "label": "PL 6191/2026",
+      "ementa": "Altera a Lei nº 10.880/2004 para assegurar transporte escolar acessível.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663038",
       "labels": [],
       "votingIds": []
     }
@@ -8813,6 +8894,20 @@
       "organ": "SECAP(SGM)",
       "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-114",
       "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-114/votos",
+      "approval": 1,
+      "propositionIds": [
+        2338753
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2338753-119",
+      "date": "2026-12-08",
+      "description": "Aprovada a Redação Final, apresentaram votos em separado as Deputadas Rosangela Moro e Capitão Alden.",
+      "organ": "CCJC",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-119",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-119/votos",
       "approval": 1,
       "propositionIds": [
         2338753
