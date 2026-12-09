@@ -1,0 +1,408 @@
+% A lei escrita e a lei que vale. Compile com: tectonic direito/artigo/artigo.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage[brazilian]{babel}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18,/pgf/number format/1000 sep={.}}
+\usepackage{float}
+\emergencystretch=2em
+\usepackage{listings}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+
+\setmonofont{DejaVu Sans Mono}[Scale=0.82]
+\definecolor{verde}{HTML}{173E34}
+\definecolor{verde2}{HTML}{2A5A3F}
+\definecolor{lima}{HTML}{EAF0DF}
+\definecolor{linha}{HTML}{DBE1D5}
+\definecolor{vermelho}{HTML}{8A2914}
+\definecolor{roxo}{HTML}{5B2777}
+\definecolor{ambar}{HTML}{674A00}
+\definecolor{azul}{HTML}{1E4A73}
+\definecolor{cinza}{HTML}{454C44}
+\definecolor{oliva}{HTML}{3C560C}
+\definecolor{folha}{HTML}{1B5523}
+\hypersetup{colorlinks=true,linkcolor=verde2,urlcolor=verde2,citecolor=verde2}
+\captionsetup{font=small,labelfont=bf}
+
+\lstdefinelanguage{lean}{
+  keywords={theorem,def,match,with,if,then,else,fun,by,structure,inductive,where,rw,rintro,obtain,exact,at},
+  sensitive=true, comment=[l]{--}, morecomment=[s]{/-}{-/}, string=[b]"}
+\lstset{language=lean,basicstyle=\ttfamily,keywordstyle=\color{verde2}\bfseries,
+  commentstyle=\color{cinza}\itshape,frame=single,rulecolor=\color{linha},
+  backgroundcolor=\color{lima!40},xleftmargin=4pt,xrightmargin=4pt,columns=fullflexible,
+  breaklines=true,extendedchars=true,inputencoding=utf8}
+
+\title{\color{verde}\textbf{A lei escrita e a lei que vale}\\[4pt]
+\large Verificação formal, em Lean, de toda a legislação federal brasileira\\
+e do seu confronto com as decisões do Supremo Tribunal Federal}
+\author{Vigia do Povo\\\small\texttt{vigiadopovo} · pasta \texttt{direito/}}
+\date{9 de dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Inspirados no trabalho da Lexifina sobre a lei federal dos Estados Unidos~\cite{lexifina-blog,lexifina-x}, formalizamos em Lean~4 a Constituição Federal, o ADCT, a Constituição do Estado de São Paulo, os principais códigos e, depois, todas as 29.161 leis, leis complementares e decretos-leis federais com texto no Senado: 513.530 dispositivos e 55.585 remissões entre eles. O Lean verifica que toda remissão do texto vigente aponta para um dispositivo que existe e está em vigor, e que a numeração segue a Lei Complementar 95/1998. Encontramos \textbf{4.966 falhas em 1.588 leis vigentes}. A lista exata é um teorema verificado pelo kernel do Lean: as 82 falhas das 15 normas principais e as 4.473 falhas de remissão de todas as leis. Em seguida aplicamos ao texto os 7.806 acórdãos de controle concentrado do STF e as suspensões do Senado, e provamos que, sem repristinação, a norma resultante só pode acrescentar falhas ao texto. \textbf{31 dispositivos aparecem no texto oficial como vigentes, sem nenhuma nota, embora o STF os tenha declarado inconstitucionais ou suspendido}; outros 40 valem só com uma leitura que o texto não menciona. Modelamos em Lean a hierarquia das normas e a competência de cada tribunal, da Constituição aos municípios, e provamos que ela não tem ciclo. Datamos cada remissão quebrada: 64\% estavam certas quando foram escritas e quebraram quando um código novo substituiu o antigo; seis leis respondem por 36\% dessas quebras, e 43 correções podem ser feitas já. Também provamos que o verificador é completo (uma numeração passa se e só se é a sequência esperada) e que a aplicação das decisões é idempotente e independe da ordem. Ao contrário do trabalho americano, nenhuma falha aqui depende de leitura humana ou de modelo de linguagem: todas saem de verificações mecânicas reprodutíveis.
+\end{abstract}
+
+\section{Introdução}
+
+Em 5 de dezembro de 2026, a Lexifina publicou \emph{Formally detecting logical errors in US law}~\cite{lexifina-blog}: a Constituição, o US Code e o Code of Federal Regulations escritos em Lean, uma linguagem cujo compilador também verifica provas. Foram 302.443 seções e 1.214.903 remissões verificadas por um teorema do kernel~\cite{lexifina-blog}. Na síntese da própria empresa: ``Proof can show a reference points nowhere. It can't show that `eight maps' disagrees with a list of nine.''~\cite{lexifina-blog}
+
+Este artigo descreve o mesmo exercício para o Brasil, com uma diferença que o direito brasileiro torna inevitável: \emph{o texto publicado não é a norma em vigor}. O STF declara dispositivos inconstitucionais, suspende-os por cautelar, decide que leis anteriores a 1988 não foram recepcionadas, ou os mantém com uma única leitura admitida. A compilação oficial do Senado continua mostrando o texto, às vezes com uma nota, às vezes sem nada. Medimos essa distância e a tratamos como objeto formal.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+  caixa/.style={draw=linha,fill=white,rounded corners=6pt,minimum width=4.2cm,minimum height=1.25cm,align=center,font=\small},
+  centro/.style={caixa,draw=verde2,fill=lima,minimum width=6cm},
+  seta/.style={-{Stealth[length=7pt]},thick,draw=verde2}]
+\node[caixa] (senado) {\textbf{Texto do Senado}\\29.161 leis, compilação vigente};
+\node[caixa,right=1.4cm of senado] (stf) {\textbf{Decisões do STF}\\7.806 acórdãos (ADI, ADC, ADO, ADPF)};
+\node[centro,below=1.1cm of $(senado)!0.5!(stf)$] (lean) {\textbf{Lean 4}\\remissões, numeração, aplicação das decisões};
+\node[caixa,below left=1.1cm and -1.6cm of lean] (texto) {\textbf{O texto}\\4.966 falhas};
+\node[caixa,below right=1.1cm and -1.6cm of lean] (norma) {\textbf{A norma que vale}\\diferenças com o texto};
+\draw[seta] (senado) -- (lean); \draw[seta] (stf) -- (lean);
+\draw[seta] (lean) -- (texto); \draw[seta] (lean) -- (norma);
+\end{tikzpicture}
+\caption{O fluxo de verificação. Scripts em Python extraem fatos dos textos oficiais; o Lean verifica.}
+\end{figure}
+
+\section{Método}
+
+\paragraph{Corpus.} O núcleo tem 15 normas: CF, ADCT, LC 95/1998, Código Civil, CPC, Código Penal, CPP, CLT, CTN, CDC, ECA, Lei 8.112/1990, Lei das Eleições, Lei de Responsabilidade Fiscal e a Constituição de São Paulo (texto da Alesp). Depois incluímos todo o inventário de leis, leis complementares e decretos-leis federais da API de dados abertos do Senado: 29.532 normas, das quais 29.371 foram baixadas e 214 não têm texto. Cada arquivo baixado tem URL e SHA-256 registrados.
+
+\paragraph{Modelo.} Cada dispositivo (artigo, parágrafo, inciso, alínea, item) vira um valor Lean com endereço (\texttt{art.29/inc.XIV}), situação (vigente, revogado, vetado, inconstitucional) e a norma que deu sua redação atual, quando o texto oficial anota. Cada remissão (``conforme o art.~28, parágrafo único'') vira um par origem--alvo.
+
+\paragraph{Verificações.} (i) \emph{Remissão}: o alvo existe e está vigente; a remissão a uma lei revogada por inteiro também falha. (ii) \emph{Numeração} (LC 95/1998, art.~10): irmãos começam em 1, andam de um em um, acréscimos levam letra (\texttt{54-A}), parágrafo único não convive com parágrafos numerados. A numeração só é verificada nas 2.130 leis vigentes com compilação atualizada; as 25.853 que só têm o texto original mostrariam as alterações posteriores como falhas.
+
+\paragraph{O que é teorema.} O kernel prova, para qualquer norma, que a verificação significa o que o relatório diz (Tabela~\ref{tab:provas}). A lista exata de falhas também é teorema, verificado pelo kernel sem \texttt{native\_decide}: as 82 do núcleo e as 4.473 falhas de remissão das 29 mil leis. Se uma nova versão de uma lei cria ou corrige uma falha, a compilação falha até alguém revisar. O kernel não reduz as funções de texto do Lean, então um script transcreve os dados para números e máscaras de bits; no núcleo, uma ponte provada liga o verificador em números ao verificador sobre textos, e a transcrição é conferida por um programa. Nas 29 mil leis não há ponte: os 146 lotes custam cerca de 7 minutos e 1,9~GB por processo, e sua união é conferida contra a saída do programa \texttt{todas}, que roda as funções provadas em menos de um segundo.
+
+\section{O texto oficial tem 4.966 falhas}
+
+A causa típica é uma lei posterior que renumera ou reescreve um dispositivo sem atualizar os que o citam. A reforma do Código Penal de 1984, sozinha, deixou seis artigos do CPP citando numeração que não existe mais.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[xbar,width=0.6\textwidth,height=7.2cm,bar width=9pt,
+  xmin=0,xmax=3000,xtick distance=500,axis x line*=bottom,axis y line*=left,
+  symbolic y coords={Cita dispositivo inconstitucional,Numeração fora de ordem,Cita dispositivo vetado,Parágrafo único com §§ numerados,Mesmo número duas vezes,Numeração que pula,Cita dispositivo inexistente,Cita dispositivo revogado,Cita lei revogada por inteiro},
+  ytick=data,yticklabel style={font=\small},xticklabel style={font=\small},
+  nodes near coords,nodes near coords style={font=\small\bfseries,color=verde},
+  every axis plot/.append style={fill=verde2,draw=none}]
+\addplot[fill=verde2,draw=none] coordinates {(3,Cita dispositivo inconstitucional) (68,Numeração fora de ordem) (72,Cita dispositivo vetado) (74,Parágrafo único com §§ numerados) (142,Mesmo número duas vezes) (209,Numeração que pula) (475,Cita dispositivo inexistente) (1352,Cita dispositivo revogado) (2571,Cita lei revogada por inteiro)};
+\end{axis}
+\end{tikzpicture}
+\caption{Falhas nas leis federais vigentes, por tipo (\texttt{resultados/todas.tsv}).}
+\end{figure}
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Onde & O que falha \\
+\midrule
+CF, art.~29, XIV & Cita o parágrafo único do art.~28, que virou §§~1º e 2º. \\
+CF, art.~96, I, \emph{e} & Cita o parágrafo único do art.~169, hoje §§~1º a 7º. \\
+ECA, art.~90, §~2º & Cita o parágrafo único do art.~4º, hoje §~1º (Lei 15.240/2025). \\
+CPP, art.~282, §~4º & Cita o parágrafo único do art.~312, hoje §§~1º a 4º (Lei 13.964/2019). \\
+CLT, art.~896-C, §~14 & Cita o CPC de 1973 (Lei 5.869/1973), revogado em 2016. \\
+LC 141/2012, art.~25 & Cita o parágrafo único do art.~160 da CF, hoje §~1º. \\
+Constituição de SP, art.~69, II, \emph{d} & Cita o parágrafo único do art.~169 da CF, que virou §~1º em 1998. \\
+\bottomrule
+\end{tabularx}
+\caption{Exemplos conferidos no texto oficial.}
+\end{table}
+
+A compilação do Senado também tem erros de digitação na numeração: ``Art.~l97'' no Código Penal, com a letra L no lugar do algarismo 1; ``VII~I'' por ``VIII'' no art.~114 da Constituição; dois incisos II no art.~260-E do ECA.
+
+\subsection{Quando e por quem as remissões quebraram}
+
+A ficha de cada lei na API do Senado registra quem revogou ou alterou cada dispositivo e quando. Com ela datamos as 4.473 falhas de remissão: o ano em que a remissão foi escrita (pela nota ``redação dada pela Lei~X'' ou pela data da lei) e o ano em que o alvo deixou de existir ou de valer, contando revogações com efeito adiado, como a da Lei 8.666/1993, que vigorou até 30/12/2023.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Classe & Remissões & \% \\
+\midrule
+Escrita certa, quebrou depois & 2.844 & 64 \\
+Escrita e quebrada no mesmo ano & 966 & 22 \\
+Já nasceu quebrada & 404 & 9 \\
+Sem data (quase toda na CF e no ADCT, sem notas) & 259 & 6 \\
+\bottomrule
+\end{tabular}
+\caption{Quando cada remissão quebrou (\texttt{resultados/quebras.tsv}). Das 966 do mesmo ano, 628 são cláusulas de revogação que citam o que revogam; das 404 que nasceram quebradas, a maioria é referência histórica deliberada (``instituído pela Lei~10.836'').}
+\end{table}
+
+Nos Estados Unidos, a Lexifina atribui as quebras sobretudo a leis que alteram dezenas de outras~\cite{lexifina-blog}. Aqui o padrão é outro: só 13,9\% das 2.703 quebras posteriores vêm de leis cuja ementa começa por ``Altera'', ``Revoga'' ou ``Acrescenta''. As quebras se concentram em leis que substituem um código ou um regime inteiro:
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Lei & & Remissões quebradas & Leis afetadas \\
+\midrule
+Lei 14.133/2021 & Nova Lei de Licitações & 325 & 81 \\
+Lei 8.112/1990 & Regime dos servidores federais & 210 & 91 \\
+Lei 13.105/2015 & Código de Processo Civil & 136 & 69 \\
+Lei 15.257/2025 & Revogou a Lei Orgânica da Previdência & 112 & 37 \\
+Lei 9.649/1998 & Organização dos ministérios & 105 & 44 \\
+Lei 10.406/2002 & Código Civil & 87 & 60 \\
+\bottomrule
+\end{tabular}
+\caption{As leis que mais quebraram remissões já escritas (\texttt{resultados/quebradores.tsv}). As dez primeiras respondem por 43,5\%.}
+\end{table}
+
+Quando a nota oficial diz que um parágrafo único ``foi transformado em §~1º'' e o conteúdo é o mesmo, a remissão certa é conhecida. Há 43 propostas desse tipo em \texttt{resultados/correcoes.tsv}. Conferimos as 23 de confiança alta na nota e no texto, e todas batem. Exemplos: a Lei 9.602/1998, art.~4º, deve citar o §~1º do art.~320 do CTB, e não o parágrafo único (Lei 13.281/2016); o CPP, art.~282, §~4º, deve citar o §~1º do art.~312 (Lei 13.964/2019). Das 20 de confiança média, duas estão erradas porque o parágrafo foi reescrito além de renumerado, e o arquivo as marca para conferência.
+
+\subsection{O que anda junto com as falhas}
+
+Rodamos 37 testes de hipótese sobre as leis e os projetos, todos listados com p corrigido por Holm e por Benjamini--Hochberg em \texttt{resultados/correlacoes/testes.tsv}; 15 ficam abaixo de 0,05 depois da correção de Holm. Nenhum é causal.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar,width=0.92\textwidth,height=5.2cm,bar width=11pt,ymin=0,ymax=15,
+  ylabel={falhas por 100 remissões},ylabel style={font=\small},
+  symbolic x coords={DEL,LEI,LCP,1--9,10--49,50--199,200+,40,50,60,70,80,90,00,10,20},
+  xtick={DEL,LEI,LCP,1--9,10--49,50--199,200+,40,50,60,70,80,90,00,10,20},bar shift=0pt,xticklabel style={font=\scriptsize,rotate=45,anchor=east},yticklabel style={font=\small},
+  nodes near coords,nodes near coords style={font=\tiny,color=verde,/pgf/number format/use comma,/pgf/number format/fixed},axis x line*=bottom,axis y line*=left]
+\addplot[fill=verde2,draw=none] coordinates {(DEL,12.2) (LEI,8.1) (LCP,3.6)};
+\addplot[fill=verde2!60,draw=none] coordinates {(1--9,13.0) (10--49,10.4) (50--199,8.0) (200+,6.3)};
+\addplot[fill=verde2!35,draw=none] coordinates {(40,9.0) (50,10.3) (60,11.4) (70,11.3) (80,12.9) (90,9.2) (00,6.3) (10,8.0) (20,5.2)};
+\end{axis}
+\end{tikzpicture}
+\caption{Taxa de falhas de remissão por espécie, por tamanho da lei (dispositivos) e por década da lei, de 1940 a 2020 (\texttt{correlacoes/leis\_por\_grupo.tsv}). Decreto-lei/lei: razão 1,52 (IC 95\% 1,29--1,79); lei complementar/lei: 0,45 (0,29--0,71).}
+\end{figure}
+
+Leis pequenas e as que só têm o texto original no Senado erram mais por remissão (10,1 contra 7,1 nas compiladas): ninguém as revisa quando a lei citada muda. Leis grandes têm mais falhas no total ($\rho=0{,}23$ entre dispositivos e taxa por lei) só porque têm mais remissões; por remissão, erram menos. A curva por década sobe até os anos 1980 e cai depois, o que combina com o tempo de exposição: quanto mais velha a remissão, mais tempo o alvo teve para ser revogado.
+
+O STF atinge três vezes mais as leis posteriores à Constituição de 1988: 5,98 dispositivos declarados inconstitucionais ou suspensos por 10 mil, contra 1,93 nas anteriores (OR 0,32), em parte porque lei anterior a 1988 não pode ser objeto de ADI (ADI 2) e só é examinada em ADPF, que existe desde 1999. Entre a data da lei e o acórdão passam, na mediana, 18,7 anos (IC bootstrap 13,7--19,8). As leis revogadas continuam citadas: a Lei 8.666/1993 ainda recebe 318 remissões de 81 leis vigentes; o Estatuto de 1952 dos servidores, 252 de 112; o CPC de 1973, 127 de 64.
+
+\section{O texto não é a norma}
+
+\subsection{Extração das decisões}
+
+Baixamos da API de jurisprudência do STF todos os 7.806 acórdãos de ADI, ADC, ADO e ADPF, com a ata da decisão e o índice de legislação citada que a própria Corte mantém. De cada ata extraímos o efeito sobre cada dispositivo: \emph{nula}, \emph{suspensa} (cautelar sem mérito), \emph{não recepcionada}, \emph{conforme} (interpretação conforme ou declaração sem redução de texto), \emph{sem nulidade} (inconstitucional, mas em vigor até o legislador agir) e \emph{parcial} (caiu uma expressão, ou uma parte que o extrator não localizou). Cautelares superadas pelo mérito (1.071) foram descartadas. Uma norma federal só é aceita como alvo se constar do índice de legislação do próprio acórdão. Quando a decisão fala de um nível mais fino do que o endereço extraído (``incisos II e III do art.~107-A''), o efeito vira \emph{parcial}: preferimos não anular a anular demais. Também lemos o dispositivo da ementa quando a ata só diz ``julgou procedente'', e descartamos atas em que o pedido foi julgado improcedente ou só houve votos antes de um pedido de vista. Uma decisão sobre cláusula de lei que altera outra (``a Lei~X passa a vigorar com\ldots'') é levada à lei alterada, onde o texto vive. Somamos as 39 suspensões por resolução do Senado (CF, art.~52, X), que a compilação traz em nota. Resultaram 317 decisões, das quais 307 se aplicam a 142 normas do corpus; em 15 decisões novas conferidas à mão, 14 estavam certas.
+
+\subsection{A norma em vigor, formalmente}
+
+A norma em vigor é o texto com as decisões aplicadas. Um dispositivo vigente alcançado por uma decisão passa a inconstitucional; se só a não recepção o alcança, passa a revogado, porque a Constituição de 1988 não torna inconstitucional a lei anterior, revoga-a (ADI 2):
+
+\begin{lstlisting}
+def marcar (ds : List Decisao) (d : Dispositivo) : Dispositivo :=
+  if d.situacao = .vigente then
+    match situacaoNova ds d.endereco with
+    | some s => { d with situacao := s, origem := ... }
+    | none => d
+  else d
+\end{lstlisting}
+
+\noindent Daí o kernel prova que aplicar decisões não cria nem apaga dispositivos (\texttt{aplicar\_enderecos}), que uma decisão que anula alcança o dispositivo vigente (\texttt{marcar\_anula}) e, principalmente, que, neste modelo, a norma só acrescenta falhas ao texto:
+
+\begin{lstlisting}
+theorem passa_na_norma_passa_no_texto {b : String → Option Norma}
+    {ds : List Decisao} {n : Norma} {r : Remissao} :
+    verificarRemissaoEm (fun i => (b i).map (aplicar ds)) n r = none →
+      verificarRemissaoEm b n r = none
+\end{lstlisting}
+
+\noindent Assim, a diferença entre as duas verificações é exatamente o conjunto de remissões que o texto deixa passar e a norma não. O modelo não trata a repristinação: quando o STF derruba uma lei que revogara outra, a revogada volta a valer (ADI 2.884; Lei 9.868/1999, art.~11, §~2º), e uma remissão pode voltar a passar. Listamos 10 candidatos em \texttt{resultados/repristinacao.tsv}; conferimos 5 e 4 se confirmaram (por exemplo, a ADI 574 faz voltar o art.~8º da Lei 3.765/1960). Também ficam fora as teses de repercussão geral e as súmulas vinculantes, que mudariam, entre outros, o art.~28 da Lei 11.343/2006 (Tema 506) e o art.~1.790 do Código Civil (Tema 809).
+
+\subsection{Resultados}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[xbar stacked,width=0.95\textwidth,height=2.6cm,bar width=16pt,xmin=0,xmax=303,
+  ytick=\empty,axis lines=none,
+  legend style={at={(0.5,-0.25)},anchor=north,legend columns=2,font=\small,draw=none,/tikz/every even column/.append style={column sep=10pt}},
+  every axis plot/.append style={draw=white}]
+\addplot[fill=vermelho] coordinates {(31,0)}; \addlegendentry{Inconstitucional ou suspenso, texto não avisa (31)}
+\addplot[fill=roxo] coordinates {(57,0)}; \addlegendentry{Inconstitucional ou suspenso, só uma nota (57)}
+\addplot[fill=folha] coordinates {(5,0)}; \addlegendentry{Texto já marca (5)}
+\addplot[fill=ambar] coordinates {(39,0)}; \addlegendentry{Vale só com uma leitura, sem aviso (39)}
+\addplot[fill=azul] coordinates {(58,0)}; \addlegendentry{Vale só com uma leitura, com nota (58)}
+\addplot[fill=cinza] coordinates {(72,0)}; \addlegendentry{Caiu só uma parte (72)}
+\addplot[fill=oliva] coordinates {(41,0)}; \addlegendentry{Não recepcionado, revogado depois ou outro (41)}
+\end{axis}
+\end{tikzpicture}
+\vspace{3.2cm}
+\caption{Como o texto oficial mostra os 303 dispositivos alcançados por decisões do STF ou do Senado, cada um contado uma vez (\texttt{resultados/norma.tsv}).}
+\end{figure}
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}lXl@{}}
+\toprule
+Dispositivo & Matéria & Decisão \\
+\midrule
+Lei 9.649/1998, art.~58 & Conselhos profissionais como entidades privadas & ADI 1717 (2002) \\
+Lei 8.870/1994, art.~19 & Depósito prévio para discutir débito com o INSS & ADI 1074 (2007) \\
+Lei 13.109/2015, art.~3º, §~1º & Licença menor para militares que adotam criança maior de 1 ano & ADI 6603 (2022) \\
+Estatuto da OAB, art.~24, §~3º & Nulidade de cláusula que tire do advogado os honorários de sucumbência & ADI 1194 (2009) \\
+Lei 9.696/1998, art.~4º & Conselho Federal de Educação Física criado por lei de iniciativa parlamentar & ADI 3428 (2023) \\
+LC 116/2003, art.~3º, §§~5º a 12 & Local de incidência do ISS sobre planos de saúde, leasing e cartões & ADI 5835 (2023) \\
+Lei 9.096/1995, art.~11-A, §~3º, III & Prazo para registrar federação partidária & ADI 7021 (2025) \\
+CF, art.~100, §~9º & Compensação de precatórios com dívida ativa & ADI 7047 e 7064 (2023) \\
+Lei 12.844/2013, art.~39, §~4º & Presunção de boa-fé de quem compra ouro & ADI 7273 (2025) \\
+\bottomrule
+\end{tabularx}
+\caption{Declarados inconstitucionais pelo STF e apresentados pelo texto oficial como vigentes, sem nota (exemplos). São 22 dispositivos distintos em leis compiladas e mais 9 em leis que o Senado publica só no original; 3 são cautelares de 1991 e 1992 sem mérito na base, talvez já extintas. A versão anterior deste artigo trazia a LC 156/2016, art.~1º, §~8º: era um falso positivo (a ADI 5981 julgou o pedido improcedente).}
+\end{table}
+
+Entre as 39 leituras obrigatórias sem aviso no texto estão os arts.~186 e 927 do Código Civil (a responsabilidade civil de jornalista ou veículo só se configura em caso inequívoco de dolo ou culpa grave, ADIs 6792 e 7055) e o art.~625-D da CLT (comissão de conciliação prévia não é obrigatória, ADI 2139). A extração agora encontra decisões que antes escapavam: a Lei de Imprensa (Lei 5.250/1967) inteira não foi recepcionada (ADPF 130), mas o Senado ainda a mostra em vigor, e duas leis continuam a citá-la; o art.~1.723 do Código Civil vale também para casais do mesmo sexo (ADI 4277); e caíram os §§~4º dos arts.~790-B e 791-A da CLT, sobre honorários do beneficiário da justiça gratuita (ADI 5766). Um caso é de inconstitucionalidade sem pronúncia de nulidade: o parágrafo único do art.~19 da Lei 8.742/1993, incluído pela Lei 13.714/2018, vale só até cerca de fevereiro de 2027, 18 meses depois do julgamento da ADI 6085.
+
+Por fim, 27 remissões passam no texto e falham na norma. Os arts.~1º e 4º a 10 da Lei 9.055/1995 ainda remetem ao art.~2º, que permitia o amianto crisotila e foi derrubado (ADI 3937); o art.~100, §~14, da CF e o art.~97 do ADCT citam o §~9º declarado inconstitucional.
+
+\section{Estados e municípios}
+
+As mesmas atas trazem 1.884 decisões sobre normas subnacionais: 1.739 estaduais, 99 do Distrito Federal e 46 municipais. O texto dessas normas não está no corpus, exceto o da Constituição de São Paulo. Nela, das 14 decisões, 4 já estão marcadas no texto, 1 alcança redação já substituída, e as outras 9 derrubaram só uma expressão ou um item; em 5 dessas o texto não avisa. Entre as leis municipais invalidadas estão a Lei 1.516/2015 de Novo Gama (GO), que proibia o ensino sobre gênero (ADPF 457), e leis anteriores a 1988 de Guaraci (SP), Manaus (AM) e Caucaia (CE) que a Constituição não recepcionou (ADPFs 413, 889 e 975). Na de Manaus, as duas leis posteriores a 1988 foram declaradas inconstitucionais, com efeito a partir do julgamento.
+
+Em controle concentrado, lei municipal só chega ao STF por ADPF ou em recurso extraordinário contra decisão de Tribunal de Justiça; a maior parte é julgada pelos TJs, contra a Constituição estadual e as normas da Constituição Federal que o estado é obrigado a reproduzir (Tema 484). A base nacional do CNJ (DataJud)~\cite{datajud} classifica essas ações como classe 95 e registra o desfecho pelos códigos de movimento da tabela unificada (219 procedência, 221 procedência em parte, 220 improcedência). Até agora a base respondeu para 7 dos 27 tribunais; os outros ficaram em sobrecarga (HTTP 429 e 504) durante toda a coleta, e o TJSP, com cerca de 5.500 registros, protege a consulta de acórdãos por reCAPTCHA.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Tribunal & ADIs & Procedentes & Em parte & Improcedentes & Extintas ou pendentes \\
+\midrule
+TJBA & 428 & 167 & 32 & 35 & 194 \\
+TJCE & 225 & 54 & 5 & 13 & 153 \\
+TJAM & 182 & 55 & 11 & 21 & 95 \\
+TJAL & 103 & 18 & 6 & 8 & 71 \\
+TJAC & 50 & 18 & 3 & 6 & 23 \\
+TJDFT & 38 & 9 & 2 & 5 & 22 \\
+TJAP & 33 & 16 & 1 & 2 & 14 \\
+\midrule
+Total & 1.059 & 337 & 60 & 90 & 572 \\
+\bottomrule
+\end{tabular}
+\caption{Ações diretas de inconstitucionalidade nos Tribunais de Justiça que o DataJud respondeu (\texttt{resultados/tj-adi.tsv}). Nos casos julgados no mérito, quatro em cada cinco derrubam a lei, no todo ou em parte.}
+\end{table}
+
+\noindent Esses números contam ações, não leis: o DataJud não traz qual lei foi impugnada, e o texto das leis municipais não está no corpus. Ligar cada decisão de TJ ao dispositivo que ela derrubou, como fizemos com o STF, depende de acesso às íntegras.
+
+\section{Da Constituição às cidades}
+
+\subsection{A hierarquia, formalmente}
+
+Em \texttt{Hierarquia.lean} cada espécie normativa (texto originário da CF, emenda, ADCT, lei complementar, lei, decreto-lei, medida provisória, constituição estadual, lei estadual, distrital, lei orgânica e lei municipal) tem os seus parâmetros de validade e as vias que podem julgá-la. LC e lei ordinária têm o mesmo nível: a diferença é de matéria reservada, não de hierarquia (RE 377.457; SV 62). O kernel prova que o texto originário da CF não tem parâmetro e não admite controle (ADI 815); que toda outra norma alcança a CF como parâmetro, direta ou indiretamente; que a relação ``deriva validade de'' é bem fundada, isto é, não tem ciclo; que lei municipal vai ao TJ e, no STF, só por ADPF, nunca por ADI; que lei do DF só cabe em ADI se editada na competência estadual (Súmula 642); e que norma anterior a 1988 só vai ao STF por ADPF. Aplicado às 317 decisões, esse filtro de competência não encontrou nenhuma decisão incompetente: as 6 que acusou de início eram redações posteriores a 1988 que o texto compilado anota só no último item do bloco incluído (CLT, art.~791-A, \S~4º, da Lei 13.467/2017; ADI 5766) ou que só a própria decisão cita (Lei 9.528/1997; ADI 1770), e um dispositivo de anexo com numeração própria que a extração não lê (o Estatuto da Lei 7.479/1986; ADI 5044), que fica indeterminado.
+
+\subsection{Cadeias de remissões quebradas}
+
+A verificação direta só olha uma remissão por vez. Se A cita B, B cita C e C foi revogado, A também está quebrada. Em \texttt{Alcance.lean} provamos uma busca de alcance sobre um grafo finito: toda cadeia devolvida é um caminho real até um nó com falha e é das mais curtas (\texttt{cadeia\_correta}), e todo nó com caminho até um nó com falha recebe uma cadeia (\texttt{cadeia\_completa}). Sobre todas as leis, com as decisões aplicadas, há 538 dispositivos quebrados só indiretamente: 421 a dois passos, 91 a três e 26 a quatro ou mais. A cadeia mais longa tem seis passos e está na Lei de Falências: o art.~62 cita o 61, que cita o 58, depois o 55 e o art.~7º, §§~2º e 1º, que ainda remete ao ``parágrafo único do art.~99'', transformado em §~1º pela Lei 14.112/2020.
+
+\subsection{Que artigo da Constituição derruba lei local}
+
+Ligamos num só grafo a CF, as leis federais, as normas estaduais e municipais e as decisões do STF: 37.835 nós e 61.187 arestas, cada uma com a fonte. Das 1.599 decisões que derrubaram norma estadual, distrital ou municipal, os artigos da CF mais presentes no índice de legislação do acórdão são o 22 (553), o 24 (441), o 37 (386) e o 61 (309): competência privativa da União, limite das normas gerais e iniciativa reservada ao chefe do Executivo. O índice também lista o que foi citado só nos votos; numa amostra de 10 decisões para o art.~61, §~1º, e 10 para o art.~22, I, o artigo era o fundamento em cerca de 7 de cada 10. Quase nenhuma lei federal cita o art.~22 (4 no corpus): ela exerce a competência sem remeter ao artigo.
+
+\subsection{A mesma ideia, de novo}
+
+Agrupamos as decisões subnacionais por tema (palavras-chave conferidas à mão, cerca de 71\% de acerto). Em dois temas, os estados continuaram aprovando leis do mesmo tipo depois que o STF já as derrubava: porte e posse de armas (19 de 33 leis derrubadas são posteriores à ADI 3258, de 2005) e crimes de responsabilidade definidos por lei estadual (10 de 27 depois da ADI 111 MC, de 1989, matéria hoje na SV 46). Nos demais (pensão de ex-governadores, depósitos judiciais, escola sem partido), a primeira derrubada encerrou o assunto.
+
+Também conferimos nas atas casos em que o Congresso respondeu ao STF. As leis ordinárias que só reeditaram o que o STF derrubara caíram de novo no ponto reeditado (Lei 10.628/2002, ADI 2797; Lei 12.875/2013, ADI 5105; o marco temporal da Lei 14.701/2023, ADC 87). A EC 96/2017, que mudou a própria regra para a vaquejada, foi mantida (ADI 5728), e a EC 113/2021, que só repetiu o §~9º do art.~100 já declarado inconstitucional, caiu (ADI 7047). Os casos foram escolhidos, não sorteados, e não permitem generalizar. Três omissões que o STF mandou suprir seguem sem lei no corpus: o crime de retenção dolosa de salário (ADO 82), o adicional de penosidade (ADO 74) e a proteção diante da automação (ADO 73).
+
+\section{Antes de virar lei}
+
+As mesmas verificações, mais as regras dos arts.~8º a 12 da LC 95/1998, rodam sobre o inteiro teor dos 175 projetos acompanhados pelo site, aplicados à lei como ela está hoje. Resultaram 87 achados em 54 projetos. Sete projetos dizem ``acrescentar'' um dispositivo cujo número a lei já usa, e apagariam o atual: por exemplo, o PL 5848/2026 acrescentaria ao Código Penal um art.~183-A que já existe desde a Lei 14.967/2024. A extração parte de PDFs e é menos confiável que a das leis; os achados apontam onde olhar. Ao conferir os casos desta seção no inteiro teor, achamos três falsos positivos do extrator (uma ementa citada dentro de uma cláusula de revogação e duas cláusulas de revogação lidas como remissões), corrigimos o extrator e os retiramos.
+
+O que mais prevê achado é o projeto alterar outra lei: 50 de 105 projetos que alteram têm achado, contra 4 de 70 que não alteram (Fisher, OR 15, p corrigido $<$ 0,0001). Isso é em boa parte mecânico, porque a maioria das regras só dispara em alterações. Projetos de direito penal e processual penal têm mais achados (16 de 27, contra 26\% dos demais; p corrigido 0,026). O partido do primeiro autor não fez diferença detectável (permutação, p = 0,09 antes da correção).
+
+Seis projetos mexem em lei que já está quebrada ou foi decidida pelo STF. O PL 479/2015 reescreve o art.~35-A da LDB, revogado em 2024; o PL 5854/2026 reescreve o art.~10 da Lei 9.249/1995, que já cita um art.~6º-A inexistente da Lei 9.250/1995, e acrescenta outra remissão a um art.~16-A que também não existe; o PLP 299/2026 cita o art.~3º da LC 200/2023, que o STF mandou ler de um só modo (ADI 7641), sem que o texto do Senado avise.
+
+\section{Comparação com o trabalho da Lexifina}
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}lXX@{}}
+\toprule
+ & Lexifina (EUA)~\cite{lexifina-blog,lexifina-repo} & Este trabalho (Brasil) \\
+\midrule
+Corpus & Constituição, US Code e CFR: 302.443 seções & CF, Constituição de SP e 29.161 leis federais: 513.530 dispositivos \\
+Remissões verificadas & 1.214.903 & 55.585 \\
+Falhas de estrutura & 26.186 provadas no Lean & 4.966, todas as de remissão e as 82 do núcleo fixadas num teorema do kernel \\
+Erros de sentido & 2.365, por leitura confirmada por segunda leitura & Não procurados \\
+Decisões judiciais & Precedentes da Suprema Corte no conjunto & 7.806 acórdãos do STF aplicados ao texto, com teorema de monotonicidade \\
+Origem das quebras & Leis que alteram dezenas de outras & Códigos e regimes novos que substituem os antigos \\
+Projetos de lei & Um projeto (H.R.~930): 7 erros & 175 projetos: 87 achados em 54 \\
+Lean & 4.35, sem \texttt{native\_decide} & 4.36; listas de falhas por \texttt{decide}; \texttt{native\_decide} só para os textos de detalhe \\
+\bottomrule
+\end{tabularx}
+\caption{Números da Lexifina segundo o texto de 5/12/2026; o repositório deles foi revisto depois, com contagens diferentes~\cite{lexifina-repo}.}
+\end{table}
+
+O trabalho americano é uma ordem de grandeza maior e vai além da estrutura: busca valores conflitantes, regras conflitantes e definições circulares. Esses achados, porém, vêm de ``leituras'' de cada seção, não da prova. A própria Lexifina escreve que ``Only reading can tell that two rules clash''~\cite{lexifina-blog}, e no seu repositório nenhum dos 1.516 erros de lógica tem base \texttt{proved}~\cite{lexifina-repo}. O texto não diz se as leituras foram feitas por pessoas ou por modelos; um post anterior da empresa, sobre o código tributário, diz que cada achado foi ``checked by an AI agent against the official text''~\cite{lexifina-tax}.
+
+Aqui não há leitura: toda falha sai de uma verificação mecânica que qualquer um pode refazer a partir dos textos oficiais. Em troca, achamos menos tipos de erro. A contribuição própria é a segunda camada, o confronto entre texto e norma, que no Brasil é onde mora boa parte da insegurança jurídica: quem lê a compilação oficial do art.~58 da Lei 9.649/1998 não fica sabendo que ele foi derrubado há 24 anos. A crítica de Bommarito ao projeto americano (``a green build only proves the code agrees with itself''~\cite{bommarito}) vale integralmente aqui.
+
+\section{O que está provado e o que não está}
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Teorema & Enunciado \\
+\midrule
+\texttt{verificarRemissaoEm\_eq\_none} & Uma remissão passa se e só se o alvo existe e está vigente, qualquer que seja a forma de achar a norma. \\
+\texttt{lacunas\_nil}, \texttt{foraDeOrdem\_nil} & Uma sequência sem falha está em ordem e sem lacunas. \\
+\texttt{aplicar\_enderecos} & Aplicar decisões não cria nem apaga dispositivos. \\
+\texttt{marcar\_anula} & Um dispositivo vigente alcançado por uma decisão deixa de estar vigente. \\
+\texttt{passa\_na\_norma\_passa\_no\_texto} & Sem repristinação, a norma só acrescenta falhas de remissão ao texto. \\
+\texttt{falhasIrmaos\_simples} & Artigos, parágrafos e incisos sem letra não têm falha de numeração se e só se são exatamente 1, 2, \ldots, $n$. \\
+\texttt{falhasIrmaos\_alineas} & Alíneas não têm falha se e só se começam em \emph{a} e andam de uma em uma, pulando só k, w e y. \\
+\texttt{segue\_iff} & Caracteriza o rótulo que pode seguir outro: letra nova (\texttt{54}~$\to$~\texttt{54-A}), letra seguinte num sufixo (\texttt{359-M-A}~$\to$~\texttt{359-N}) ou o número seguinte. \\
+\texttt{causa\_da\_falha} & Toda falha está no dispositivo que cita, e sua causa é a norma que, pelo texto oficial, deu ao alvo a situação atual. \\
+\texttt{aplicar\_aplicar} & Aplicar as mesmas decisões duas vezes dá a mesma norma que aplicar uma. \\
+\texttt{aplicar\_situacao\_congr} & Reordenar ou repetir decisões não muda a situação de nenhum dispositivo. \\
+\texttt{passa\_com\_mais\_passa\_com\_menos} & Uma decisão a mais nunca apaga uma falha de remissão. \\
+\texttt{acrescimoExistente\_iff} & O conferidor de projetos acusa ``acrescenta dispositivo que a lei já tem'' exatamente quando o projeto acrescenta, com texto, um endereço existente. \\
+\texttt{derivaDe\_bemFundada} & A relação ``deriva validade de'' entre espécies normativas não tem ciclo. \\
+\texttt{municipal\_tj\_e\_adpf} & Lei municipal vai ao TJ e, no STF, só por ADPF. \\
+\texttt{cadeia\_correta}, \texttt{cadeia\_completa} & A busca de cadeias devolve um caminho real e mínimo até a falha, e acha todo caminho. \\
+\texttt{msort\_eq}, \texttt{falhas\_ponte} & O verificador em números (máscaras de bits, merge sort com combustível) dá as mesmas falhas que o verificador sobre textos. \\
+\texttt{falhas\_do\_corpus\_kernel} & As falhas do núcleo são exatamente as 82 listadas, em tipo, norma e dispositivo (\texttt{decide}, dada a transcrição conferida por \texttt{lake exe conferir}). \\
+lotes de \texttt{KTodas} & Em 146 lotes de 200 leis, a lista exata de falhas de remissão de cada lote (\texttt{decide}); a união é igual às 4.473 de \texttt{todas.tsv}. \\
+\bottomrule
+\end{tabularx}
+\caption{\label{tab:provas}Os teoremas sobre o verificador usam só os axiomas padrão do Lean (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}).}
+\end{table}
+
+\noindent As provas de completude acharam dois comportamentos do verificador que talvez não sejam os desejados: um grupo com dois parágrafos únicos não recebe falha, e um grupo pode começar em \texttt{1-A} sem ter \texttt{1}. Ficam registrados como achados sobre o verificador. Para levar as listas ao kernel, não reescrevemos o leitor de arquivos: transcrevemos os dados já lidos para números e provamos a equivalência no ponto em que importa, a função que calcula as falhas.
+
+\noindent Não está provado:
+\begin{itemize}[nosep]
+\item \emph{A extração.} Scripts leem o texto do Senado e as atas do STF; um erro de leitura vira um fato errado. Ajustamos o extrator nas leis com mais falhas (quadros de cargos, tabelas de créditos, texto de alteração sem aspas) sem mudar nenhuma das 82 falhas do núcleo, e conferimos amostras de cada tipo de falha, não todas.
+\item \emph{A situação ``vigente''}, que é a do Senado e, em leis antigas, muitas vezes significa apenas ``não revogada expressamente''.
+\item \emph{As cautelares}: contamos como vigente uma cautelar sem mérito na base do STF, mesmo que o processo tenha sido extinto.
+\item \emph{O mérito}: contradições de sentido e valores que não batem exigem leitura e não são verificados.
+\end{itemize}
+
+\section{Reprodução}
+
+Tudo está na pasta \texttt{direito/} do repositório: \texttt{scripts/} (download, estruturação e extração das decisões), \texttt{lean/} (modelo, verificações, teoremas e os programas \texttt{relatorio}, \texttt{lint} e \texttt{todas}) e \texttt{resultados/} (todas as listas, uma falha por linha). \texttt{lake build} verifica e prova o núcleo; \texttt{lake exe todas} verifica todas as leis, e \texttt{lake exe todas norma} compara texto e norma.
+
+\begin{thebibliography}{10}
+\bibitem{lexifina-blog} A.~Yahya. \emph{Formally detecting logical errors in US law}. Lexifina, 5 dez. 2026. \url{https://lexifina.com/blog/logical-errors-in-us-law}
+\bibitem{lexifina-x} Lexifina. Publicação no X, 7 dez. 2026. \url{https://x.com/lexifinadotcom/status/2129733723381706938}
+\bibitem{lexifina-repo} Lexifina. \emph{lean-us-law} (repositório, README e REPORT.md). \url{https://github.com/lexifina/lean-us-law}
+\bibitem{lexifina-tax} Lexifina. \emph{Formalizing the US tax code}. \url{https://lexifina.com/blog/formalizing-the-us-tax-code}
+\bibitem{bommarito} M.~Bommarito. \emph{Compiling the law}. \url{https://michaelbommarito.com/blog/compiling-the-law/}
+\bibitem{lc95} Brasil. Lei Complementar nº 95, de 26 de fevereiro de 1998.
+\bibitem{lean} L.~de~Moura e S.~Ullrich. The Lean 4 theorem prover and programming language. \emph{CADE-28}, 2021. \url{https://lean-lang.org/}
+\bibitem{senado} Senado Federal. Legislação federal, compilação vigente. \url{https://legis.senado.leg.br/}
+\bibitem{stf} Supremo Tribunal Federal. Pesquisa de jurisprudência. \url{https://jurisprudencia.stf.jus.br/}
+\bibitem{datajud} Conselho Nacional de Justiça. DataJud, API pública. \url{https://datajud-wiki.cnj.jus.br/api-publica/}
+\end{thebibliography}
+
+\end{document}
