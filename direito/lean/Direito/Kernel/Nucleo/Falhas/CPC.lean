@@ -8,7 +8,7 @@ namespace Direito.Kernel.Nucleo
 
 /-- As remissões do texto vigente de `CPC` que falham (dispositivo → norma e endereço citados). -/
 theorem rem_CPC : falhasRemK C lei_CPC = [
-  ⟨.inexistente, 226, 4, 181⟩ -- art.1037/par.12/inc.II → CPC art.1030/par.unico
+  ⟨.inexistente, 227, 4, 182, 184, [182, 180, 169, 0]⟩ -- art.1037/par.12/inc.II → CPC art.1030/par.unico
   ] := by decide +kernel
 
 /-- As falhas de numeração de `CPC`. -/

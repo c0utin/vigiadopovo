@@ -1,9 +1,10 @@
 import Direito
 import Direito.Projeto
 import Direito.Kernel.Teoremas
+import Direito.Kernel.Todas
 
-/-! Axiomas de cada teorema. Os do verificador usam só `propext` (e no máximo `Classical.choice` e
-`Quot.sound`); os do corpus usam também o axioma que `native_decide` cria para cada teorema. -/
+/-! Axiomas de cada teorema. Todos usam só os axiomas padrão do Lean: `propext`, e no máximo
+`Classical.choice` e `Quot.sound`. Nenhum usa `native_decide` nem `sorry`. -/
 
 open Direito in
 #print axioms verificarRemissaoEm_eq_none
@@ -19,10 +20,6 @@ open Direito in
 #print axioms lacunas_nil
 open Direito in
 #print axioms foraDeOrdem_nil
-open Direito in
-#print axioms falhas_do_corpus
-open Direito in
-#print axioms cf_art29_XIV
 open Direito in
 #print axioms passa_na_norma_passa_no_texto
 open Direito in
@@ -122,17 +119,11 @@ open Direito in
 open Direito in
 #print axioms Grafo.cadeia_completa
 open Direito in
-#print axioms falhasIrmaos_so_unicos
+#print axioms falhasIrmaos_unicos
 open Direito in
 #print axioms falhasIrmaos_comeca_1A
 open Direito in
-#print axioms unicoRepetido_iff
-open Direito in
-#print axioms semUm_iff
-open Direito in
-#print axioms brechasIrmaos_eq_nil
-open Direito in
-#print axioms brechas_das_testemunhas
+#print axioms falhasIrmaos_unico_repetido
 open Direito in
 #print axioms situacaoNova_eq_none
 open Direito in
@@ -140,7 +131,7 @@ open Direito in
 open Direito in
 #print axioms marcar_vigente_iff
 
-/-! Os teoremas do kernel (`Direito/Kernel/`): nenhum usa `native_decide`. -/
+/-! Os teoremas do kernel (`Direito/Kernel/`). -/
 
 open Direito in
 #print axioms Kernel.msort_eq
@@ -157,13 +148,59 @@ open Direito in
 open Direito in
 #print axioms Kernel.falhas_do_corpus_kernel
 open Direito in
-#print axioms Kernel.falhas_do_corpus_de
+#print axioms Kernel.falhas_do_corpus
+open Direito in
+#print axioms Kernel.remissoes_do_corpus
+open Direito in
+#print axioms Kernel.dados_lidos
+open Direito in
+#print axioms Kernel.rotulos_lidos
+open Direito in
+#print axioms Kernel.tamanho
+open Direito in
+#print axioms Kernel.normas_do_corpus
+open Direito in
+#print axioms Kernel.cf_art29_XIV
+open Direito in
+#print axioms Kernel.eca_art190A
+open Direito in
+#print axioms Kernel.cesp_art69
 open Direito in
 #print axioms Kernel.remissoes_do_corpus_kernel
 open Direito in
 #print axioms Kernel.cf_art29_XIV_kernel
 open Direito in
 #print axioms Kernel.Nucleo.mascaras
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CF
+open Direito in
+#print axioms Kernel.Nucleo.mascara_ADCT
+open Direito in
+#print axioms Kernel.Nucleo.mascara_LC95
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CC
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CPC
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CP
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CPP
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CLT
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CTN
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CDC
+open Direito in
+#print axioms Kernel.Nucleo.mascara_ECA
+open Direito in
+#print axioms Kernel.Nucleo.mascara_L8112
+open Direito in
+#print axioms Kernel.Nucleo.mascara_LE
+open Direito in
+#print axioms Kernel.Nucleo.mascara_LRF
+open Direito in
+#print axioms Kernel.Nucleo.mascara_CESP
 open Direito in
 #print axioms Kernel.Nucleo.falhas_nucleo
 open Direito in
@@ -228,3 +265,73 @@ open Direito in
 #print axioms Kernel.Nucleo.rem_CESP
 open Direito in
 #print axioms Kernel.Nucleo.num_CESP
+open Direito.Sentido in
+#print axioms mem_posicoes
+open Direito.Sentido in
+#print axioms mem_posicoes_zero
+open Direito.Sentido in
+#print axioms mem_leituras
+open Direito.Sentido in
+#print axioms leituras_nodup
+open Direito.Sentido in
+#print axioms mem_outraFonte
+open Direito.Sentido in
+#print axioms mem_outraPresenca
+open Direito.Sentido in
+#print axioms mem_outraMaioria
+open Direito.Sentido in
+#print axioms absoluta_aprova_iff
+open Direito.Sentido in
+#print axioms constitucional_aprova_iff
+open Direito.Sentido in
+#print axioms constitucional_aprova_absoluta
+open Direito.Sentido in
+#print axioms absoluta_aprova_comum
+open Direito.Sentido in
+#print axioms absoluta_aprova_comum_precisa_do_teto
+open Direito.Sentido in
+#print axioms monotona
+open Direito.Sentido in
+#print axioms qualificada_obstrucao_igual_nao
+open Direito.Sentido in
+#print axioms obstrucao_derruba_quorum
+open Direito.Sentido in
+#print axioms abstencao_nao_prejudica
+open Direito.Sentido in
+#print axioms abstencao_prejudica_sobre_votantes
+open Direito.Sentido in
+#print axioms divergencias_vigia
+open Direito.Sentido in
+#print axioms divergencias_vigia_iff
+open Direito.Sentido in
+#print axioms muda_com_qualquer_leitura
+open Direito.Sentido in
+#print axioms muda_com_qualquer_leitura_iff
+open Direito.Sentido in
+#print axioms vencidas_pelo_quorum
+open Direito.Sentido in
+#print axioms vencidas_pelo_quorum_iff
+open Direito in
+#print axioms tipo_congr
+open Direito in
+#print axioms vias_iff
+open Direito in
+#print axioms sem_parametro_iff
+open Direito in
+#print axioms aplicar_anula
+open Direito in
+#print axioms Grafo.tabela_n_completa
+open Direito.Kernel in
+#print axioms Nucleo.indices_CT
+open Direito.Kernel in
+#print axioms valido
+open Direito.Sentido in
+#print axioms maioriaAbsoluta_minima
+open Direito.Sentido in
+#print axioms tresQuintos_minimo
+open Direito in
+#print axioms passa_na_norma_passa_no_texto_todas
+open Direito in
+#print axioms Kernel.lote_ponte
+open Direito in
+#print axioms Kernel.verificarRemissaoTodas_proj

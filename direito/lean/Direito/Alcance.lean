@@ -13,7 +13,9 @@ Provado pelo kernel:
 * `tabela_iff`: a camada `k` marca `v` se e só se há caminho de `v` a um nó mau com até `k` arestas;
 * `cadeia_correta` (correção): a cadeia devolvida para `v` é um caminho de verdade, de `v` a um
   nó mau, e nenhum caminho de `v` a um nó mau é mais curto;
-* `cadeia_completa` (completude): todo nó com caminho de até `n` arestas a um nó mau tem cadeia.
+* `cadeia_completa` (completude): todo nó com caminho a um nó mau, de qualquer comprimento, tem
+  cadeia. O combustível `n` basta: sem camada repetida, cada camada marca um nó a mais
+  (`tabela_n_completa`).
 -/
 
 namespace Direito
@@ -59,7 +61,8 @@ def camadas : Array (Array Bool) :=
 
 def nivelEm (L : Array (Array Bool)) (j w : Nat) : Bool := (L.getD j #[]).getD w false
 
-/-- O comprimento do menor caminho de `v` a um nó mau, se houver um de até `m` arestas. -/
+/-- O comprimento do menor caminho de `v` a um nó mau, se houver um com no máximo tantas arestas
+quantas as camadas de `L` menos uma. -/
 def distancia (L : Array (Array Bool)) (v : Nat) : Option Nat :=
   (List.range L.size).find? (fun j => nivelEm L j v)
 
@@ -160,14 +163,92 @@ theorem iterar_spec : ∀ (f m : Nat) (acc : List (Array Bool)),
       · exact .inl (by omega)
       · exact .inr h4
 
-/-- A última camada calculada marca todo nó com caminho de até `n` arestas a um nó mau. -/
-theorem iterar_completo {v j : Nat} (hc : G.Caminho v j) (hj : j ≤ G.n) :
+theorem tabela_size (k : Nat) : (G.tabela k).size = G.n := by
+  cases k <;> simp [tabela, passo]
+
+theorem length_filter_le {l : List Nat} {p q : Nat → Bool} (hpq : ∀ x ∈ l, p x = true → q x = true) :
+    (l.filter p).length ≤ (l.filter q).length := by
+  induction l with
+  | nil => simp
+  | cons y ys ih =>
+    have ih := ih (fun x hx => hpq x (by simp [hx]))
+    have hy := hpq y (by simp)
+    cases hp : p y <;> cases hq : q y <;> simp_all <;> omega
+
+theorem length_filter_lt {l : List Nat} {p q : Nat → Bool} (hpq : ∀ x ∈ l, p x = true → q x = true)
+    (hx : ∃ x ∈ l, q x = true ∧ p x = false) : (l.filter p).length < (l.filter q).length := by
+  induction l with
+  | nil => obtain ⟨x, hx, -⟩ := hx; cases hx
+  | cons y ys ih =>
+    have hle := length_filter_le (l := ys) (fun x hx => hpq x (by simp [hx]))
+    have hy := hpq y (by simp)
+    obtain ⟨x, hx, hqx, hpx⟩ := hx
+    rcases List.mem_cons.mp hx with rfl | hx
+    · simp [hqx, hpx]; omega
+    · have ih := ih (fun x hx => hpq x (by simp [hx])) ⟨x, hx, hqx, hpx⟩
+      cases hp : p y <;> cases hq : q y <;> simp_all <;> omega
+
+/-- Uma camada que não repete a anterior marca um nó a mais. -/
+theorem tabela_cresce {m : Nat} (h : G.passo (G.tabela m) ≠ G.tabela m) :
+    ∃ i < G.n, (G.tabela (m + 1)).getD i false = true ∧ (G.tabela m).getD i false = false := by
+  refine Classical.byContradiction fun hn => h ?_
+  have heq : ∀ i < G.n, (G.tabela (m + 1)).getD i false = (G.tabela m).getD i false := by
+    intro i hi
+    cases h1 : (G.tabela (m + 1)).getD i false
+    · cases h2 : (G.tabela m).getD i false
+      · rfl
+      · rw [tabela_mono (Nat.le_succ m) h2] at h1; cases h1
+    · cases h2 : (G.tabela m).getD i false
+      · exact absurd ⟨i, hi, h1, h2⟩ hn
+      · rfl
+  apply Array.ext (by rw [show G.passo (G.tabela m) = G.tabela (m + 1) from rfl, tabela_size, tabela_size])
+  intro i h1 h2
+  have h3 := heq i (by rw [tabela_size] at h2; exact h2)
+  simpa [tabela, Array.getD, h1, h2] using h3
+
+/-- Quantos nós a camada marca. -/
+def marcados (G : Grafo) (a : Array Bool) : Nat := ((List.range G.n).filter (a.getD · false)).length
+
+/-- Sem camada repetida antes da `m`, a camada `m` marca pelo menos `m` nós. -/
+theorem marcados_ge (hne : ∀ m < G.n, G.passo (G.tabela m) ≠ G.tabela m) :
+    ∀ m ≤ G.n, m ≤ G.marcados (G.tabela m)
+  | 0, _ => Nat.zero_le _
+  | m + 1, hm => by
+    have ih := marcados_ge hne m (by omega)
+    obtain ⟨i, hi, h1, h2⟩ := tabela_cresce (hne m (by omega))
+    have : G.marcados (G.tabela m) < G.marcados (G.tabela (m + 1)) :=
+      length_filter_lt (fun x _ hx => tabela_mono (Nat.le_succ m) hx) ⟨i, List.mem_range.mpr hi, h1, h2⟩
+    omega
+
+/-- A camada `n` já marca todo nó com caminho a um nó mau, de qualquer comprimento. Ou uma camada
+anterior repete a sua, e daí em diante nada muda, ou cada camada marca um nó a mais e a `n`
+marca todos os `n` nós. -/
+theorem tabela_n_completa {v j : Nat} (hc : G.Caminho v j) : (G.tabela G.n).getD v false = true := by
+  have hj : (G.tabela j).getD v false = true := (tabela_iff j v).mpr ⟨j, Nat.le_refl _, hc⟩
+  by_cases hfix : ∃ m < G.n, G.passo (G.tabela m) = G.tabela m
+  · obtain ⟨m, hm, hfix⟩ := hfix
+    by_cases hjm : j ≤ m
+    · exact tabela_mono (by omega) hj
+    · have h1 := tabela_estavel hfix (j - m)
+      rw [Nat.add_sub_cancel' (by omega)] at h1
+      have h2 := tabela_estavel hfix (G.n - m)
+      rw [Nat.add_sub_cancel' (by omega)] at h2
+      rw [h2, ← h1]; exact hj
+  · have hall := marcados_ge (fun m hm h => hfix ⟨m, hm, h⟩) G.n (Nat.le_refl _)
+    refine Classical.byContradiction fun hv => ?_
+    have : G.marcados (G.tabela G.n) < ((List.range G.n).filter fun _ => true).length :=
+      length_filter_lt (fun _ _ _ => rfl) ⟨v, List.mem_range.mpr hc.lt, rfl, by simpa using hv⟩
+    rw [List.filter_eq_self.mpr (fun _ _ => rfl), List.length_range] at this
+    omega
+
+/-- A última camada calculada marca todo nó com caminho a um nó mau, de qualquer comprimento. -/
+theorem iterar_completo {v j : Nat} (hc : G.Caminho v j) :
     (G.tabela (G.iterar G.n 0 (G.tabela 0) []).1).getD v false = true := by
   obtain ⟨-, -, h3, h4⟩ := iterar_spec (G := G) G.n 0 [] rfl
   generalize (G.iterar G.n 0 (G.tabela 0) []).1 = m at h3 h4 ⊢
   have hj' : (G.tabela j).getD v false = true := (tabela_iff j v).mpr ⟨j, Nat.le_refl _, hc⟩
   rcases h4 with h4 | h4
-  · exact tabela_mono (by omega) hj'
+  · rw [h4, Nat.zero_add]; exact tabela_n_completa hc
   · by_cases hjm : j ≤ m
     · exact tabela_mono hjm hj'
     · have := tabela_estavel h4 (j - m)
@@ -274,10 +355,10 @@ theorem cadeia_correta {v : Nat} {l : List Nat} (h : G.cadeia G.camadas v = some
     exact absurd ((tabela_iff j v).mpr ⟨j, Nat.le_refl _, hj⟩) this
   · omega
 
-/-- **Completude.** Todo nó com caminho de até `n` arestas a um nó mau tem cadeia. -/
-theorem cadeia_completa {v j : Nat} (hc : G.Caminho v j) (hj : j ≤ G.n) :
+/-- **Completude.** Todo nó com caminho a um nó mau, de qualquer comprimento, tem cadeia. -/
+theorem cadeia_completa {v j : Nat} (hc : G.Caminho v j) :
     (G.cadeia G.camadas v).isSome := by
-  have hlast := iterar_completo hc hj
+  have hlast := iterar_completo hc
   simp only [cadeia, Option.isSome_map, distancia]
   rw [List.find?_isSome]
   refine ⟨(G.iterar G.n 0 (G.tabela 0) []).1, List.mem_range.mpr (by rw [camadas_size]; omega), ?_⟩

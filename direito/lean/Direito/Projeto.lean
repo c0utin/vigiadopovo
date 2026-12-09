@@ -12,7 +12,8 @@ de técnica legislativa da Lei Complementar nº 95/1998:
   "revogam-se as disposições em contrário" (art. 9º);
 * em cada alteração de outra norma (art. 12): não acrescentar o que já existe; "(NR)" só em artigo que existe; texto novo para
   dispositivo que já existe só com "(NR)"; acréscimo só sob dispositivo que existe; e a numeração
-  da norma depois do projeto sem lacunas ou repetições que ela não tinha;
+  da norma depois do projeto sem lacunas, repetições ou parágrafo único ao lado de numerados que
+  ela não tinha (a ordem não: um acréscimo vai para o fim da lista de dispositivos);
 * revogação só de dispositivo que existe e está vigente;
 * remissões do texto do projeto, inclusive do texto novo entre aspas, contra a lei como o projeto
   a deixaria.
@@ -128,7 +129,8 @@ def achados (p : Projeto) (alvos : List Norma) : List Achado :=
     match buscar n e with
     | none => [Achado.revogaInexistente n e]
     | some d => if d.situacao == .vigente then [] else [.revogaRevogado n e]
-  -- Falhas de numeração que a norma só passa a ter com o projeto (lacunas e repetições).
+  -- Falhas de numeração que a norma só passa a ter com o projeto, fora `foraDeOrdem`: `depois`
+  -- põe os dispositivos novos no fim, e a ordem do texto se perde.
   let tocadas := alvos.filter fun n => p.alteracoes.any (·.norma == n.id)
   let numeracaoAlvo := tocadas.flatMap fun n =>
     let antes := falhasNumeracao n

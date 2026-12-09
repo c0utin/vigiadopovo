@@ -8,9 +8,11 @@ só com uma leitura (interpretação conforme). A compilação do Senado continu
 vezes com uma nota, às vezes sem nada.
 
 Este módulo aplica as decisões do STF (`dados/stf/decisoes.tsv`, de `scripts/stf_normas.py`) a uma norma e
-prova que aplicar decisões não cria nem apaga dispositivos e que o que a norma tem por vigente o texto
-também tem (`marcar_vigente`); `Teoremas` prova daí que a norma só pode acrescentar falhas de remissão,
-nunca tirar (`passa_na_norma_passa_no_texto`). Então toda falha que o texto tem, a norma tem também, e
+prova que aplicar decisões não cria nem apaga dispositivos (`aplicar_enderecos`), que o vigente que
+uma decisão sobre a norma alcança passa a inconstitucional, ou a revogado na não recepção
+(`aplicar_anula`), e que o que a norma tem por vigente o texto também tem (`marcar_vigente`).
+`Teoremas` prova daí que a norma só pode acrescentar falhas de remissão, nunca tirar
+(`passa_na_norma_passa_no_texto`). Então toda falha que o texto tem, a norma tem também, e
 as falhas a mais são exatamente as remissões que o texto deixa passar e a norma não.
 
 O modelo não faz repristinação: anular uma cláusula de revogação, ou a redação que uma lei deu a um
@@ -151,18 +153,17 @@ theorem marcar_vigente {ds : List Decisao} {d : Dispositivo} :
   · intro _; assumption
   · intro h; exact h
 
-/-- Uma decisão que anula alcança o dispositivo vigente: na norma ele deixa de ser vigente
-(inconstitucional, ou revogado pela Constituição na não recepção). -/
+/-- Uma decisão que anula alcança o dispositivo vigente: na norma ele passa a inconstitucional, ou a
+revogado (pela Constituição) se só decisões de não recepção o alcançam. -/
 theorem marcar_anula {ds : List Decisao} {d : Dispositivo} (hv : d.situacao = .vigente)
-    (hx : ds.any (·.alcanca d.endereco)) : (marcar ds d).situacao ≠ .vigente := by
-  unfold marcar
-  simp only [hv, ↓reduceIte]
-  split
-  · rename_i s h
-    exact situacaoNova_ne_vigente h
-  · rename_i h
-    rw [situacaoNova_eq_none] at h
-    simp_all
+    (hx : ds.any (·.alcanca d.endereco)) :
+    (marcar ds d).situacao =
+      if ds.any (fun x => x.alcanca d.endereco && x.efeito != .naoRecepcionada) then .inconstitucional
+      else .revogado := by
+  unfold marcar situacaoNova
+  simp only [hv, hx, ↓reduceIte]
+  by_cases hc : (ds.any fun x => x.alcanca d.endereco && x.efeito != .naoRecepcionada) = true
+    <;> simp only [hc, ↓reduceIte, Bool.false_eq_true]
 
 /-- Aplicar decisões não cria nem apaga dispositivos. -/
 theorem aplicar_enderecos (ds : List Decisao) (n : Norma) :
@@ -172,6 +173,20 @@ theorem aplicar_enderecos (ds : List Decisao) (n : Norma) :
 theorem buscar_aplicar (ds : List Decisao) (n : Norma) (e : String) :
     (aplicar ds n).buscar e = (n.buscar e).map (marcar (ds.filter (·.norma == n.id))) := by
   simp [Norma.buscar, aplicar, List.find?_map, Function.comp_def, marcar_endereco]
+
+/-- O mesmo na norma: uma decisão sobre a norma `n` que alcança o dispositivo vigente `e` torna-o
+inconstitucional, ou revogado se só decisões de não recepção sobre `n` o alcançam. -/
+theorem aplicar_anula {ds : List Decisao} {n : Norma} {e : String} {d : Dispositivo} {x : Decisao}
+    (hb : n.buscar e = some d) (hv : d.situacao = .vigente) (hx : x ∈ ds) (hn : x.norma = n.id)
+    (ha : x.alcanca e = true) :
+    ((aplicar ds n).buscar e).map (·.situacao) = some
+      (if (ds.filter (·.norma == n.id)).any (fun x => x.alcanca e && x.efeito != .naoRecepcionada)
+        then .inconstitucional else .revogado) := by
+  have he : d.endereco = e := by simpa using List.find?_some hb
+  subst he
+  rw [buscar_aplicar, hb, Option.map_some, Option.map_some]
+  congr 1
+  exact marcar_anula hv (List.any_eq_true.mpr ⟨x, List.mem_filter.mpr ⟨hx, by simpa using hn⟩, ha⟩)
 
 /-! ## Álgebra das decisões -/
 

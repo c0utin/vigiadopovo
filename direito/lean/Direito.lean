@@ -6,6 +6,7 @@ import Direito.Resultados
 import Direito.Teoremas
 import Direito.Hierarquia
 import Direito.Alcance
-import Direito.Brechas
+import Direito.Todas
 import Direito.Kernel.Todas
 import Direito.Kernel.Teoremas
+import Direito.Sentido.Resultados

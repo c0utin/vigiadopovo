@@ -11,7 +11,7 @@ theorem rem_LC95 : falhasRemK C lei_LC95 = [] := by decide +kernel
 
 /-- As falhas de numeração de `LC95`. -/
 theorem num_LC95 : falhasNumK lei_LC95 = [
-  (.foraDeOrdem, 68) -- art.18 (fora-de-ordem)
+  ⟨.foraDeOrdem, 68, 0, "art [18, 1] antes de [18]"⟩ -- art.18 (fora-de-ordem)
   ] := by decide +kernel
 
 end Direito.Kernel.Nucleo

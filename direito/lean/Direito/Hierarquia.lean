@@ -5,8 +5,8 @@ import Direito.Teoremas
 
 Dados e funções decidíveis sobre espécies normativas brasileiras: de que normas cada espécie
 deriva a validade (`parametros`), e por que ação e em que tribunal ela pode ser levada ao controle
-concentrado de constitucionalidade (`vias`). Os teoremas são provados pelo kernel, por casos
-sobre os tipos finitos (`decide`).
+concentrado de constitucionalidade (`vias`, conferida contra as regras escritas à parte em `Cabe`
+por `vias_iff`). Os teoremas são provados pelo kernel, por casos sobre os tipos finitos (`decide`).
 
 Regras usadas (cada uma vai citada onde é usada):
 
@@ -26,7 +26,7 @@ Regras usadas (cada uma vai citada onde é usada):
 * STF, ADI 2 (1992): lei anterior à Constituição não é declarada inconstitucional, e sim revogada
   (não recepcionada); não cabe ADI contra ela. A via no STF é a ADPF.
 * STF, RE 377.457 (2008): não há hierarquia entre lei complementar e lei ordinária; a diferença é a
-  matéria reservada. Por isso `nivel .lc = nivel .lei` e nenhuma é parâmetro da outra.
+  matéria reservada. Por isso nenhuma deriva a validade da outra (`lc_lei_mesmo_nivel`).
 
 Fora do modelo (dito para não sugerir o contrário): decretos (o regulamentar tem por parâmetro a
 lei, art. 84, IV, e o STF em regra não admite ADI contra ele; o autônomo do art. 84, VI, admite;
@@ -136,9 +136,7 @@ inductive Deriva : Especie × Esfera → Especie × Esfera → Prop
 
 /-! ## Hierarquia -/
 
-/-- O texto originário da CF não tem parâmetro: nada está acima dele. -/
-theorem parametros_constituicao (s : Esfera) : parametros .constituicao s = [] := rfl
-
+/-- O texto originário da CF não deriva a validade de nada: nada está acima dele. -/
 theorem nada_acima_da_constituicao (s : Esfera) (x : Especie × Esfera) :
     ¬ DerivaDe (.constituicao, s) x := by
   rintro ⟨-, h, -⟩
@@ -194,14 +192,27 @@ theorem chega_na_constituicao (e : Especie) (s : Esfera) (hv : valida e s = true
   revert hv h1 h2
   cases e <;> cases s <;> decide
 
-/-- Lei complementar e lei ordinária: mesmo nível, nenhuma é parâmetro da outra, os mesmos
-parâmetros (RE 377.457). -/
+/-- Só o texto originário da CF e do ADCT não deriva a validade de nada (ADI 815): toda outra norma
+válida tem parâmetro. -/
+theorem sem_parametro_iff (e : Especie) (s : Esfera) (hv : valida e s = true) :
+    (∀ x, ¬ DerivaDe (e, s) x) ↔ e = .constituicao ∨ e = .adct := by
+  constructor
+  · intro h
+    refine Classical.byContradiction fun hn => ?_
+    rw [not_or] at hn
+    cases chega_na_constituicao e s hv hn.1 hn.2 with
+    | um hd => exact h _ hd
+    | mais hd _ => exact h _ hd
+  · rintro (rfl | rfl) x ⟨-, hp, -⟩ <;> simp [parametros] at hp
+
+/-- Lei complementar e lei ordinária: nenhuma deriva a validade da outra, nem direta nem
+indiretamente, e as duas têm os mesmos parâmetros (RE 377.457). -/
 theorem lc_lei_mesmo_nivel :
-    nivel .lc = nivel .lei ∧
-    ∀ s, Especie.lc ∉ parametros .lei s ∧ Especie.lei ∉ parametros .lc s ∧
-      parametros .lc s = parametros .lei s := by
-  refine ⟨rfl, fun s => ?_⟩
-  cases s <;> decide
+    ∀ s s', ¬ Deriva (.lc, s) (.lei, s') ∧ ¬ Deriva (.lei, s) (.lc, s') ∧
+      Especie.lc ∉ parametros .lei s ∧ Especie.lei ∉ parametros .lc s ∧
+      parametros .lc s = parametros .lei s :=
+  fun s s' => ⟨fun h => absurd (nivel_deriva h) (Nat.lt_irrefl 2), fun h => absurd (nivel_deriva h) (Nat.lt_irrefl 2),
+    by cases s <;> decide⟩
 
 /-! ## Competência -/
 
@@ -256,7 +267,10 @@ structure Ato where
   TJDFT, que a tem por parâmetro).
 * Lei estadual, e lei distrital de competência estadual: ADI no STF e ADI no TJ (art. 125, § 2º).
 * Lei municipal, lei orgânica municipal e lei distrital de competência municipal: ADI no TJ e
-  ADPF no STF; ADI no STF não (art. 102, I, a não fala de lei municipal; Súmula 642 para o DF). -/
+  ADPF no STF; ADI no STF não (art. 102, I, a não fala de lei municipal; Súmula 642 para o DF).
+
+`vias_iff` prova que, em todo ato válido que não é decreto, esta lista é a que dão as regras
+escritas à parte em `Cabe`. -/
 def vias (a : Ato) : List Via :=
   match a.especie with
   | .constituicao | .adct | .decreto => []
@@ -301,6 +315,55 @@ def julgar (v : Via) (a : Ato) : Veredito :=
   else if v ∈ vias a then .competente
   else if v = .adpf ∧ cabeADPF a then .subsidiaria
   else .incompetente
+
+/-! ### As regras, uma a uma
+
+`vias` decide por espécie. `Cabe` escreve as mesmas regras como a lei as dá, pelo âmbito do ato
+(federal, estadual ou municipal), sem passar por `vias`; `vias_iff` prova que as duas coincidem. -/
+
+/-- O âmbito do ato no controle concentrado: o da sua esfera; no DF, o da competência que a lei
+exerceu (CF, art. 32, § 1º; Súmula 642). A Lei Orgânica do DF é de âmbito estadual. -/
+def ambito (a : Ato) : Esfera :=
+  match a.esfera with
+  | .distrital => if a.especie = .leiDistrital ∧ a.competenciaMunicipal = true then .municipal
+      else .estadual
+  | s => s
+
+/-- O parâmetro da representação no TJ: a Constituição do Estado (CF, art. 125, § 2º); no DF, a
+Lei Orgânica (Lei nº 11.697/2008, art. 8º, I, n). O parâmetro não é objeto da mesma ação. -/
+def parametroTJ : Esfera → Especie
+  | .distrital => .leiOrganica
+  | _ => .constituicaoEstadual
+
+/-- Quando cada via cabe, regra por regra.
+
+* ADI: ato federal ou estadual (CF, art. 102, I, a), posterior à CF (ADI 2), fora do texto
+  originário (ADI 815).
+* ADC: ato federal (CF, art. 102, I, a), posterior à CF, fora do texto originário.
+* ADI no TJ: ato estadual ou municipal (CF, art. 125, § 2º) posterior à CF, que não seja o próprio
+  parâmetro.
+* ADPF como via principal: fora do texto originário (Lei nº 9.882/1999, art. 1º), quando não cabe
+  ADI (art. 4º, § 1º). -/
+def Cabe : Via → Ato → Prop
+  | .adi, a => a.especie ≠ .constituicao ∧ a.especie ≠ .adct ∧ a.anterior = false ∧
+      (ambito a = .federal ∨ ambito a = .estadual)
+  | .adc, a => a.especie ≠ .constituicao ∧ a.especie ≠ .adct ∧ a.anterior = false ∧
+      ambito a = .federal
+  | .adiTJ, a => a.anterior = false ∧ (ambito a = .estadual ∨ ambito a = .municipal) ∧
+      a.especie ≠ parametroTJ a.esfera
+  | .adpf, a => a.especie ≠ .constituicao ∧ a.especie ≠ .adct ∧
+      ¬ (a.anterior = false ∧ (ambito a = .federal ∨ ambito a = .estadual))
+
+instance (v : Via) (a : Ato) : Decidable (Cabe v a) := by
+  cases v <;> unfold Cabe <;> infer_instance
+
+/-- **`vias` segue as regras.** Para todo ato válido que não é decreto, as vias principais são
+exatamente as que `Cabe` dá. -/
+theorem vias_iff (a : Ato) (hv : valida a.especie a.esfera = true) (hd : a.especie ≠ .decreto)
+    (v : Via) : v ∈ vias a ↔ Cabe v a := by
+  obtain ⟨e, s, an, m⟩ := a
+  revert hv hd
+  cases e <;> cases s <;> cases an <;> cases m <;> cases v <;> decide
 
 /-- O texto originário da CF e do ADCT não tem via de controle, nem a ADPF (ADI 815). -/
 theorem originario_sem_controle (a : Ato) (h : a.especie = .constituicao ∨ a.especie = .adct) :
@@ -353,15 +416,20 @@ theorem lc_lei_mesmas_vias (s : Esfera) (an m : Bool) :
     vias ⟨.lc, s, an, m⟩ = vias ⟨.lei, s, an, m⟩ := by
   cases s <;> cases an <;> cases m <;> rfl
 
-/-- Toda via principal é competente, e a ADPF nunca é `incompetente` fora do texto originário. -/
+/-- O veredito segue as regras: num ato válido, a via é competente se e só se cabe (`Cabe`); a
+ADPF onde não cabe, fora do texto originário, é subsidiária (cabia ADI); o resto é incompetente. E,
+em qualquer ato, a ADPF nunca é `incompetente` fora do texto originário. -/
 theorem julgar_vias (a : Ato) (v : Via) (h : a.especie ≠ .decreto) :
-    (julgar v a = .competente ↔ v ∈ vias a) ∧
+    (valida a.especie a.esfera = true →
+      julgar v a = if Cabe v a then .competente
+        else if v = .adpf ∧ a.especie ≠ .constituicao ∧ a.especie ≠ .adct then .subsidiaria
+        else .incompetente) ∧
     (v = .adpf → cabeADPF a = true → julgar v a ≠ .incompetente) := by
   constructor
-  · simp only [julgar, h, ↓reduceIte]
-    split
-    · simp_all
-    · split <;> simp_all
+  · intro hv
+    obtain ⟨e, s, an, m⟩ := a
+    revert hv h
+    cases e <;> cases s <;> cases an <;> cases m <;> cases v <;> decide
   · rintro rfl hc
     simp only [julgar, h, ↓reduceIte, hc, and_self]
     split <;> simp

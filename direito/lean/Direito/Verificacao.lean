@@ -10,10 +10,11 @@ Duas verificações mecânicas, sem interpretação do conteúdo:
   vigente. A falha diz o que há no lugar: nada, ou um dispositivo revogado, vetado ou declarado
   inconstitucional. Quando o texto oficial anota, diz também qual norma mudou o alvo.
 * **Numeração.** Os filhos de cada dispositivo, de cada nível, seguem a sequência da técnica
-  legislativa (Lei Complementar nº 95/1998, art. 10): começam em 1 (ou `a`, ou `I`), andam de um em um,
-  e um acréscimo leva letra (`54-A`, `54-B`, `359-M-A`). Antes de 2009 o alfabeto português
-  não tinha k, w e y, e as alíneas pulam essas letras; o pulo é aceito. Um parágrafo único não
-  convive com parágrafos numerados.
+  legislativa (Lei Complementar nº 95/1998, art. 10): começam em 1 (ou `a`, ou `I`), sem letra, andam
+  de um em um, e um acréscimo leva letra depois de um número que existe (`54-A`, `54-B`, `359-M-A`;
+  art. 12, III, b). Antes de 2009 o alfabeto português não tinha k, w e y, e as alíneas pulam essas
+  letras; o pulo é aceito. Um parágrafo único é o único do seu grupo: não se repete nem convive com
+  parágrafos numerados.
 -/
 
 namespace Direito
@@ -70,27 +71,34 @@ def situacaoParaTipo : Situacao → Option Tipo
   | .vetado => some .vetado
   | .inconstitucional => some .inconstitucional
 
-/-- Endereço do pai: `art.5/inc.XII` → `art.5`. -/
-def pai (e : String) : String := "/".intercalate (e.splitOn "/").dropLast
+/-- Os segmentos de um endereço: `art.5/inc.XII` → `["art.5", "inc.XII"]`. Divide a lista de
+caracteres (e não usa `String.splitOn`, de recursão bem fundada) para que o kernel a calcule. -/
+def segmentos (e : String) : List String := (e.toList.splitOn '/').map String.ofList
 
-/-- Norma que mudou o alvo. Se o alvo existe, a que lhe deu a situação atual. Se não existe e era
-um parágrafo único, a que o transformou em § 1º. Senão, a que deu a redação ao ancestral mais próximo
-que existe. -/
-def causa (alvo : Norma) (e : String) : String :=
-  match alvo.buscar e with
+/-- Endereço do pai: `art.5/inc.XII` → `art.5`. -/
+def pai (e : String) : String := "/".intercalate (segmentos e).dropLast
+
+/-- Norma que mudou o alvo, com `buscar` achando os dispositivos da norma citada. Se o alvo
+existe, a que lhe deu a situação atual. Se não existe e era um parágrafo único, a que o transformou
+em § 1º. Senão, a que deu a redação ao ancestral mais próximo que existe. -/
+def causaEm (buscar : String → Option Dispositivo) (e : String) : String :=
+  match buscar e with
   | some d => d.origem
   | none =>
-    if (e.splitOn "/").getLast? == some "par.unico" then
-      match alvo.buscar (pai e ++ "/par.1") with
+    if (segmentos e).getLast? == some "par.unico" then
+      match buscar (pai e ++ "/par.1") with
       | some d => d.origem
-      | none => ancestral (e.splitOn "/").length (pai e)
-    else ancestral (e.splitOn "/").length (pai e)
+      | none => ancestral (segmentos e).length (pai e)
+    else ancestral (segmentos e).length (pai e)
 where
   ancestral : Nat → String → String
     | 0, _ => ""
-    | n + 1, e => match alvo.buscar e with
+    | n + 1, e => match buscar e with
       | some d => d.origem
       | none => if e = "" then "" else ancestral n (pai e)
+
+/-- `causaEm` na norma citada. -/
+def causa (alvo : Norma) (e : String) : String := causaEm alvo.buscar e
 
 /-- Verifica uma remissão, achando a norma citada com `buscarNorma` (uma lista, ou um índice
 quando o corpus é grande). -/
@@ -183,12 +191,15 @@ def menor : List Nat → List Nat → Bool
   | _ :: _, [] => false
   | x :: xs, y :: ys => x < y || (x == y && menor xs ys)
 
+/-- Uma chave como texto: `[46, 1]`. -/
+def mostrarChave (c : List Nat) : String := "[" ++ ", ".intercalate (c.map toString) ++ "]"
+
 /-- Pares vizinhos na ordem do texto: um rótulo menor depois de um maior está fora de ordem. -/
 def foraDeOrdem (n : Norma) : List (Rotulo × Dispositivo) → List Falha
   | (a, _) :: (b, d) :: r =>
     let resto := foraDeOrdem n ((b, d) :: r)
     if menor b.chave a.chave then
-      ⟨.foraDeOrdem, n.id, d.endereco, s!"{a.nivel} {repr a.chave} antes de {repr b.chave}", d.origem, ""⟩ :: resto
+      ⟨.foraDeOrdem, n.id, d.endereco, s!"{a.nivel} {mostrarChave a.chave} antes de {mostrarChave b.chave}", d.origem, ""⟩ :: resto
     else resto
   | _ => []
 
@@ -197,25 +208,36 @@ def lacunas (n : Norma) : List (Rotulo × Dispositivo) → List Falha
   | (a, _) :: (b, d) :: r =>
     let resto := lacunas n ((b, d) :: r)
     if a.chave == b.chave then
-      ⟨.repeticao, n.id, d.endereco, s!"{a.nivel} {repr b.chave} duas vezes", d.origem, ""⟩ :: resto
+      ⟨.repeticao, n.id, d.endereco, s!"{a.nivel} {mostrarChave b.chave} duas vezes", d.origem, ""⟩ :: resto
     else if segue a b then resto
-    else ⟨.lacuna, n.id, d.endereco, s!"{a.nivel} {repr a.chave} → {repr b.chave}", d.origem, ""⟩ :: resto
+    else ⟨.lacuna, n.id, d.endereco, s!"{a.nivel} {mostrarChave a.chave} → {mostrarChave b.chave}", d.origem, ""⟩ :: resto
   | _ => []
 
-def falhasIrmaos (n : Norma) (irmaos : List (Rotulo × Dispositivo)) : List Falha :=
+/-- As falhas de um grupo de irmãos, dados os numerados em ordem crescente (`crescentes`). -/
+def falhasOrdenados (n : Norma) (irmaos crescentes : List (Rotulo × Dispositivo)) : List Falha :=
+  let unicos := irmaos.filter (·.1.unico)
   let numerados := irmaos.filter (!·.1.unico)
-  let crescentes := numerados.mergeSort fun x y => !(menor y.1.chave x.1.chave)
-  match irmaos.find? (·.1.unico), numerados with
-  | some (_, d), _ :: _ =>
+  (unicos.drop 1).map (fun x =>
+    ⟨.repeticao, n.id, x.2.endereco, x.1.nivel ++ ".unico duas vezes", x.2.origem, ""⟩) ++
+  match unicos, numerados with
+  | (_, d) :: _, _ :: _ =>
     -- O parágrafo único faz as vezes do § 1º; a falha é uma só.
     [⟨.unicoComOutros, n.id, d.endereco, "parágrafo único e parágrafos numerados", d.origem, ""⟩] ++
       foraDeOrdem n numerados ++ lacunas n crescentes
   | _, _ =>
     let inicio := match crescentes with
-      | (a, d) :: _ => if a.base == 1 then []
-          else [⟨.lacuna, n.id, d.endereco, s!"{a.nivel} começa em {repr a.chave}", d.origem, ""⟩]
+      | (a, d) :: _ => if a.base == 1 && a.sufixos.isEmpty then []
+          else [⟨.lacuna, n.id, d.endereco, s!"{a.nivel} começa em {mostrarChave a.chave}", d.origem, ""⟩]
       | [] => []
     inicio ++ foraDeOrdem n numerados ++ lacunas n crescentes
+
+/-- As falhas de um grupo de irmãos, na ordem do texto. Um parágrafo único não se repete (cada um
+depois do primeiro é `repeticao`) nem convive com parágrafos numerados (`unicoComOutros`). Os
+numerados começam no `1` sem letra: `1-A` é acréscimo depois de um `1` que existe (LC 95/1998,
+art. 12, III, b), e um grupo sem o `1` tem lacuna no começo. -/
+def falhasIrmaos (n : Norma) (irmaos : List (Rotulo × Dispositivo)) : List Falha :=
+  falhasOrdenados n irmaos
+    ((irmaos.filter (!·.1.unico)).mergeSort fun x y => !(menor y.1.chave x.1.chave))
 
 /-- Agrupa os dispositivos por pai e nível, mantendo a ordem do texto em cada grupo. -/
 def grupos (n : Norma) : List (List (Rotulo × Dispositivo)) :=

@@ -1,62 +1,29 @@
+import Direito.Todas
 import Direito.Norma
 import Direito.Hierarquia
 import Direito.Alcance
-import Direito.Brechas
 import Std.Data.HashMap
 
 open Direito
 
 /-!
 `todas`: as verificações do núcleo sobre todas as leis federais de `dados/` e `dados/todas/`,
-com as remissões do núcleo a outras leis em `dados/nucleo/`.
+com as remissões do núcleo a outras leis em `dados/nucleo/` (`carregarTodas`).
 
-Lê os arquivos em tempo de execução, porque são ~29 mil, e usa as mesmas funções cujos
-teoremas estão em `Direito/Teoremas.lean` (`verificarRemissaoEm`, `falhasNumeracao`). A lista de
-falhas não é um teorema, como a do núcleo: é a saída deste programa.
-
-Cada arquivo de `dados/todas/` começa com `N <situação> <texto>`: a lei está vigente (`V`) ou
-revogada por inteiro (`R`), e o texto é a compilação atualizada (`C`) ou só o original (`O`).
-
-Regras a mais que no núcleo:
-* uma remissão com endereço vazio cita a lei inteira; ela, e a remissão a dispositivo de uma lei
-  revogada por inteiro, falham como `lei-revogada`;
-* uma remissão a dispositivo de lei sem compilação não é verificada (o original não mostra as
-  alterações), e uma lei sem compilação não tem a numeração verificada;
-* uma remissão a lei sem texto no Senado não é verificada.
+Lê os arquivos em tempo de execução, porque são ~29 mil. As remissões passam por
+`verificarRemissaoTodas` (`Direito/Todas.lean`: a verificação do núcleo, `verificarRemissaoEm`, com as
+regras de lei revogada, lei sem compilação e lei sem texto), e a numeração por `falhasNumeracao`, só
+nas leis com compilação. Os lotes de `scripts/gerar_lean.py todas` provam pelo kernel as falhas de
+remissão de cada lei vigente (`Kernel/Todas.lean`); a numeração das leis fora do núcleo é só a
+saída deste programa.
 
 Saída: uma falha por linha, separada por tabulação; o resumo vai para stderr.
 -/
 
-structure Lei where
-  norma : Norma
-  vigente : Bool
-  compilada : Bool
-
-def lerLei (id texto : String) : Lei :=
-  let (cab, resto) := match texto.splitOn "\n" with
-    | c :: r => if c.startsWith "N\t" then (c.splitOn "\t", "\n".intercalate r) else ([], texto)
-    | [] => ([], texto)
-  { norma := Norma.ler id resto
-    vigente := cab.getD 1 "V" == "V"
-    compilada := cab.getD 2 "C" == "C" }
-
-def carregar : IO (Std.HashMap String Lei) := do
-  let mut leis : Std.HashMap String Lei := {}
-  for dir in ["dados", "dados/todas"] do
-    for e in ← System.FilePath.readDir dir do
-      if e.path.extension == some "tsv" then
-        let id := e.path.fileStem.getD ""
-        leis := leis.insert id (lerLei id (← IO.FS.readFile e.path))
-  -- Remissões do núcleo a leis de fora dele.
-  for e in ← System.FilePath.readDir "dados/nucleo" do
-    let id := e.path.fileStem.getD ""
-    if let some lei := leis.get? id then
-      let extra := (Norma.ler id (← IO.FS.readFile e.path)).remissoes
-      leis := leis.insert id { lei with norma := { lei.norma with remissoes := lei.norma.remissoes ++ extra } }
-  return leis
-
-def verificarTexto (leis : Std.HashMap String Lei) : IO Unit := do
-  let buscarNorma := fun (i : String) => (leis.get? i).map (·.norma)
+/-- As verificações do texto: a numeração das leis vigentes com compilação (`falhasNumeracao`) e
+as remissões do texto vigente das leis vigentes (`verificarRemissaoTodas`). -/
+def verificarTexto (leis : Std.HashMap String LeiFederal) : IO Unit := do
+  let buscarLei := fun (i : String) => leis.get? i
   let mut falhas : Array Falha := #[]
   let mut verificadas := 0
   let mut naoVerificadas := 0
@@ -68,25 +35,18 @@ def verificarTexto (leis : Std.HashMap String Lei) : IO Unit := do
     if lei.compilada then
       falhas := falhas ++ (falhasNumeracao n)
     for r in n.remissoes.filter (citaVigente n) do
-      match leis.get? r.norma with
+      match verificarRemissaoTodas buscarLei n r with
       | none => naoVerificadas := naoVerificadas + 1
-      | some alvo =>
-        let redacao := (n.buscar r.dispositivo).map (·.origem) |>.getD ""
-        let alvoTxt := s!"{r.norma} {r.alvo} «{r.trecho}»"
-        if !alvo.vigente then
-          verificadas := verificadas + 1
-          falhas := falhas.push ⟨.leiRevogada, n.id, r.dispositivo, alvoTxt, redacao, ""⟩
-        else if r.alvo == "" then
-          verificadas := verificadas + 1
-        else if !alvo.compilada || alvo.norma.dispositivos.isEmpty then
-          naoVerificadas := naoVerificadas + 1
-        else
-          verificadas := verificadas + 1
-          if let some f := verificarRemissaoEm buscarNorma n r then
-            falhas := falhas.push f
+      | some v =>
+        verificadas := verificadas + 1
+        if let some f := v then falhas := falhas.push f
   IO.println "tipo\tnorma\tdispositivo\tdetalhe\tredacao\tcausa"
-  for f in falhas.qsort (fun a b => a.norma < b.norma || (a.norma == b.norma && a.onde < b.onde)) do
-    IO.println s!"{f.tipo.nome}\t{f.norma}\t{f.onde}\t{f.detalhe}\t{f.redacao}\t{f.causa}"
+  -- Por norma e dispositivo, e pela linha inteira no empate: a ordem não depende da do `HashMap`.
+  let linhas := falhas.map fun f =>
+    (f.norma, f.onde, s!"{f.tipo.nome}\t{f.norma}\t{f.onde}\t{f.detalhe}\t{f.redacao}\t{f.causa}")
+  for (_, _, l) in linhas.qsort (fun a b => a.1 < b.1 || (a.1 == b.1 &&
+      (a.2.1 < b.2.1 || (a.2.1 == b.2.1 && a.2.2 < b.2.2)))) do
+    IO.println l
   IO.eprintln s!"{leis.size} leis, {dispositivos} dispositivos, {verificadas} remissões verificadas, {naoVerificadas} não verificáveis, {falhas.size} falhas"
 
 /-- O ano da redação anotada (`Lei 13.954/2019` -> 2019); 0 quando a origem não traz ano. -/
@@ -95,13 +55,13 @@ def anoDaRedacao (origem : String) : Nat :=
 
 /-- O dispositivo tem redação de lei posterior ao ano da decisão: o texto que o STF julgou já não está
 lá (ADI 574 julgou o art. 7º da Lei 3.765/1960 na redação de 1991; o de hoje é da Lei 13.954/2019). -/
-def redacaoPosterior (lei : Lei) (x : Decisao) : Bool :=
+def redacaoPosterior (lei : LeiFederal) (x : Decisao) : Bool :=
   match lei.norma.buscar x.endereco with
   | some d => d.situacao == .vigente && anoDaRedacao d.origem > ((x.data.splitOn "-").head?.bind (·.toNat?)).getD 0
   | none => false
 
 /-- Como o texto mostra o dispositivo que o STF alcançou. -/
-def comoOTextoMostra (lei : Lei) (x : Decisao) : String :=
+def comoOTextoMostra (lei : LeiFederal) (x : Decisao) : String :=
   match lei.norma.buscar x.endereco, x.endereco with
   | none, "" =>
     if x.efeito == .naoRecepcionada then "lei-inteira-nao-recepcionada"
@@ -121,24 +81,25 @@ def comoOTextoMostra (lei : Lei) (x : Decisao) : String :=
       | _ => if x.anotado then "vigente-so-com-nota" else "vigente-sem-nota"
 
 /-- As decisões que a norma aplica: fora as que julgaram uma redação que o texto já trocou. -/
-def aplicaveis (leis : Std.HashMap String Lei) (ds : List Decisao) : List Decisao :=
+def aplicaveis (leis : Std.HashMap String LeiFederal) (ds : List Decisao) : List Decisao :=
   ds.filter fun x => !(leis.get? x.norma).any (redacaoPosterior · x)
 
-/-- As normas em vigor: o texto com as decisões do STF aplicáveis (`aplicaveis`). -/
-def normasEmVigor (leis : Std.HashMap String Lei) (decisoes : List Decisao) : Std.HashMap String Norma := Id.run do
-  let decisoes := aplicaveis leis decisoes
-  let alcancadas := (decisoes.map (·.norma)).eraseDups
-  let mut normas : Std.HashMap String Norma := {}
-  for (i, lei) in leis.toList do
-    normas := normas.insert i (if alcancadas.contains i then aplicar decisoes lei.norma else lei.norma)
-  return normas
+/-- As leis com a norma em vigor: cada uma com as decisões do STF aplicáveis (`aplicaveis`,
+`LeiFederal.emVigor`). Guardadas num mapa para não reaplicar a cada busca; a busca dá
+`(leis.get? i).map (LeiFederal.emVigor ds)`, a forma de `passa_na_norma_passa_no_texto_todas`. -/
+def normasEmVigor (leis : Std.HashMap String LeiFederal) (decisoes : List Decisao) :
+    Std.HashMap String LeiFederal :=
+  leis.map fun _ l => l.emVigor (aplicaveis leis decisoes)
+
+def lerDecisoes : IO (List Decisao) := do
+  return ((← IO.FS.readFile "dados/stf/decisoes.tsv").splitOn "\n").filterMap
+    fun l => Decisao.ler (l.splitOn "\t")
 
 /-- `todas norma`: aplica as decisões do STF (`dados/stf/decisoes.tsv`) e compara a norma com o texto.
 Cada linha traz a `chave` do dispositivo (`norma dispositivo`), para contar dispositivos distintos e
 não linhas: o mesmo dispositivo aparece uma vez por decisão (CF, art. 100, § 9º, nas ADIs 7047 e 7064). -/
-def verificarNorma (leis : Std.HashMap String Lei) : IO Unit := do
-  let decisoes := ((← IO.FS.readFile "dados/stf/decisoes.tsv").splitOn "\n").filterMap
-    fun l => Decisao.ler (l.splitOn "\t")
+def verificarNorma (leis : Std.HashMap String LeiFederal) : IO Unit := do
+  let decisoes ← lerDecisoes
   IO.println "tipo\tnorma\tdispositivo\tprocesso\tdata\tefeito\tdetalhe\tchave\talvo_original\tprazo"
   let mut n := 0
   let mut porTipo : Std.HashMap String (Nat × List String) := {}
@@ -157,19 +118,19 @@ def verificarNorma (leis : Std.HashMap String Lei) : IO Unit := do
   let aplicadas := aplicaveis leis decisoes
   let alcancadas := (aplicadas.map (·.norma)).eraseDups
   let normas := normasEmVigor leis decisoes
-  let noTexto := fun (i : String) => (leis.get? i).map (·.norma)
+  let noTexto := fun (i : String) => leis.get? i
   let naNorma := fun (i : String) => normas.get? i
   let mut remissoes : List String := []
   for (_, lei) in leis.toList do
     if !lei.vigente then continue
     let c := lei.norma
-    let cn := (normas.get? c.id).getD c
+    let cn := ((normas.get? c.id).map (·.norma)).getD c
     -- Só o que segue vigente na norma responde pelas suas remissões.
     for r in c.remissoes.filter (citaVigente cn) do
-      if r.alvo == "" || !(leis.get? r.norma).any (·.vigente) then continue
-      -- Pelo teorema `passa_na_norma_passa_no_texto`, o contrário (falha no texto e não na norma) não ocorre.
-      if (verificarRemissaoEm noTexto c r).isNone then
-        if let some f := verificarRemissaoEm naNorma c r then
+      -- As mesmas regras de `todas` (`verificarRemissaoTodas`), no texto e na norma. O contrário
+      -- (passa na norma e falha no texto) não ocorre: `passa_na_norma_passa_no_texto_todas`.
+      if verificarRemissaoTodas noTexto c r == some none then
+        if let some (some f) := verificarRemissaoTodas naNorma c r then
           n := n + 1
           let chave := s!"{c.id} {r.dispositivo}"
           if !remissoes.contains chave then remissoes := chave :: remissoes
@@ -179,19 +140,16 @@ def verificarNorma (leis : Std.HashMap String Lei) : IO Unit := do
   IO.eprintln s!"{decisoes.length} decisões, {aplicadas.length} aplicadas a {alcancadas.length} normas; {n} remissões válidas no texto e não na norma"
   IO.eprintln s!"por tipo: {", ".intercalate resumo}"
 
-def lerDecisoes : IO (List Decisao) := do
-  return ((← IO.FS.readFile "dados/stf/decisoes.tsv").splitOn "\n").filterMap
-    fun l => Decisao.ler (l.splitOn "\t")
-
 /-! ## `todas cadeias`: remissões que chegam a um dispositivo caído por uma cadeia -/
 
 /-- `todas cadeias`: o grafo das remissões verificáveis do texto vigente de todas as leis, com as
 decisões do STF. Um nó mau é um alvo onde a remissão falha (inexistente, revogado, vetado,
 inconstitucional ou anulado pelo STF, ou de lei revogada); as arestas saem só de dispositivos
-vigentes na norma em vigor e vão a alvos verificáveis (as mesmas regras de `todas` e
-`todas norma`). `Grafo.cadeia` dá, para cada dispositivo, a menor cadeia até um nó mau
-(`Grafo.cadeia_correta`, `Grafo.cadeia_completa`). Saída: as cadeias de 2 ou mais remissões. -/
-def cadeias (leis : Std.HashMap String Lei) : IO Unit := do
+vigentes na norma em vigor e vão a alvos verificáveis pelas regras de `todas` (lei com texto no
+Senado; dispositivo de lei com compilação), verificados na norma em vigor de `todas norma`. `Grafo.cadeia` dá, para cada
+dispositivo, a menor cadeia até um nó mau (`Grafo.cadeia_correta`, `Grafo.cadeia_completa`).
+Saída: as cadeias de 2 ou mais remissões. -/
+def cadeias (leis : Std.HashMap String LeiFederal) : IO Unit := do
   let decisoes ← lerDecisoes
   let normas := normasEmVigor leis decisoes
   let naNorma := fun (i : String) => normas.get? i
@@ -205,26 +163,25 @@ def cadeias (leis : Std.HashMap String Lei) : IO Unit := do
     let some lei := leis.get? i | continue
     if !lei.vigente then continue
     let c := lei.norma
-    let cn := (normas.get? c.id).getD c
+    let cn := ((normas.get? c.id).map (·.norma)).getD c
     for r in c.remissoes.filter (citaVigente cn) do
-      let some alvo := leis.get? r.norma | continue
-      let ruim : Option String ←
-        if !alvo.vigente then pure (some "lei-revogada")
-        else if r.alvo == "" || !alvo.compilada || alvo.norma.dispositivos.isEmpty then continue
-        else pure ((verificarRemissaoEm naNorma c r).map fun f =>
-          if f.causa == "" then f.tipo.nome else s!"{f.tipo.nome} ({f.causa})")
+      -- Só as remissões verificáveis, e a lei inteira só quando revogada.
+      let some v := verificarRemissaoTodas naNorma c r | continue
+      if r.alvo == "" && v.isNone then continue
+      let ruim := v.map fun f => if f.causa == "" then f.tipo.nome else s!"{f.tipo.nome} ({f.causa})"
       let de := s!"{c.id} {r.dispositivo}"
       let para := if r.alvo == "" then r.norma else s!"{r.norma} {r.alvo}"
-      let mut ns : Array Nat := #[]
-      for k in [de, para] do
-        match idx.get? k with
-        | some j => ns := ns.push j
-        | none =>
-          idx := idx.insert k nomes.size
-          ns := ns.push nomes.size
-          nomes := nomes.push k
-      arestas := arestas.push (ns[0]!, ns[1]!)
-      if let some m := ruim then motivos := motivos.insert ns[1]! m
+      -- O número de cada nó: o que já tem, ou o próximo livre (`de` primeiro, como na ordem da saída).
+      let a := idx.getD de nomes.size
+      if !idx.contains de then
+        idx := idx.insert de a
+        nomes := nomes.push de
+      let b := idx.getD para nomes.size
+      if !idx.contains para then
+        idx := idx.insert para b
+        nomes := nomes.push para
+      arestas := arestas.push (a, b)
+      if let some m := ruim then motivos := motivos.insert b m
   let n := nomes.size
   let mut succ : Array (List Nat) := Array.replicate n []
   for (a, b) in arestas do
@@ -313,7 +270,7 @@ def especieDoNucleo : String → Option (Especie × Esfera × Nat)
 Usa só a origem anotada do próprio dispositivo: a redação do *caput* não diz nada da dos
 parágrafos (o art. 187 do CTN tem o *caput* da LC 118/2005 e o parágrafo único de 1966). Uma
 redação posterior à decisão não é o texto julgado: aí não se sabe. -/
-def classificar (leis : Std.HashMap String Lei) (x : Decisao) : Option Ato × String :=
+def classificar (leis : Std.HashMap String LeiFederal) (x : Decisao) : Option Ato × String :=
   let origem := (leis.get? x.norma).map (origemDe ·.norma x.endereco) |>.getD ""
   let anoDecisao := ((x.data.splitOn "-").head?.bind (·.toNat?)).getD 0
   if x.norma == "CF" || x.norma == "ADCT" then
@@ -352,7 +309,7 @@ def classificar (leis : Std.HashMap String Lei) (x : Decisao) : Option Ato × St
 
 /-- `todas competencia`: cada decisão de `dados/stf/decisoes.tsv` com o veredito de `julgar`.
 Não muda `todas norma`: é uma verificação à parte. -/
-def competencia (leis : Std.HashMap String Lei) : IO Unit := do
+def competencia (leis : Std.HashMap String LeiFederal) : IO Unit := do
   let decisoes ← lerDecisoes
   IO.println "veredito\tprocesso\tnorma\tdispositivo\tefeito\tespecie\tanterior\tbase"
   let mut conta : Std.HashMap String Nat := {}
@@ -366,29 +323,12 @@ def competencia (leis : Std.HashMap String Lei) : IO Unit := do
     let esp := a.map (fun a => (reprStr a.especie).replace "Direito.Especie." "") |>.getD ""
     let ant := a.map (fun a => if a.anterior then "S" else "N") |>.getD ""
     IO.println s!"{v}\t{x.processo}\t{x.norma}\t{x.endereco}\t{x.efeito.nome}\t{esp}\t{ant}\t{base}"
-  IO.eprintln s!"{decisoes.length} decisões: {", ".intercalate (conta.toList.map fun (k, c) => s!"{k} {c}")}"
-
-/-! ## `todas brechas`: as duas brechas da numeração -/
-
-/-- `todas brechas`: `brechasNumeracao` nas mesmas leis em que `todas` verifica a numeração
-(vigentes e com compilação). -/
-def brechas (leis : Std.HashMap String Lei) : IO Unit := do
-  IO.println "brecha\tnorma\tdispositivo\tlinha\tredacao"
-  let mut conta : Std.HashMap String Nat := {}
-  let ids := (leis.toList.map (·.1)).toArray.qsort (· < ·)
-  for i in ids do
-    let some lei := leis.get? i | continue
-    if !lei.vigente || !lei.compilada then continue
-    for (b, d) in brechasNumeracao lei.norma do
-      conta := conta.insert b.nome (conta.getD b.nome 0 + 1)
-      IO.println s!"{b.nome}\t{i}\t{d.endereco}\t{d.linha}\t{d.origem}"
-  IO.eprintln s!"brechas: {", ".intercalate (conta.toList.map fun (k, c) => s!"{k} {c}")}"
+  IO.eprintln s!"{decisoes.length} decisões: {", ".intercalate ((conta.toList.toArray.qsort (·.1 < ·.1)).toList.map fun (k, c) => s!"{k} {c}")}"
 
 def main (args : List String) : IO Unit := do
-  let leis ← carregar
+  let leis ← carregarTodas
   match args with
   | ["norma"] => verificarNorma leis
   | ["cadeias"] => cadeias leis
   | ["competencia"] => competencia leis
-  | ["brechas"] => brechas leis
   | _ => verificarTexto leis

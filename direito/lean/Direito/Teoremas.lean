@@ -1,6 +1,4 @@
 import Direito.Verificacao
-import Direito.Corpus
-import Direito.Resultados
 import Direito.Norma
 
 /-!
@@ -10,19 +8,18 @@ import Direito.Norma
 
 Dizem que as verificações significam o que o relatório diz: uma remissão sem falha cita um
 dispositivo que existe e está vigente; o tipo e a causa de uma falha de remissão vêm do dispositivo
-citado, não são inventados; um grupo de irmãos não tem falha de numeração se e só se começa em 1 e
-cada rótulo segue o anterior (sem letra acrescida: se e só se os números são 1, 2, …, n); e mais
-decisões do STF só acrescentam falhas, e só o conjunto delas importa.
+citado (se ele não existe, a causa é a que `causa` acha no endereço citado: o § 1º que substituiu o
+parágrafo único, ou o ancestral mais próximo que existe); um grupo de irmãos não tem falha de
+numeração se e só se é um parágrafo único sozinho, ou não tem parágrafo único, começa no `1` sem
+letra e cada rótulo segue o anterior (sem letra acrescida: se e só se os números são 1, 2, …, n,
+sem exceção); e mais
+decisões do STF só acrescentam falhas a cada remissão, e só o conjunto delas importa para que ela
+passe ou falhe e para o tipo da falha.
 
-## Sobre o corpus (`native_decide`)
+## Sobre o corpus
 
-Calculados sobre os ~24 mil dispositivos do corpus. `native_decide` confia no compilador do Lean,
-além do kernel: cada teorema ganha um axioma `<nome>._native.native_decide.ax_…`, que
-`CheckAxioms.lean` mostra. Os teoremas sobre o verificador não dependem dele.
-
-A mesma lista de falhas (tipo, norma, dispositivo) está provada só pelo kernel em
-`Direito/Kernel/Teoremas.lean` (`falhas_do_corpus_kernel`); aqui fica, por `native_decide`, a lista
-com os textos de `detalhe`, `redacao` e `causa`.
+Estão em `Direito/Kernel/Teoremas.lean`, provados pelo kernel sobre os dados gerados
+(`falhas_do_corpus`, `dados_lidos`, `rotulos_lidos`, `tamanho` e os exemplos).
 -/
 
 namespace Direito
@@ -67,7 +64,9 @@ theorem tipo_da_falha {b : String → Option Norma} {n alvo : Norma} {r : Remiss
 
 /-- A coluna "causa" não é inventada: numa falha de remissão a dispositivo revogado, vetado ou
 inconstitucional, ela é a origem anotada do próprio dispositivo citado; numa falha de dispositivo
-inexistente, é `causa alvo r.alvo`; e a falha está sempre no dispositivo que faz a remissão. -/
+inexistente, é `causa alvo r.alvo` (a origem do § 1º que substituiu o parágrafo único citado, ou a
+do ancestral mais próximo que existe: uma pista, não a prova de qual norma tirou o alvo); numa
+norma fora do corpus, é vazia; e a falha está sempre no dispositivo que faz a remissão. -/
 theorem causa_da_falha {b : String → Option Norma} {n : Norma} {r : Remissao} {f : Falha}
     (h : verificarRemissaoEm b n r = some f) :
     f.norma = n.id ∧ f.onde = r.dispositivo ∧
@@ -312,27 +311,31 @@ theorem mergeSort_de_foraDeOrdem {n : Norma} {l : List (Rotulo × Dispositivo)}
   exact vizinhos_imp (fun a b h => by simp [h]) (foraDeOrdem_nil h)
 
 /-- **Completude da numeração.** Um grupo de irmãos não tem nenhuma falha (lacuna, repetição,
-fora de ordem, parágrafo único com outros, começo errado) se e só se é só de parágrafos únicos
-(na prática, um), ou não tem parágrafo único, começa no número 1 (`I`, `a`, `1`, `1-A`) e cada
-rótulo segue o anterior no sentido de `segue_iff`. -/
+fora de ordem, parágrafo único repetido ou com outros, começo errado) se e só se é um parágrafo
+único sozinho, ou não tem parágrafo único, começa no `1` sem letra (`I`, `a`, `1`; não `1-A`) e
+cada rótulo segue o anterior no sentido de `segue_iff`. -/
 theorem falhasIrmaos_eq_nil {n : Norma} {l : List (Rotulo × Dispositivo)} :
     falhasIrmaos n l = [] ↔
-      (∀ x ∈ l, x.1.unico = true) ∨
-      ((∀ x ∈ l, x.1.unico = false) ∧ (∀ a ∈ l.head?, a.1.base = 1) ∧
+      (∃ x, l = [x] ∧ x.1.unico = true) ∨
+      ((∀ x ∈ l, x.1.unico = false) ∧ (∀ a ∈ l.head?, a.1.base = 1 ∧ a.1.sufixos = []) ∧
         Vizinhos (fun a b => segue a.1 b.1 = true) l) := by
+  unfold falhasIrmaos falhasOrdenados
+  simp only [List.append_eq_nil_iff, List.map_eq_nil_iff, List.drop_eq_nil_iff]
   by_cases hu : ∀ x ∈ l, x.1.unico = true
-  · have : l.filter (!·.1.unico) = [] := List.filter_eq_nil_iff.mpr (fun x hx => by simp [hu x hx])
-    refine iff_of_true ?_ (Or.inl hu)
-    simp only [falhasIrmaos, this]
-    split
-    · contradiction
-    · simp [foraDeOrdem, lacunas]
-  · rw [iff_false_intro hu, false_or]
-    by_cases hn : ∀ x ∈ l, x.1.unico = false
-    · rw [and_iff_right hn]
-      have hf : l.filter (!·.1.unico) = l := List.filter_eq_self.mpr (fun x hx => by simp [hn x hx])
-      have hd : l.find? (·.1.unico) = none := List.find?_eq_none.mpr (fun x hx => by simp [hn x hx])
-      simp only [falhasIrmaos, hf, hd]
+  · have hf : l.filter (!·.1.unico) = [] := List.filter_eq_nil_iff.mpr (fun x hx => by simp [hu x hx])
+    have hg : l.filter (·.1.unico) = l := List.filter_eq_self.mpr (fun x hx => by simp [hu x hx])
+    simp only [hf, hg]
+    match l, hu with
+    | [], _ => simp [foraDeOrdem, lacunas, Vizinhos]
+    | [x], hu => simp [hu x (by simp), foraDeOrdem, lacunas]
+    | x :: y :: r, hu => simp [hu x (by simp)]
+  · by_cases hn : ∀ x ∈ l, x.1.unico = false
+    · have hf : l.filter (!·.1.unico) = l := List.filter_eq_self.mpr (fun x hx => by simp [hn x hx])
+      have hg : l.filter (·.1.unico) = [] := List.filter_eq_nil_iff.mpr (fun x hx => by simp [hn x hx])
+      have h1 : ¬ ∃ x, l = [x] ∧ x.1.unico = true := by
+        rintro ⟨x, rfl, hx⟩; simp [hn x (by simp)] at hx
+      simp only [hf, hg, List.length_nil, Nat.zero_le, true_and, iff_false_intro h1, false_or,
+        and_iff_right hn]
       constructor
       · intro h
         simp only [List.append_eq_nil_iff] at h
@@ -354,18 +357,52 @@ theorem falhasIrmaos_eq_nil {n : Norma} {l : List (Rotulo × Dispositivo)} :
         match l, h1 with
         | [], _ => rfl
         | (a, d) :: _, h1 => simp_all
-    · rw [iff_false_intro hn, false_and, iff_false]
-      simp only [Classical.not_forall] at hu hn
+    · simp only [Classical.not_forall] at hu hn
       obtain ⟨x, hx, hx'⟩ := hu
       obtain ⟨y, hy, hy'⟩ := hn
-      have hd : (l.find? (·.1.unico)).isSome := List.find?_isSome.mpr ⟨y, hy, by simpa using hy'⟩
       have hf : l.filter (!·.1.unico) ≠ [] := by
         intro h
         have := List.filter_eq_nil_iff.mp h x hx
         simp_all
-      obtain ⟨⟨u, du⟩, hu⟩ := Option.isSome_iff_exists.mp hd
+      have hg : l.filter (·.1.unico) ≠ [] := by
+        intro h
+        have := List.filter_eq_nil_iff.mp h y hy
+        simp_all
+      obtain ⟨u, us, hu⟩ := List.exists_cons_of_ne_nil hg
       obtain ⟨z, zs, hz⟩ := List.exists_cons_of_ne_nil hf
-      simp [falhasIrmaos, hu, hz]
+      have h1 : ¬ ∃ w, l = [w] ∧ w.1.unico = true := by
+        rintro ⟨w, rfl, -⟩
+        simp only [List.mem_singleton] at hx hy
+        subst hx hy; simp_all
+      have h2 : ¬ ∀ w ∈ l, w.1.unico = false := fun h => by simp [h y hy] at hy'
+      rw [iff_false_intro h1, iff_false_intro h2, false_and, or_false, iff_false]
+      simp [hu, hz]
+
+/-- Só parágrafos únicos: o grupo passa se e só se tem no máximo um. -/
+theorem falhasIrmaos_unicos {n : Norma} {l : List (Rotulo × Dispositivo)}
+    (h : ∀ x ∈ l, x.1.unico = true) : falhasIrmaos n l = [] ↔ l.length ≤ 1 := by
+  rw [falhasIrmaos_eq_nil]
+  match l, h with
+  | [], _ => simp [Vizinhos]
+  | [x], h => simp [h x (by simp)]
+  | x :: y :: r, h => simp [h x (by simp)]
+
+/-- Os dois casos que a verificação deixava passar: dois parágrafos únicos no mesmo grupo dão
+`repeticao` no segundo, e um grupo que começa em `1-A` sem o `1` dá lacuna no começo. -/
+theorem falhasIrmaos_unico_repetido (n : Norma) (nv : String) (d d' : Dispositivo) :
+    falhasIrmaos n [(⟨nv, 0, [], true⟩, d), (⟨nv, 0, [], true⟩, d')] =
+      [⟨.repeticao, n.id, d'.endereco, nv ++ ".unico duas vezes", d'.origem, ""⟩] := by
+  simp [falhasIrmaos, falhasOrdenados, foraDeOrdem, lacunas]
+
+theorem falhasIrmaos_comeca_1A (n : Norma) (nv : String) (d : Dispositivo) :
+    falhasIrmaos n [(⟨nv, 1, [1], false⟩, d)] =
+      [⟨.lacuna, n.id, d.endereco, nv ++ " começa em " ++ "[1, 1]", d.origem, ""⟩] := by
+  simp only [falhasIrmaos, falhasOrdenados, List.filter, Bool.not_false,
+    List.drop, List.map_nil, List.mergeSort_singleton, List.nil_append, foraDeOrdem, lacunas,
+    List.append_nil, Rotulo.chave]
+  have : mostrarChave [1, 1] = "[1, 1]" := by decide +kernel
+  simp only [this]
+  rfl
 
 /-- Uma lista de números que começa em `k` e anda de um em um é `k, k+1, …`. -/
 theorem vizinhos_succ_iff : ∀ (ns : List Nat) (k : Nat),
@@ -401,33 +438,28 @@ theorem vizinhos_congr {α : Type _} {R S : α → α → Prop} :
     rw [h a (by simp) b (by simp), vizinhos_congr (l := b :: r) (fun x hx y hy => h x (by simp [hx]) y (by simp [hy]))]
 
 /-- Números sem letra acrescida (artigos, parágrafos, incisos, itens): o grupo não tem falha se e
-só se os números são exatamente 1, 2, …, n, nesta ordem. -/
+só se é um parágrafo único sozinho, ou não tem parágrafo único e os números são exatamente
+1, 2, …, n, nesta ordem. -/
 theorem falhasIrmaos_simples {n : Norma} {l : List (Rotulo × Dispositivo)}
-    (h : ∀ x ∈ l, x.1.nivel ≠ "ali" ∧ x.1.sufixos = [] ∧ x.1.unico = false) :
-    falhasIrmaos n l = [] ↔ l.map (·.1.base) = List.range' 1 l.length := by
-  rw [falhasIrmaos_eq_nil, ← List.length_map (f := (·.1.base)), ← vizinhos_succ_iff, vizinhos_map]
+    (h : ∀ x ∈ l, x.1.nivel ≠ "ali" ∧ x.1.sufixos = []) :
+    falhasIrmaos n l = [] ↔
+      (∃ x, l = [x] ∧ x.1.unico = true) ∨
+      ((∀ x ∈ l, x.1.unico = false) ∧ l.map (·.1.base) = List.range' 1 l.length) := by
+  rw [falhasIrmaos_eq_nil]
   have hseg : ∀ a ∈ l, ∀ b ∈ l, (segue a.1 b.1 = true ↔ b.1.base = a.1.base + 1) := by
     intro a ha b hb
-    obtain ⟨hna, hsa, -⟩ := h a ha
-    obtain ⟨-, hsb, -⟩ := h b hb
+    obtain ⟨hna, hsa⟩ := h a ha
+    obtain ⟨-, hsb⟩ := h b hb
     simp [segue, hsa, hsb, passo, hna]
   rw [vizinhos_congr hseg]
-  constructor
-  · rintro (hu | ⟨-, h1, h2⟩)
-    · cases l with
-      | nil => simp [Vizinhos]
-      | cons x xs =>
-        have := (h x (by simp)).2.2
-        rw [hu x (by simp)] at this; cases this
-    · refine ⟨h2, ?_⟩
-      cases l with
-      | nil => simp
-      | cons x xs => simpa using h1 x (by simp)
-  · rintro ⟨h2, h1⟩
-    refine .inr ⟨fun x hx => (h x hx).2.2, ?_, h2⟩
+  have hv : ((∀ a ∈ l.head?, a.1.base = 1 ∧ a.1.sufixos = []) ∧
+      Vizinhos (fun a b => b.1.base = a.1.base + 1) l) ↔
+      l.map (·.1.base) = List.range' 1 l.length := by
+    rw [← List.length_map (f := (·.1.base)), ← vizinhos_succ_iff, vizinhos_map]
     cases l with
-    | nil => simp
-    | cons x xs => simpa using h1
+    | nil => simp [Vizinhos]
+    | cons x xs => simp [(h x (by simp)).2, and_comm]
+  rw [hv]
 
 theorem sufixo_iff {s t : List Nat} {i : Nat} {P : Nat → Prop} (hi : i < t.length) :
     (s.length = i + 1 ∧ s.take i = t.take i ∧ P (s.getD i 0)) ↔
@@ -472,85 +504,43 @@ theorem segue_iff {a b : Rotulo} :
     · exact .inl ⟨hb, .inr ⟨i, hi, (this i hi).mpr h⟩⟩
     · exact .inr h
 
-/-- Alíneas sem letra acrescida: sem falha se e só se começam em `a` e cada uma é a letra seguinte
-da anterior, pulando no máximo k, w ou y. -/
+/-- Alíneas sem letra acrescida: sem falha se e só se são um parágrafo único sozinho, ou não têm
+parágrafo único, começam em `a` e cada uma é a letra seguinte da anterior, pulando no máximo k, w
+ou y. -/
 theorem falhasIrmaos_alineas {n : Norma} {l : List (Rotulo × Dispositivo)}
-    (h : ∀ x ∈ l, x.1.nivel = "ali" ∧ x.1.sufixos = [] ∧ x.1.unico = false) :
+    (h : ∀ x ∈ l, x.1.nivel = "ali" ∧ x.1.sufixos = []) :
     falhasIrmaos n l = [] ↔
-      (∀ a ∈ (l.map (·.1.base)).head?, a = 1) ∧
-      Vizinhos (fun x y => y = x + 1 ∨ (y = x + 2 ∧ (x = 10 ∨ x = 22 ∨ x = 24))) (l.map (·.1.base)) := by
+      (∃ x, l = [x] ∧ x.1.unico = true) ∨
+      ((∀ x ∈ l, x.1.unico = false) ∧ (∀ a ∈ (l.map (·.1.base)).head?, a = 1) ∧
+        Vizinhos (fun x y => y = x + 1 ∨ (y = x + 2 ∧ (x = 10 ∨ x = 22 ∨ x = 24)))
+          (l.map (·.1.base))) := by
   rw [falhasIrmaos_eq_nil, vizinhos_map]
   have hseg : ∀ a ∈ l, ∀ b ∈ l, (segue a.1 b.1 = true ↔
       (b.1.base = a.1.base + 1 ∨ (b.1.base = a.1.base + 2 ∧
         (a.1.base = 10 ∨ a.1.base = 22 ∨ a.1.base = 24)))) := by
     intro a ha b hb
-    obtain ⟨hna, hsa, -⟩ := h a ha
-    obtain ⟨-, hsb, -⟩ := h b hb
+    obtain ⟨hna, hsa⟩ := h a ha
+    obtain ⟨-, hsb⟩ := h b hb
     simp [segue, hsa, hsb, passo, hna, letraSegue, or_assoc]
   rw [vizinhos_congr hseg]
-  constructor
-  · rintro (hu | ⟨-, h1, h2⟩)
-    · cases l with
-      | nil => simp [Vizinhos]
-      | cons x xs =>
-        have := (h x (by simp)).2.2
-        rw [hu x (by simp)] at this; cases this
-    · refine ⟨?_, h2⟩
-      cases l with
-      | nil => simp
-      | cons x xs => simpa using h1 x (by simp)
-  · rintro ⟨h1, h2⟩
-    refine .inr ⟨fun x hx => (h x hx).2.2, ?_, h2⟩
+  have hh : (∀ a ∈ l.head?, a.1.base = 1 ∧ a.1.sufixos = []) ↔
+      (∀ a ∈ (l.map (·.1.base)).head?, a = 1) := by
     cases l with
     | nil => simp
-    | cons x xs => simpa using h1
+    | cons x xs => simp [(h x (by simp)).2]
+  rw [hh]
 
 theorem falhasNumeracao_eq_nil {n : Norma} :
     falhasNumeracao n = [] ↔ ∀ g ∈ grupos n, falhasIrmaos n g = [] := by
   simp [falhasNumeracao, List.flatMap_eq_nil_iff]
 
-/-! ### O corpus -/
+/-! ### As decisões do STF -/
 
-/-- Todas as linhas dos arquivos de dados foram lidas. -/
-theorem dados_lidos : corpus.all (·.invalidas.isEmpty) := by native_decide
-
-/-- Todo endereço tem um rótulo legível, então entra na verificação de numeração. -/
-theorem rotulos_lidos : corpus.all (fun n => (rotulosInvalidos n).isEmpty) := by native_decide
-
-/-- O tamanho do corpus. -/
-theorem tamanho :
-    (corpus.map (·.dispositivos.length)).sum = 23867 ∧
-    (corpus.map (·.remissoes.length)).sum = 2180 := by native_decide
-
-/-- A verificação do corpus dá exatamente as falhas de `Resultados.lean`. Uma nova versão de
-uma norma que crie ou corrija uma falha quebra este teorema, e a lista tem de ser revista. -/
-theorem falhas_do_corpus : falhas corpus = falhasConhecidas := by native_decide
-
-/-! ### Exemplos -/
-
-/-- CF, art. 29, XIV cita "art. 28, parágrafo único"; o art. 28 tem §§ 1º e 2º e nenhum
-parágrafo único (EC nº 19/1998). -/
-theorem cf_art29_XIV :
-    CF.buscar "art.28/par.unico" = none ∧ (CF.buscar "art.28/par.1").isSome ∧
-    (CF.remissoes.any fun r => r.dispositivo == "art.29/inc.XIV" && r.alvo == "art.28/par.unico") := by
-  native_decide
-
-/-- ECA, art. 190-A, § 1º cita "o inciso II do § 1º deste artigo": o § 1º não tem incisos; o
-prazo está no inciso II do caput. -/
-theorem eca_art190A :
-    ((ECA.dispositivos.map (·.endereco)).filter (·.startsWith "art.190-A/par.1/")).isEmpty ∧
-    (ECA.buscar "art.190-A/inc.II").isSome := by
-  native_decide
-
-/-- A Constituição de SP, art. 69, II, d, cita o parágrafo único do art. 169 da Constituição
-Federal, que hoje tem §§ 1º a 7º. -/
-theorem cesp_art69 :
-    (CESP.remissoes.any fun r => r.norma == "CF" && r.alvo == "art.169/par.unico") ∧
-    CF.buscar "art.169/par.unico" = none ∧ (CF.buscar "art.169/par.7").isSome := by
-  native_decide
-
-/-- Toda remissão que passa na norma em vigor passa no texto. Dito ao contrário: o texto nunca tem
-uma falha de remissão que a norma não tenha; a norma só acrescenta falhas. -/
+/-- Toda remissão que passa contra as normas citadas em vigor passa contra o texto delas. Dito ao
+contrário: a mesma remissão que falha no texto falha na norma; a norma só acrescenta falhas.
+Vale para cada remissão, com as decisões aplicadas às normas citadas. Não vale para a lista do
+relatório, se a norma que cita também receber as decisões: um dispositivo anulado deixa de
+responder pelas suas remissões (`citaVigente`), e as falhas dele saem da lista. -/
 theorem passa_na_norma_passa_no_texto {b : String → Option Norma} {ds : List Decisao}
     {n : Norma} {r : Remissao} :
     verificarRemissaoEm (fun i => (b i).map (aplicar ds)) n r = none →
@@ -583,12 +573,33 @@ theorem passa_com_mais_passa_com_menos {b : String → Option Norma} {ds ds' : L
   rw [List.mem_filter] at hx
   exact h3.2 (List.any_eq_true.mpr ⟨x, List.mem_filter.mpr ⟨h x hx.1, hx.2⟩, hxa⟩)
 
-/-- Só o conjunto das decisões importa para o resultado da verificação de cada remissão. -/
+/-- Só o conjunto das decisões importa para que cada remissão passe ou falhe. -/
 theorem passa_congr {b : String → Option Norma} {ds ds' : List Decisao}
     (h : ∀ x, x ∈ ds ↔ x ∈ ds') {n : Norma} {r : Remissao} :
     verificarRemissaoEm (fun i => (b i).map (aplicar ds)) n r = none ↔
       verificarRemissaoEm (fun i => (b i).map (aplicar ds')) n r = none :=
   ⟨passa_com_mais_passa_com_menos (fun x hx => (h x).mpr hx),
    passa_com_mais_passa_com_menos (fun x hx => (h x).mp hx)⟩
+
+/-- Só o conjunto das decisões importa também para o tipo da falha de cada remissão. A causa
+não: na norma, a origem anotada é o processo da primeira decisão que alcança o dispositivo. -/
+theorem tipo_congr {b : String → Option Norma} {ds ds' : List Decisao}
+    (h : ∀ x, x ∈ ds ↔ x ∈ ds') {n : Norma} {r : Remissao} :
+    (verificarRemissaoEm (fun i => (b i).map (aplicar ds)) n r).map (·.tipo) =
+      (verificarRemissaoEm (fun i => (b i).map (aplicar ds')) n r).map (·.tipo) := by
+  cases hb : b r.norma with
+  | none => simp [verificarRemissaoEm, hb]
+  | some alvo =>
+    cases hd : alvo.buscar r.alvo with
+    | none => simp [verificarRemissaoEm, hb, buscar_aplicar, hd]
+    | some d =>
+      rw [tipo_da_falha (alvo := aplicar ds alvo) (d := marcar (ds.filter (·.norma == alvo.id)) d)
+          (by simp [hb]) (by simp [buscar_aplicar, hd]),
+        tipo_da_falha (alvo := aplicar ds' alvo) (d := marcar (ds'.filter (·.norma == alvo.id)) d)
+          (by simp [hb]) (by simp [buscar_aplicar, hd])]
+      have : ∀ f : Decisao → Bool,
+          (ds.filter (·.norma == alvo.id)).any f = (ds'.filter (·.norma == alvo.id)).any f := by
+        intro f; rw [Bool.eq_iff_iff]; simp [List.any_eq_true, h]
+      simp only [marcar_situacao, situacaoNova, this]
 
 end Direito

@@ -3,7 +3,7 @@
 
   python3 -I direito/scripts/gerar_lean.py nucleo            # lean/Direito/Kernel/Nucleo/ (no Git)
   python3 -I direito/scripts/gerar_lean.py todas             # lean/dados/kernel/ (fora do Git)
-  python3 -I direito/scripts/gerar_lean.py todas --conferir  # teoremas dos lotes = resultados/todas.tsv
+  python3 -I direito/scripts/gerar_lean.py todas --conferir  # conferir-todas; teoremas = resultados/todas.tsv
 
 O kernel não reduz `String.splitOn`, `String.toNat?` nem `List.mergeSort`, e compara textos devagar.
 Por isso este script faz o que eles fariam: dá a cada endereço de cada norma um número (em ordem
@@ -13,7 +13,8 @@ uma previsão: se estiverem erradas, `lake build` falha.
 
 Confiança: a transcrição TSV → Lean. No núcleo, `lake exe conferir` lê os TSV com `Norma.ler` e confere,
 em tempo de execução, que os números e textos gerados dão as mesmas normas (`corpusDe C T = corpus`)
-e que os fatos de `transcrito` valem. Em todas as leis, só o resultado é conferido (`--conferir`).
+e que os fatos de `transcrito` valem. Em todas as leis, `lake exe conferir-todas` (chamado por
+`--conferir`) confere `conferirLote` em cada lote: as leis que `todas` lê são as dos números.
 """
 
 import argparse
@@ -22,6 +23,7 @@ import hashlib
 import pathlib
 import re
 import shutil
+import subprocess
 import sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -122,6 +124,17 @@ def pai(e):
     return "/".join(e.split("/")[:-1])
 
 
+def consultas(e):
+    """Os endereços que `causaEm` pode consultar para achar a causa de `e`, como `consultas`."""
+    r, n, x = [e, pai(e) + "/par.1"], len(e.split("/")), pai(e)
+    while n > 0:
+        r.append(x)
+        if x == "":
+            break
+        n, x = n - 1, pai(x)
+    return r
+
+
 NOME_NIVEL = {v: k for k, v in NIVEIS.items()}
 
 
@@ -146,22 +159,33 @@ def chave(r):
     return (r[1],) + tuple(r[2])
 
 
+def mostrar_chave(c):
+    return "[" + ", ".join(map(str, c)) + "]"
+
+
 def falhas_irmaos(irmaos):
-    """irmaos: [(rot, e)] em ordem de texto. Devolve [(tipo, e)]."""
+    """irmaos: [(rot, e, origem)] em ordem de texto. Devolve [(tipo, e, origem, detalhe)]."""
+    def nv(x):
+        return NOME_NIVEL[x[0][0]]
     numerados = [x for x in irmaos if not x[0][3]]
     crescentes = sorted(numerados, key=lambda x: chave(x[0]))
-    fora = [("foraDeOrdem", b[1]) for a, b in zip(numerados, numerados[1:]) if chave(b[0]) < chave(a[0])]
+    fora = [("foraDeOrdem", b[1], b[2], f"{nv(a)} {mostrar_chave(chave(a[0]))} antes de {mostrar_chave(chave(b[0]))}")
+            for a, b in zip(numerados, numerados[1:]) if chave(b[0]) < chave(a[0])]
     lac = []
     for a, b in zip(crescentes, crescentes[1:]):
         if chave(a[0]) == chave(b[0]):
-            lac.append(("repeticao", b[1]))
+            lac.append(("repeticao", b[1], b[2], f"{nv(a)} {mostrar_chave(chave(b[0]))} duas vezes"))
         elif not segue(a[0], b[0]):
-            lac.append(("lacuna", b[1]))
-    unico = next((x for x in irmaos if x[0][3]), None)
-    if unico is not None and numerados:
-        return [("unicoComOutros", unico[1])] + fora + lac
-    inicio = [("lacuna", crescentes[0][1])] if crescentes and crescentes[0][0][1] != 1 else []
-    return inicio + fora + lac
+            lac.append(("lacuna", b[1], b[2], f"{nv(a)} {mostrar_chave(chave(a[0]))} → {mostrar_chave(chave(b[0]))}"))
+    unicos = [x for x in irmaos if x[0][3]]
+    repetidos = [("repeticao", x[1], x[2], nv(x) + ".unico duas vezes") for x in unicos[1:]]
+    if unicos and numerados:
+        return repetidos + [("unicoComOutros", unicos[0][1], unicos[0][2], "parágrafo único e parágrafos numerados")] + fora + lac
+    inicio = []
+    if crescentes and chave(crescentes[0][0]) != (1,):
+        c = crescentes[0]
+        inicio = [("lacuna", c[1], c[2], f"{nv(c)} começa em {mostrar_chave(chave(c[0]))}")]
+    return repetidos + inicio + fora + lac
 
 
 # --- Lean -----------------------------------------------------------------------------------------
@@ -262,6 +286,7 @@ def nucleo():
             raise SystemExit(f"{i}: linhas inválidas: {inv[:3]}")
         leis[i] = (ds, rs)
     ends = {i: set() for i in ids}
+    existe = {i: {d[0] for d in leis[i][0]} for i in ids}
     for i in ids:
         ds, rs = leis[i]
         ends[i].update(d[0] for d in ds)
@@ -270,11 +295,14 @@ def nucleo():
             if r[1] not in idx:
                 raise SystemExit(f"{i}: remissão a norma fora do núcleo: {r}")
             ends[r[1]].add(r[2])
+            if r[2] not in existe[r[1]]:
+                # As consultas de `causaEm` entram na tabela, para as pistas.
+                ends[r[1]].update(consultas(r[2]))
     tab = {i: sorted(ends[i]) for i in ids}
     num = {i: {e: k for k, e in enumerate(tab[i])} for i in ids}
 
     shutil.rmtree(NUCLEO, ignore_errors=True)
-    total_rem, total_num, todas_falhas, todas_rem = 0, 0, [], []
+    total_rem, total_num, todas_rem = 0, 0, []
     textos = ["import Direito.Kernel.Basico", "", CAB, "namespace Direito.Kernel.Nucleo", ""]
     for i in ids:
         ds, rs = leis[i]
@@ -306,7 +334,11 @@ def nucleo():
             nv, b, sf, u = rots[e]
             itens.append(f"⟨{num[i][e]}, .{st}, {ln}, {o_idx[o]}, {g(e)}, ⟨{nv}, {b}, [{', '.join(map(str, sf))}], {str(u).lower()}⟩⟩")
         ld, nd = blocos(f"{i}_d", "List Disp", itens)
-        lr, nr = blocos(f"{i}_r", "List Rem", [f"⟨{num[i][a]}, {idx[n]}, {num[n][b]}, {t_idx[t]}⟩" for a, n, b, t in rs])
+        def pistas(n, b):
+            return "[]" if b in existe[n] else "[" + ", ".join(str(num[n][q]) for q in consultas(b)) + "]"
+
+        lr, nr = blocos(f"{i}_r", "List Rem",
+                        [f"⟨{num[i][a]}, {idx[n]}, {num[n][b]}, {t_idx[t]}, {pistas(n, b)}⟩" for a, n, b, t in rs])
         corpo = ["import Direito.Kernel.Basico", "", CAB.rstrip(),
                  f"/-! `dados/{i}.tsv`, SHA-256 `{sha[i]}`: {len(ds)} dispositivos, {len(rs)} remissões. -/", "",
                  "set_option maxRecDepth 8192", "", "namespace Direito.Kernel.Nucleo", ""]
@@ -333,24 +365,24 @@ def nucleo():
             td = prim[n].get(b)
             tipo = "inexistente" if td is None else (None if td[1] == "vigente" else td[1])
             if tipo:
-                frem.append((tipo, a, n, b))
+                frem.append((tipo, a, n, b, t_idx[t]))
         grupos = collections.defaultdict(list)
-        for e, *_ in ds:
-            grupos[g(e)].append((rots[e], e))
+        for e, _, _, o in ds:
+            grupos[g(e)].append((rots[e], e, o_idx[o]))
         fnum = [f for k in sorted(grupos) for f in falhas_irmaos(grupos[k])]
         total_rem += len(frem)
         total_num += len(fnum)
-        todas_falhas += [(t, i, a) for t, a, n, b in frem] + [(t, i, e) for t, e in fnum]
-        todas_rem += [(t, i, a, n, b) for t, a, n, b in frem]
+        todas_rem += [(t, i, a, n, b) for t, a, n, b, _ in frem]
         corpo = ["import Direito.Kernel.Nucleo.Leis", "", CAB, "set_option maxRecDepth 8192", "",
                  "namespace Direito.Kernel.Nucleo", "",
                  f"/-- As remissões do texto vigente de `{i}` que falham (dispositivo → norma e endereço citados). -/",
                  f"theorem rem_{i} : falhasRemK C lei_{i} = " + lista_comentada(
-                     [(f"⟨.{t}, {num[i][a]}, {idx[n]}, {num[n][b]}⟩", f"{a} → {n} {b}") for t, a, n, b in frem])
+                     [(f"⟨.{t}, {num[i][a]}, {idx[n]}, {num[n][b]}, {tr}, {pistas(n, b)}⟩", f"{a} → {n} {b}")
+                      for t, a, n, b, tr in frem])
                  + " := by decide +kernel", "",
                  f"/-- As falhas de numeração de `{i}`. -/",
                  f"theorem num_{i} : falhasNumK lei_{i} = " + lista_comentada(
-                     [(f"(.{t}, {num[i][e]})", f"{e} ({NOME_TIPO[t]})") for t, e in fnum])
+                     [(f"⟨.{t}, {num[i][e]}, {o}, {s(dt)}⟩", f"{e} ({NOME_TIPO[t]})") for t, e, o, dt in fnum])
                  + " := by decide +kernel", "", "end Direito.Kernel.Nucleo", ""]
         escrever(NUCLEO / "Falhas" / f"{i}.lean", "\n".join(corpo))
 
@@ -367,19 +399,24 @@ def nucleo():
     escrever(NUCLEO / "Leis.lean", "\n".join(leis_lean))
 
     simps = ", ".join(f"rem_{i}, num_{i}" for i in ids)
-    principal = ["import Direito.Kernel.Ponte", "import Direito.Kernel.Nucleo.Textos"] + \
+    principal = ["import Direito.Kernel.Ponte", "import Direito.Kernel.Nucleo.Textos", "import Direito.Resultados"] + \
         [f"import Direito.Kernel.Nucleo.Falhas.{i}" for i in ids] + ["", CAB, "namespace Direito.Kernel.Nucleo", "",
         "theorem zip_CT : C.zip T = [" + ", ".join(f"(lei_{i}, txt_{i})" for i in ids) + "] := rfl", "",
-        "/-- As falhas do núcleo, com o texto de volta: (tipo, norma, dispositivo). -/",
+        "/-- Os números dos dados caem dentro das tabelas, e os identificadores são distintos. -/",
+        "theorem indices_CT : indices C T = true := by decide +kernel", "",
+        "/-- As pistas de cada remissão a endereço inexistente são as consultas de `causaEm`. -/",
+        "theorem pistas_CT : pistasOk C T = true := by decide +kernel", "",
+        "/-- As falhas do núcleo, inteiras (tipo, norma, dispositivo, detalhe, redação e causa), com o\n"
+        "texto de volta: exatamente `falhasConhecidas` (`Resultados.lean`). -/",
         "theorem falhas_nucleo : (C.zip T).flatMap (fun p =>",
-        "    (falhasRemK C p.1).map (fun f => (f.tipo, p.2.id, p.2.E f.onde)) ++",
-        "    (falhasNumK p.1).map (fun x => (x.1, p.2.id, p.2.E x.2))) = " +
-        lista_comentada([(f"(.{t}, {s(n)}, {s(o)})", NOME_TIPO[t]) for t, n, o in todas_falhas]) + " := by",
+        "    (falhasRemK C p.1).map (FalhaR.dec C T p.1 p.2) ++ (falhasNumK p.1).map (FalhaN.dec p.2)) =",
+        "    falhasConhecidas := by",
         "  rw [zip_CT]", f"  simp only [List.flatMap_cons, List.flatMap_nil, List.append_nil, {simps}]",
         "  decide +kernel", "",
         "/-- As remissões que falham, com o texto de volta: (tipo, norma, dispositivo, norma citada, endereço citado). -/",
-        "theorem remissoes_nucleo : (C.zip T).flatMap (fun p => (falhasRemK C p.1).map (decR T p.2)) = " +
-        lista_comentada([(f"(.{t}, {s(i)}, {s(a)}, {s(n)}, {s(b)})", NOME_TIPO[t]) for t, i, a, n, b in todas_rem]) + " := by",
+        "def remissoesNucleo : List (Tipo × String × String × String × String) := " +
+        lista_comentada([(f"(.{t}, {s(i)}, {s(a)}, {s(n)}, {s(b)})", NOME_TIPO[t]) for t, i, a, n, b in todas_rem]), "",
+        "theorem remissoes_nucleo : (C.zip T).flatMap (fun p => (falhasRemK C p.1).map (decR T p.2)) = remissoesNucleo := by",
         "  rw [zip_CT]", "  simp only [List.flatMap_cons, List.flatMap_nil, List.append_nil, "
         + ", ".join(f"rem_{i}" for i in ids) + "]",
         "  decide +kernel", "", "end Direito.Kernel.Nucleo", ""]
@@ -436,8 +473,8 @@ def todas(conferir):
         shutil.rmtree(KTODAS, ignore_errors=True)
     modulos = []
     for nl, lote in enumerate(lotes):
-        # Dados: as leis do lote.
-        corpo = ["import Direito.Kernel.Todas", "", CAB, "set_option maxRecDepth 8192", "", "namespace KTodas", "", "open Direito.Kernel", ""]
+        # Dados: as leis do lote, em números (`l<k>`), e a tabela dos endereços de cada uma (`t<k>`).
+        corpo = ["import Direito.Kernel.Todas", "", CAB, "set_option maxRecDepth 8192", "", "namespace KTodas", "", "open Direito Direito.Kernel", ""]
         for i in lote:
             ds, rs, vig, comp = leis[i]
             k = gid[i]
@@ -447,13 +484,15 @@ def todas(conferir):
                 m = mascara(ds, num[i])
             else:
                 nd, m = [], "⟨0, 0, 0, 0, 0⟩"
+            le, ne = blocos(f"t{k}_e", "List String", [s(e) for e in sorted(num[i], key=num[i].get)])
+            corpo += le
             corpo += [f"/-- `{i}` -/",
-                      f"def l{k} : LeiT := ⟨[{', '.join(nd)}], {m}, {str(vig).lower()}, {str(comp and bool(ds)).lower()}⟩",
-                      f"theorem l{k}_m : l{k}.m = maskC l{k}.disp := by decide +kernel", ""]
+                      f"def l{k} : LeiT := ⟨[{', '.join(nd)}], {m}, by decide +kernel, {str(vig).lower()}, {str(comp).lower()}⟩",
+                      f"def t{k} : Textos := ⟨{s(i)}, {concat(ne)}, [], [], []⟩", ""]
         corpo += ["end KTodas", ""]
         if not conferir:
             escrever(KTODAS / "KTodas" / "Dados" / f"D{nl:03}.lean", "\n".join(corpo))
-        # Lote: as remissões das leis vigentes do lote, as leis citadas e o teorema.
+        # Lote: as remissões das leis vigentes do lote, as leis citadas e os teoremas.
         proprias = [i for i in lote if leis[i][2]]
         citadas = sorted({r[1] for i in proprias for r in leis[i][1] if r[1] in leis}, key=lambda x: gid[x])
         a_idx = {c: k for k, c in enumerate(citadas)}
@@ -482,29 +521,45 @@ def todas(conferir):
         previstas += [(NOME_TIPO[t], proprias[pos], a, n, b) for pos, t, a, n, b in falhas]
         dados = sorted({gid[x] // LOTE for x in citadas} | {nl})
         cab = [f"import KTodas.Dados.D{d:03}" for d in dados] + ["", CAB, "set_option maxRecDepth 8192", "",
-               "namespace KTodas", "", "open Direito.Kernel", ""]
+               "namespace KTodas", "", "open Direito Direito.Kernel", ""]
+        x = f"{nl:03}"
         corpo = cab + corpo + [
-            f"def A{nl:03} : List LeiT := [{', '.join(f'l{gid[c]}' for c in citadas)}]",
+            f"def A{x} : List LeiT := [{', '.join(f'l{gid[c]}' for c in citadas)}]",
+            f"def TA{x} : List Textos := [{', '.join(f't{gid[c]}' for c in citadas)}]",
             f"/-- As {len(proprias)} leis vigentes do lote, com as suas remissões. -/",
-            f"def S{nl:03} : List (LeiT × List RemT) := [{', '.join(S)}]", "",
-            f"/-- As falhas de remissão de `{lote[0]}` a `{lote[-1]}`. -/",
-            f"theorem falhas_{nl:03} : falhasLote A{nl:03} 0 S{nl:03} = " + lista_comentada(
+            f"def S{x} : List (LeiT × List RemT) := [{', '.join(S)}]",
+            f"def TS{x} : List Textos := [{', '.join(f't{gid[i]}' for i in proprias)}]",
+            f"def X{x} : LoteT := ⟨A{x}, TA{x}, S{x}, TS{x}⟩", "",
+            f"/-- As falhas de remissão de `{lote[0]}` a `{lote[-1]}`, em números. -/",
+            f"def F{x} : List FalhaT := " + lista_comentada(
                 [(f"⟨{pos}, .{t}, {num[proprias[pos]][a]}, {a_idx[n]}, {'none' if b == '' else f'some {num[n][b]}'}⟩",
-                  f"{proprias[pos]} {a} → {n} {b}") for pos, t, a, n, b in falhas])
-            + " := by decide +kernel", "", "end KTodas", ""]
+                  f"{proprias[pos]} {a} → {n} {b}") for pos, t, a, n, b in falhas]), "",
+            f"theorem falhas_{x} : falhasLote A{x} 0 S{x} = F{x} := by decide +kernel", "",
+            f"/-- As falhas de remissão que `verificarRemissaoTodas` dá nas leis vigentes de `{lote[0]}` a",
+            f"`{lote[-1]}`, se as leis que `b` dá são as dos números (`conferirLote`, que `lake exe",
+            "conferir-todas` confere). -/",
+            f"theorem todas_{x} {{b : String → Option LeiFederal}} (h : conferirLote b X{x} = true) :",
+            f"    falhasTodasLote b TS{x} = F{x}.map (FalhaT.dec TA{x} TS{x}) :=",
+            f"  (lote_ponte h).trans (congrArg _ falhas_{x})", "", "end KTodas", ""]
         if not conferir:
-            escrever(KTODAS / "KTodas" / "Lote" / f"S{nl:03}.lean", "\n".join(corpo))
-        modulos.append(f"KTodas.Lote.S{nl:03}")
+            escrever(KTODAS / "KTodas" / "Lote" / f"S{x}.lean", "\n".join(corpo))
+        modulos.append(f"KTodas.Lote.S{x}")
     if not conferir:
-        escrever(KTODAS / "KTodas.lean", "\n".join(f"import {m}" for m in modulos) + "\n")
+        escrever(KTODAS / "KTodas.lean", "\n".join(f"import {m}" for m in modulos) + "\n\n" + CAB +
+                 "\nnamespace KTodas\n\nopen Direito.Kernel\n\n/-- Os lotes, para `lake exe conferir-todas`. -/\n"
+                 f"def lotes : List LoteT := [{', '.join(f'X{nl:03}' for nl in range(len(lotes)))}]\n\nend KTodas\n")
         print(f"todas: {len(ids)} leis, {len(lotes)} lotes, {len(previstas)} falhas previstas", file=sys.stderr)
         return
     conferir_todas(leis, ids, gid, num, lotes)
 
 
 def conferir_todas(leis, ids, gid, num, lotes):
-    """Lê as listas dos teoremas gerados (o que o kernel aceitou), volta ao texto e compara com as
-    linhas de remissão de resultados/todas.tsv."""
+    """Confere a hipótese dos teoremas dos lotes (`lake exe conferir-todas`: `conferirLote` em cada lote,
+    sobre as leis que `todas` lê) e depois lê as listas dos teoremas gerados (o que o kernel aceitou),
+    volta ao texto e compara com as linhas de remissão de resultados/todas.tsv."""
+    for cmd in (["lake", "build", "conferir-todas"], ["./.lake/build/bin/conferir-todas"]):
+        if subprocess.run(cmd, cwd=LEAN).returncode != 0:
+            sys.exit(1)
     tipos = {"lei-revogada", "revogado", "inexistente", "vetado", "inconstitucional"}
     ref = collections.Counter()
     for linha in (RAIZ / "resultados" / "todas.tsv").read_text(encoding="utf-8").split("\n")[1:]:
@@ -518,7 +573,7 @@ def conferir_todas(leis, ids, gid, num, lotes):
         texto = (KTODAS / "KTodas" / "Lote" / f"S{nl:03}.lean").read_text(encoding="utf-8")
         proprias = [i for i in lote if leis[i][2]]
         citadas = sorted({r[1] for i in proprias for r in leis[i][1] if r[1] in leis}, key=lambda x: gid[x])
-        rhs = texto.split(f"theorem falhas_{nl:03} : falhasLote A{nl:03} 0 S{nl:03} = ")[1].split(":= by decide")[0]
+        rhs = texto.split(f"def F{nl:03} : List FalhaT := ")[1].split(f"theorem falhas_{nl:03}")[0]
         for pos, t, onde, n, alvo in ent.findall(rhs):
             i, c = proprias[int(pos)], citadas[int(n)]
             b = "" if alvo == "none" else inv[c][int(alvo.split()[1])]
@@ -538,7 +593,7 @@ def conferir_todas(leis, ids, gid, num, lotes):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("alvo", choices=["nucleo", "todas"])
-    ap.add_argument("--conferir", action="store_true", help="todas: compara os teoremas com resultados/todas.tsv")
+    ap.add_argument("--conferir", action="store_true", help="todas: confere a hipótese dos lotes e compara os teoremas com resultados/todas.tsv")
     a = ap.parse_args()
     if a.alvo == "nucleo":
         nucleo()

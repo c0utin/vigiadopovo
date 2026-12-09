@@ -17,8 +17,10 @@ números: cada endereço de uma norma ganha um número (por norma, em ordem de t
   com combustível que faz as mesmas divisões de `List.mergeSort` (e é igual a ele:
   `Ordenacao.msort_eq`).
 
-`Ponte.lean` prova que, sobre os dados gerados, estas funções dão o mesmo que `verificarRemissao`,
-`falhasRemissoes` e `falhasNumeracao` sobre a mesma `Norma`.
+`Ponte.lean` prova que, sobre os dados gerados, estas funções dão as mesmas falhas que
+`verificarRemissao`, `falhasRemissoes` e `falhasNumeracao` sobre a mesma `Norma`, em tipo, norma e
+dispositivo (e, nas remissões, norma e endereço citados); os textos `detalhe`, `redacao` e `causa`
+ficam de fora.
 -/
 
 namespace Direito.Kernel
@@ -52,12 +54,14 @@ structure Disp where
   deriving DecidableEq, Repr
 
 /-- Uma remissão: dispositivo que cita, norma citada (índice no corpus), endereço citado (na
-numeração da norma citada) e trecho (índice em `Textos.trechos`). -/
+numeração da norma citada), trecho (índice em `Textos.trechos`) e pistas: quando o endereço citado
+não existe, os números dos endereços que `causaEm` consulta (`consultas`), na ordem; senão, `[]`. -/
 structure Rem where
   site : Nat
   norma : Nat
   alvo : Nat
   trecho : Nat
+  pistas : List Nat
   deriving DecidableEq, Repr, Inhabited
 
 /-! ## Máscaras -/
@@ -69,7 +73,6 @@ class TemSituacao (α : Type) where
 
 instance : TemSituacao Disp := ⟨Disp.e, Disp.s⟩
 
-@[simp] theorem TemSituacao.e_disp (d : Disp) : TemSituacao.e d = d.e := rfl
 @[simp] theorem TemSituacao.s_disp (d : Disp) : TemSituacao.s d = d.s := rfl
 
 /-- Bit `e` de `vista`: há dispositivo com endereço `e`. Os outros: a situação do primeiro. -/
@@ -132,23 +135,26 @@ structure Textos where
 
 /-! ## Remissões -/
 
-/-- Uma falha de remissão em números: tipo, dispositivo que cita, norma e endereço citados. -/
+/-- Uma falha de remissão em números: tipo, dispositivo que cita, norma e endereço citados, trecho
+e pistas da remissão. -/
 structure FalhaR where
   tipo : Tipo
   onde : Nat
   norma : Nat
   alvo : Nat
+  trecho : Nat
+  pistas : List Nat
   deriving DecidableEq, Repr
 
 /-- `verificarRemissaoEm` em números, já com o filtro `citaVigente`. -/
 def verificarK (C : List Lei) (own : M) (r : Rem) : Option FalhaR :=
   if own.sit r.site != some .vigente then none else
   match C[r.norma]? with
-  | none => some ⟨.normaForaDoCorpus, r.site, r.norma, r.alvo⟩
+  | none => some ⟨.normaForaDoCorpus, r.site, r.norma, r.alvo, r.trecho, r.pistas⟩
   | some T =>
     match T.m.sit r.alvo with
-    | none => some ⟨.inexistente, r.site, r.norma, r.alvo⟩
-    | some s => (situacaoParaTipo s).map fun t => ⟨t, r.site, r.norma, r.alvo⟩
+    | none => some ⟨.inexistente, r.site, r.norma, r.alvo, r.trecho, r.pistas⟩
+    | some s => (situacaoParaTipo s).map fun t => ⟨t, r.site, r.norma, r.alvo, r.trecho, r.pistas⟩
 
 def falhasRemK (C : List Lei) (L : Lei) : List FalhaR :=
   L.rem.filterMap (verificarK C L.m)
@@ -188,29 +194,48 @@ def segueK (a b : RotK) : Bool :=
       letraSegue (a.sufixos.getD i 0) (b.sufixos.getD i 0))) ||
   (b.sufixos.isEmpty && passoK (a.nivel == 3) a.base b.base)
 
-def foraDeOrdemK : List (RotK × Disp) → List (Tipo × Nat)
+/-- Uma falha de numeração em números: tipo, endereço e origem do dispositivo, e o detalhe (o mesmo
+texto de `falhasIrmaos`). -/
+structure FalhaN where
+  tipo : Tipo
+  e : Nat
+  origem : Nat
+  detalhe : String
+  deriving DecidableEq, Repr
+
+def foraDeOrdemK : List (RotK × Disp) → List FalhaN
   | (a, _) :: (b, d) :: r =>
     let resto := foraDeOrdemK ((b, d) :: r)
-    if menor b.chave a.chave then (.foraDeOrdem, d.e) :: resto else resto
+    if menor b.chave a.chave then
+      ⟨.foraDeOrdem, d.e, d.origem,
+        s!"{nomeNivel a.nivel} {mostrarChave a.chave} antes de {mostrarChave b.chave}"⟩ :: resto
+    else resto
   | _ => []
 
-def lacunasK : List (RotK × Disp) → List (Tipo × Nat)
+def lacunasK : List (RotK × Disp) → List FalhaN
   | (a, _) :: (b, d) :: r =>
     let resto := lacunasK ((b, d) :: r)
-    if a.chave == b.chave then (.repeticao, d.e) :: resto
+    if a.chave == b.chave then
+      ⟨.repeticao, d.e, d.origem, s!"{nomeNivel a.nivel} {mostrarChave b.chave} duas vezes"⟩ :: resto
     else if segueK a b then resto
-    else (.lacuna, d.e) :: resto
+    else ⟨.lacuna, d.e, d.origem,
+      s!"{nomeNivel a.nivel} {mostrarChave a.chave} → {mostrarChave b.chave}"⟩ :: resto
   | _ => []
 
-def falhasIrmaosK (irmaos : List (RotK × Disp)) : List (Tipo × Nat) :=
+def falhasIrmaosK (irmaos : List (RotK × Disp)) : List FalhaN :=
+  let unicos := irmaos.filter (·.1.unico)
   let numerados := irmaos.filter (!·.1.unico)
   let crescentes := msort (fun x y => !(menor y.1.chave x.1.chave)) numerados
-  match irmaos.find? (·.1.unico), numerados with
-  | some (_, d), _ :: _ =>
-    [(.unicoComOutros, d.e)] ++ foraDeOrdemK numerados ++ lacunasK crescentes
+  (unicos.drop 1).map (fun x =>
+    ⟨.repeticao, x.2.e, x.2.origem, nomeNivel x.1.nivel ++ ".unico duas vezes"⟩) ++
+  match unicos, numerados with
+  | (_, d) :: _, _ :: _ =>
+    [⟨.unicoComOutros, d.e, d.origem, "parágrafo único e parágrafos numerados"⟩] ++
+      foraDeOrdemK numerados ++ lacunasK crescentes
   | _, _ =>
     let inicio := match crescentes with
-      | (a, d) :: _ => if a.base == 1 then [] else [(.lacuna, d.e)]
+      | (a, d) :: _ => if a.base == 1 && a.sufixos.isEmpty then []
+          else [⟨.lacuna, d.e, d.origem, s!"{nomeNivel a.nivel} começa em {mostrarChave a.chave}"⟩]
       | [] => []
     inicio ++ foraDeOrdemK numerados ++ lacunasK crescentes
 
@@ -220,7 +245,7 @@ def gruposK (L : Lei) : List (List (RotK × Disp)) :=
   let ordenados := msort (fun x y => !(decide (y.1 < x.1))) comChave
   (ordenados.splitBy fun x y => x.1 == y.1).map (·.map (·.2))
 
-def falhasNumK (L : Lei) : List (Tipo × Nat) :=
+def falhasNumK (L : Lei) : List FalhaN :=
   (gruposK L).flatMap falhasIrmaosK
 
 /-! ## De volta ao texto -/
@@ -244,29 +269,92 @@ def normaDe (T : List Textos) (L : Lei) (t : Textos) : Norma :=
 def corpusDe (C : List Lei) (T : List Textos) : List Norma :=
   (C.zip T).map fun p => normaDe T p.1 p.2
 
-/-! ## O que o gerador transcreve e `lake exe conferir` confere em tempo de execução -/
+/-! ## As falhas inteiras, com o texto de volta -/
+
+/-- O primeiro dispositivo com o endereço `e`, como `List.find?`. -/
+def achar {α} [TemSituacao α] (l : List α) (e : Nat) : Option α :=
+  l.find? (TemSituacao.e · == e)
+
+/-- A origem do primeiro dispositivo com o endereço `e` (vazio, se não há). -/
+def origemEm (t : Textos) (L : Lei) (e : Nat) : String :=
+  ((achar L.disp.flatten e).map fun d => t.origens.getD d.origem "").getD ""
+
+/-- `buscar` só entre os endereços das pistas: o primeiro número das pistas com o texto `s`. -/
+def buscarPistas (t : Textos) (L : Lei) (ks : List Nat) (s : String) : Option Dispositivo :=
+  (ks.find? (t.E · == s)).bind fun k => (achar L.disp.flatten k).map (Disp.dec t)
+
+/-- Uma falha de remissão de `L` (com textos `t`), inteira. A causa de um endereço inexistente é
+`causaEm` com a busca pelas pistas. -/
+def FalhaR.dec (C : List Lei) (T : List Textos) (L : Lei) (t : Textos) (f : FalhaR) : Falha :=
+  let t' := T.getD f.norma default
+  let L' := C.getD f.norma default
+  ⟨f.tipo, t.id, t.E f.onde, s!"{t'.id} {t'.E f.alvo} «{t.trechos.getD f.trecho ""}»",
+   origemEm t L f.onde,
+   match f.tipo with
+   | .normaForaDoCorpus => ""
+   | .inexistente => causaEm (buscarPistas t' L' f.pistas) (t'.E f.alvo)
+   | _ => origemEm t' L' f.alvo⟩
+
+/-- Uma falha de numeração de uma norma com textos `t`, inteira. -/
+def FalhaN.dec (t : Textos) (f : FalhaN) : Falha :=
+  ⟨f.tipo, t.id, t.E f.e, f.detalhe, t.origens.getD f.origem "", ""⟩
+
+/-- Os endereços que `causaEm` pode consultar para achar a causa de `e`: `e`, o § 1º do pai e os
+ancestrais. -/
+def consultas (e : String) : List String :=
+  e :: (pai e ++ "/par.1") :: ancestrais (segmentos e).length (pai e)
+where
+  ancestrais : Nat → String → List String
+    | 0, _ => []
+    | n + 1, e => e :: if e = "" then [] else ancestrais n (pai e)
+
+/-! ## O que os dados gerados têm de cumprir -/
+
+/-- Os números caem dentro das tabelas: o endereço e o grupo de cada dispositivo, e o dispositivo,
+a norma e o endereço citados de cada remissão. -/
+def Lei.indices (C : List Lei) (T : List Textos) (L : Lei) (t : Textos) : Bool :=
+  L.disp.flatten.all (fun d => d.e < t.enderecos.length && d.g < t.chaves.length) &&
+  L.rem.all (fun r =>
+    r.site < t.enderecos.length && r.norma < C.length &&
+    r.alvo < (T.getD r.norma default).enderecos.length)
+
+/-- Uma tabela de textos para cada norma, com identificadores distintos, e os números dentro das
+tabelas. Só números, comprimentos e igualdade de identificadores curtos: o kernel calcula
+(`Nucleo.indices_CT`). -/
+def indices (C : List Lei) (T : List Textos) : Bool :=
+  C.length == T.length && decide (T.map (·.id)).Nodup &&
+  (C.zip T).all fun p => p.1.indices C T p.2
+
+/-- As pistas de cada remissão a endereço que não existe são, na ordem, os números das
+`consultas` do endereço citado (dentro da tabela). Só números e textos curtos: o kernel calcula
+(`Nucleo.pistas_CT`). -/
+def Lei.pistasOk (C : List Lei) (T : List Textos) (L : Lei) : Bool :=
+  L.rem.all fun r =>
+    let t' := T.getD r.norma default
+    (C.getD r.norma default).m.sit r.alvo != none ||
+      (r.pistas.all (· < t'.enderecos.length) && r.pistas.map t'.E == consultas (t'.E r.alvo))
+
+def pistasOk (C : List Lei) (T : List Textos) : Bool := C.all (·.pistasOk C T)
 
 /-- Estritamente crescente. -/
 def crescente {α} [LT α] [DecidableLT α] : List α → Bool
   | a :: b :: r => decide (a < b) && crescente (b :: r)
   | _ => true
 
-/-- Os fatos sobre o texto que o kernel não calcula (usam `String.splitOn`, `String.toNat?` e
-comparação de textos): endereços e chaves em ordem estrita (logo distintos), números dentro das
-tabelas, o rótulo de cada endereço e a chave do seu grupo. -/
-def Lei.transcrita (C : List Lei) (T : List Textos) (L : Lei) (t : Textos) : Bool :=
+/-- Os fatos sobre o texto de uma norma: endereços e chaves em ordem estrita (logo distintos), o
+rótulo de cada endereço (`Rotulo.ler`) e a chave do seu grupo (`pai`). O kernel não reduz
+`String.splitOn` (recursão bem fundada), de que `Rotulo.ler` e `pai` dependem; e compara textos
+devagar demais (`crescente` dos 817 endereços do CTN leva 12 s e 3 GB no kernel). -/
+def Lei.transcrita (L : Lei) (t : Textos) : Bool :=
   crescente t.enderecos && crescente t.chaves &&
   L.disp.flatten.all (fun d =>
-    d.e < t.enderecos.length && d.g < t.chaves.length &&
     Rotulo.ler (t.E d.e) == some d.rot.dec &&
-    pai (t.E d.e) ++ "|" ++ nomeNivel d.rot.nivel == t.chaves.getD d.g "") &&
-  L.rem.all (fun r =>
-    r.site < t.enderecos.length && r.norma < C.length &&
-    r.alvo < (T.getD r.norma default).enderecos.length)
+    pai (t.E d.e) ++ "|" ++ nomeNivel d.rot.nivel == t.chaves.getD d.g "")
 
+/-- `Lei.transcrita` em cada norma. Hipótese dos teoremas; `lake exe conferir` a confere em tempo
+de execução. -/
 def transcrito (C : List Lei) (T : List Textos) : Bool :=
-  C.length == T.length && decide (T.map (·.id)).Nodup &&
-  (C.zip T).all fun p => p.1.transcrita C T p.2
+  (C.zip T).all fun p => p.1.transcrita p.2
 
 /-- As máscaras são as dos dispositivos (provado pelo kernel, norma a norma). -/
 def Mascaras (C : List Lei) : Prop := ∀ L ∈ C, L.m = maskC L.disp

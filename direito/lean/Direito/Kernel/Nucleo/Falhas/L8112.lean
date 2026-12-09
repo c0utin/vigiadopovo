@@ -8,8 +8,8 @@ namespace Direito.Kernel.Nucleo
 
 /-- As remissões do texto vigente de `L8112` que falham (dispositivo → norma e endereço citados). -/
 theorem rem_L8112 : falhasRemK C lei_L8112 = [
-  ⟨.revogado, 760, 11, 761⟩, -- art.78 → L8112 art.78/par.1
-  ⟨.inexistente, 548, 11, 510⟩ -- art.249 → L8112 art.231/par.1
+  ⟨.revogado, 761, 11, 762, 2, []⟩, -- art.78 → L8112 art.78/par.1
+  ⟨.inexistente, 549, 11, 511, 65, [511, 511, 510, 0]⟩ -- art.249 → L8112 art.231/par.1
   ] := by decide +kernel
 
 /-- As falhas de numeração de `L8112`. -/

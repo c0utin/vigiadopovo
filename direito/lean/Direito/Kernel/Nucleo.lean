@@ -1,5 +1,6 @@
 import Direito.Kernel.Ponte
 import Direito.Kernel.Nucleo.Textos
+import Direito.Resultados
 import Direito.Kernel.Nucleo.Falhas.CF
 import Direito.Kernel.Nucleo.Falhas.ADCT
 import Direito.Kernel.Nucleo.Falhas.LC95
@@ -22,99 +23,23 @@ namespace Direito.Kernel.Nucleo
 
 theorem zip_CT : C.zip T = [(lei_CF, txt_CF), (lei_ADCT, txt_ADCT), (lei_LC95, txt_LC95), (lei_CC, txt_CC), (lei_CPC, txt_CPC), (lei_CP, txt_CP), (lei_CPP, txt_CPP), (lei_CLT, txt_CLT), (lei_CTN, txt_CTN), (lei_CDC, txt_CDC), (lei_ECA, txt_ECA), (lei_L8112, txt_L8112), (lei_LE, txt_LE), (lei_LRF, txt_LRF), (lei_CESP, txt_CESP)] := rfl
 
-/-- As falhas do núcleo, com o texto de volta: (tipo, norma, dispositivo). -/
+/-- Os números dos dados caem dentro das tabelas, e os identificadores são distintos. -/
+theorem indices_CT : indices C T = true := by decide +kernel
+
+/-- As pistas de cada remissão a endereço inexistente são as consultas de `causaEm`. -/
+theorem pistas_CT : pistasOk C T = true := by decide +kernel
+
+/-- As falhas do núcleo, inteiras (tipo, norma, dispositivo, detalhe, redação e causa), com o
+texto de volta: exatamente `falhasConhecidas` (`Resultados.lean`). -/
 theorem falhas_nucleo : (C.zip T).flatMap (fun p =>
-    (falhasRemK C p.1).map (fun f => (f.tipo, p.2.id, p.2.E f.onde)) ++
-    (falhasNumK p.1).map (fun x => (x.1, p.2.id, p.2.E x.2))) = [
-  (.inexistente, "CF", "art.29/inc.XIV"), -- inexistente
-  (.inexistente, "CF", "art.96/inc.I/ali.e"), -- inexistente
-  (.lacuna, "CF", "art.114/inc.IX"), -- lacuna
-  (.foraDeOrdem, "CF", "art.5/inc.XLVI-A"), -- fora-de-ordem
-  (.inexistente, "ADCT", "art.22"), -- inexistente
-  (.revogado, "ADCT", "art.71"), -- revogado
-  (.revogado, "ADCT", "art.107-A/par.6"), -- revogado
-  (.inexistente, "ADCT", "art.120/par.unico/inc.I/ali.b"), -- inexistente
-  (.foraDeOrdem, "LC95", "art.18"), -- fora-de-ordem
-  (.vetado, "CC", "art.1358-L/par.2"), -- vetado
-  (.revogado, "CC", "art.1781"), -- revogado
-  (.inexistente, "CPC", "art.1037/par.12/inc.II"), -- inexistente
-  (.inexistente, "CP", "art.58/par.unico"), -- inexistente
-  (.unicoComOutros, "CP", "art.216-A/par.unico"), -- unico-com-outros
-  (.foraDeOrdem, "CP", "art.272/par.1"), -- fora-de-ordem
-  (.lacuna, "CP", "art.198"), -- lacuna
-  (.lacuna, "CP", "art.359-T"), -- lacuna
-  (.inexistente, "CPP", "art.38/par.1"), -- inexistente
-  (.revogado, "CPP", "art.77/inc.II"), -- revogado
-  (.inexistente, "CPP", "art.131/inc.II"), -- inexistente
-  (.revogado, "CPP", "art.211/par.unico"), -- revogado
-  (.revogado, "CPP", "art.211/par.unico"), -- revogado
-  (.inexistente, "CPP", "art.282/par.4"), -- inexistente
-  (.inexistente, "CPP", "art.387/inc.VI"), -- inexistente
-  (.revogado, "CPP", "art.571/inc.II"), -- revogado
-  (.revogado, "CPP", "art.571/inc.III"), -- revogado
-  (.revogado, "CPP", "art.571/inc.VI"), -- revogado
-  (.revogado, "CPP", "art.597"), -- revogado
-  (.inexistente, "CPP", "art.625/par.3"), -- inexistente
-  (.inexistente, "CPP", "art.650/inc.I"), -- inexistente
-  (.inexistente, "CPP", "art.660/par.6"), -- inexistente
-  (.inexistente, "CPP", "art.665/par.unico"), -- inexistente
-  (.inexistente, "CPP", "art.688/par.1"), -- inexistente
-  (.inexistente, "CPP", "art.696/inc.I"), -- inexistente
-  (.inexistente, "CPP", "art.760"), -- inexistente
-  (.inexistente, "CPP", "art.761"), -- inexistente
-  (.inexistente, "CPP", "art.764"), -- inexistente
-  (.inexistente, "CLT", "art.410"), -- inexistente
-  (.revogado, "CLT", "art.413/par.unico"), -- revogado
-  (.inexistente, "CLT", "art.413/par.unico"), -- inexistente
-  (.revogado, "CLT", "art.413/par.unico"), -- revogado
-  (.revogado, "CLT", "art.413/par.unico"), -- revogado
-  (.revogado, "CLT", "art.416"), -- revogado
-  (.revogado, "CLT", "art.555/ali.b"), -- revogado
-  (.revogado, "CLT", "art.688"), -- revogado
-  (.revogado, "CLT", "art.702/par.1"), -- revogado
-  (.unicoComOutros, "CLT", "art.433/par.unico"), -- unico-com-outros
-  (.unicoComOutros, "CLT", "art.526/par.unico"), -- unico-com-outros
-  (.unicoComOutros, "CLT", "art.573/par.unico"), -- unico-com-outros
-  (.lacuna, "CLT", "art.682/par.2"), -- lacuna
-  (.unicoComOutros, "CLT", "art.894/par.unico"), -- unico-com-outros
-  (.unicoComOutros, "CLT", "art.904/par.unico"), -- unico-com-outros
-  (.revogado, "CTN", "art.74/inc.III"), -- revogado
-  (.inexistente, "CTN", "art.90"), -- inexistente
-  (.revogado, "CTN", "art.91"), -- revogado
-  (.inexistente, "CTN", "art.97/inc.III"), -- inexistente
-  (.revogado, "CTN", "art.213"), -- revogado
-  (.revogado, "CTN", "art.213/par.unico"), -- revogado
-  (.revogado, "CTN", "art.215"), -- revogado
-  (.vetado, "CDC", "art.43"), -- vetado
-  (.vetado, "CDC", "art.103/par.3"), -- vetado
-  (.vetado, "ECA", "art.89/par.unico"), -- vetado
-  (.inexistente, "ECA", "art.90/par.2"), -- inexistente
-  (.inexistente, "ECA", "art.190-A/par.1"), -- inexistente
-  (.inexistente, "ECA", "art.190-A/par.2"), -- inexistente
-  (.inexistente, "ECA", "art.261"), -- inexistente
-  (.repeticao, "ECA", "art.260-E/inc.II"), -- repeticao
-  (.revogado, "L8112", "art.78"), -- revogado
-  (.inexistente, "L8112", "art.249"), -- inexistente
-  (.revogado, "LE", "art.23/par.4/inc.II"), -- revogado
-  (.revogado, "LE", "art.24/par.1"), -- revogado
-  (.vetado, "LRF", "art.8"), -- vetado
-  (.inexistente, "LRF", "art.48-A"), -- inexistente
-  (.vetado, "LRF", "art.53/inc.IV"), -- vetado
-  (.vetado, "LRF", "art.55/inc.I/ali.e"), -- vetado
-  (.inexistente, "LRF", "art.55/inc.III/ali.b"), -- inexistente
-  (.vetado, "LRF", "art.59/par.1/inc.I"), -- vetado
-  (.inexistente, "LRF", "art.73-B"), -- inexistente
-  (.inexistente, "LRF", "art.73-C"), -- inexistente
-  (.inconstitucional, "CESP", "art.58"), -- inconstitucional
-  (.inexistente, "CESP", "art.69/inc.II/ali.d"), -- inexistente
-  (.unicoComOutros, "CESP", "art.63/par.unico") -- unico-com-outros
-  ] := by
+    (falhasRemK C p.1).map (FalhaR.dec C T p.1 p.2) ++ (falhasNumK p.1).map (FalhaN.dec p.2)) =
+    falhasConhecidas := by
   rw [zip_CT]
   simp only [List.flatMap_cons, List.flatMap_nil, List.append_nil, rem_CF, num_CF, rem_ADCT, num_ADCT, rem_LC95, num_LC95, rem_CC, num_CC, rem_CPC, num_CPC, rem_CP, num_CP, rem_CPP, num_CPP, rem_CLT, num_CLT, rem_CTN, num_CTN, rem_CDC, num_CDC, rem_ECA, num_ECA, rem_L8112, num_L8112, rem_LE, num_LE, rem_LRF, num_LRF, rem_CESP, num_CESP]
   decide +kernel
 
 /-- As remissões que falham, com o texto de volta: (tipo, norma, dispositivo, norma citada, endereço citado). -/
-theorem remissoes_nucleo : (C.zip T).flatMap (fun p => (falhasRemK C p.1).map (decR T p.2)) = [
+def remissoesNucleo : List (Tipo × String × String × String × String) := [
   (.inexistente, "CF", "art.29/inc.XIV", "CF", "art.28/par.unico"), -- inexistente
   (.inexistente, "CF", "art.96/inc.I/ali.e", "CF", "art.169/par.unico"), -- inexistente
   (.inexistente, "ADCT", "art.22", "CF", "art.134/par.unico"), -- inexistente
@@ -182,7 +107,9 @@ theorem remissoes_nucleo : (C.zip T).flatMap (fun p => (falhasRemK C p.1).map (d
   (.inexistente, "LRF", "art.73-C", "LRF", "art.48/par.unico"), -- inexistente
   (.inconstitucional, "CESP", "art.58", "CESP", "art.62"), -- inconstitucional
   (.inexistente, "CESP", "art.69/inc.II/ali.d", "CF", "art.169/par.unico") -- inexistente
-  ] := by
+  ]
+
+theorem remissoes_nucleo : (C.zip T).flatMap (fun p => (falhasRemK C p.1).map (decR T p.2)) = remissoesNucleo := by
   rw [zip_CT]
   simp only [List.flatMap_cons, List.flatMap_nil, List.append_nil, rem_CF, rem_ADCT, rem_LC95, rem_CC, rem_CPC, rem_CP, rem_CPP, rem_CLT, rem_CTN, rem_CDC, rem_ECA, rem_L8112, rem_LE, rem_LRF, rem_CESP]
   decide +kernel

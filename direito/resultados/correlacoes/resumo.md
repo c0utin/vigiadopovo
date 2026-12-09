@@ -18,15 +18,15 @@ Gerado por `direito/scripts/correlacoes.py` a partir dos dados do site e dos res
 | PL | 24 | 10 | 42% (24%–61%) | 0,62 (0,29–1,00) |
 | PSD | 15 | 5 | 33% (15%–58%) | 0,33 (0,13–0,60) |
 | MDB | 10 | 1 | 10% (2%–40%) | 0,20 (0,00–0,60) |
-| outros (<5 projetos) | 9 | 1 | 11% (2%–44%) | 0,78 (0,00–2,33) |
 | PP | 9 | 5 | 56% (27%–81%) | 0,89 (0,22–1,78) |
+| outros (<5 projetos) | 9 | 1 | 11% (2%–44%) | 0,78 (0,00–2,33) |
 | UNIÃO | 8 | 3 | 38% (14%–69%) | 0,50 (0,12–1,00) |
 | PSOL | 8 | 4 | 50% (22%–78%) | 1,25 (0,38–2,38) |
-| REPUBLICANOS | 7 | 1 | 14% (3%–51%) | 0,29 (0,00–0,86) |
 | PSB | 7 | 1 | 14% (3%–51%) | 0,14 (0,00–0,43) |
-| PODE | 6 | 2 | 33% (10%–70%) | 0,33 (0,00–0,67) |
+| REPUBLICANOS | 7 | 1 | 14% (3%–51%) | 0,29 (0,00–0,86) |
 | MISSÃO | 6 | 4 | 67% (30%–90%) | 1,00 (0,33–1,67) |
 | SOLIDARIEDADE | 6 | 3 | 50% (19%–81%) | 0,83 (0,17–1,50) |
+| PODE | 6 | 2 | 33% (10%–70%) | 0,33 (0,00–0,67) |
 | PDT | 5 | 0 | 0% (0%–43%) | 0,00 (0,00–0,00) |
 
 | Tipo de autor | Projetos | Com achado | Fração (IC 95%) |
@@ -34,16 +34,16 @@ Gerado por `direito/scripts/correlacoes.py` a partir dos dados do site e dos res
 | Deputado(a) | 158 | 51 | 32% (25%–40%) |
 | Senado | 8 | 2 | 25% (7%–59%) |
 | Executivo | 5 | 1 | 20% (4%–62%) |
-| Judiciário | 2 | 0 | 0% (0%–66%) |
 | Comissão da Câmara | 2 | 0 | 0% (0%–66%) |
+| Judiciário | 2 | 0 | 0% (0%–66%) |
 
 **1.5 Tipo de autor, tema, tipo de proposição, idade.** Deputado × demais: OR=2.22, p = 0,276, p corrigido (Holm, 37 testes) = 1,000. Antes de 2026 × 2026: OR=1.24, p = 0,797, p corrigido (Holm, 37 testes) = 1,000. Temas com ao menos 8 projetos, cada um contra o resto (Fisher):
-- Direitos Humanos e Minorias: 15/66 com achado (23%) contra 36% no resto; OR=0.53, p = 0,091, p corrigido (Holm, 37 testes) = 1,000.
-- Saúde: 8/30 com achado (27%) contra 32% no resto; OR=0.78, p = 0,668, p corrigido (Holm, 37 testes) = 1,000.
+- Direitos Humanos e Minorias: 16/67 com achado (24%) contra 35% no resto; OR=0.58, p = 0,132, p corrigido (Holm, 37 testes) = 1,000.
+- Saúde: 9/31 com achado (29%) contra 31% no resto; OR=0.90, p = 1,000, p corrigido (Holm, 37 testes) = 1,000.
 - Direito Penal e Processual Penal: 16/27 com achado (59%) contra 26% no resto; OR=4.21, p = 0,0011, p corrigido (Holm, 37 testes) = 0,026.
-- Finanças Públicas e Orçamento: 6/25 com achado (24%) contra 32% no resto; OR=0.67, p = 0,491, p corrigido (Holm, 37 testes) = 1,000.
-- Administração Pública: 5/23 com achado (22%) contra 32% no resto; OR=0.58, p = 0,468, p corrigido (Holm, 37 testes) = 1,000.
-- Defesa e Segurança: 6/22 com achado (27%) contra 31% no resto; OR=0.82, p = 0,808, p corrigido (Holm, 37 testes) = 1,000.
+- Finanças Públicas e Orçamento: 7/26 com achado (27%) contra 32% no resto; OR=0.80, p = 0,819, p corrigido (Holm, 37 testes) = 1,000.
+- Administração Pública: 6/24 com achado (25%) contra 32% no resto; OR=0.72, p = 0,637, p corrigido (Holm, 37 testes) = 1,000.
+- Defesa e Segurança: 7/23 com achado (30%) contra 31% no resto; OR=0.98, p = 1,000, p corrigido (Holm, 37 testes) = 1,000.
 - Homenagens e Datas Comemorativas: 3/18 com achado (17%) contra 32% no resto; OR=0.42, p = 0,280, p corrigido (Holm, 37 testes) = 1,000.
 - Educação: 6/18 com achado (33%) contra 31% no resto; OR=1.14, p = 0,793, p corrigido (Holm, 37 testes) = 1,000.
 - Trabalho e Emprego: 5/13 com achado (38%) contra 30% no resto; OR=1.44, p = 0,543, p corrigido (Holm, 37 testes) = 1,000.
@@ -178,7 +178,7 @@ PL 8% (n=93), PT 97% (n=66), UNIÃO 88% (n=50), PSD 89% (n=47), PP 73% (n=45), R
 
 ## 4. Leis federais: onde a lei se quebra
 
-Base: 27983 normas federais vigentes (LEI, LCP, DEL; o núcleo — CF, códigos — fica fora destas contas), 437720 dispositivos, 53117 remissões a normas do conjunto, 4357 falhas de remissão e 478 de numeração. Taxa = falhas ÷ remissões verificáveis × 100, somadas no grupo; o IC trata cada norma como um conglomerado (estimador de razão). Numeração só é verificada nas normas com texto compilado.
+Base: 27986 normas federais vigentes (LEI, LCP, DEL; o núcleo — CF, códigos — fica fora destas contas), 437675 dispositivos, 53123 remissões a normas do conjunto, 4354 falhas de remissão e 482 de numeração. Taxa = falhas ÷ remissões verificáveis × 100, somadas no grupo; o IC trata cada norma como um conglomerado (estimador de razão). Numeração só é verificada nas normas com texto compilado.
 
 **Aviso geral:** a falha mais comum (`lei-revogada`, citar lei revogada depois) depende do tempo de exposição: uma lei de 1950 teve 75 anos para que as leis que cita fossem revogadas. E só se detecta dispositivo revogado quando a norma citada tem texto compilado no Senado. As diferenças por época medem sobretudo isso, não a qualidade de quem redigiu.
 
@@ -188,61 +188,61 @@ Base: 27983 normas federais vigentes (LEI, LCP, DEL; o núcleo — CF, códigos 
 | 1860s | 46 | 3 | 0 | 0,0 (0,0–0,0) | 0/2 |
 | 1870s | 46 | 1 | 0 | 0,0 (nan–nan) | 0/1 |
 | 1880s | 81 | 4 | 0 | 0,0 (0,0–0,0) | 0/4 |
-| 1920s | 23 | 49 | 0 | 0,0 (0,0–0,0) | 0/4 |
-| 1930s | 2407 | 188 | 16 | 8,5 (3,1–13,9) | 11/140 |
-| 1940s | 8796 | 543 | 49 | 9,0 (4,8–13,2) | 29/217 |
-| 1950s | 2585 | 1470 | 152 | 10,3 (7,1–13,6) | 74/512 |
-| 1960s | 2609 | 4410 | 502 | 11,4 (9,6–13,1) | 223/858 |
+| 1920s | 23 | 48 | 0 | 0,0 (0,0–0,0) | 0/4 |
+| 1930s | 2408 | 188 | 16 | 8,5 (3,1–13,9) | 11/140 |
+| 1940s | 8796 | 545 | 49 | 9,0 (4,8–13,2) | 29/218 |
+| 1950s | 2586 | 1480 | 153 | 10,3 (7,1–13,5) | 75/516 |
+| 1960s | 2609 | 4447 | 502 | 11,3 (9,6–13,0) | 222/858 |
 | 1970s | 1662 | 3616 | 408 | 11,3 (8,8–13,7) | 196/767 |
 | 1980s | 1790 | 3559 | 459 | 12,9 (11,0–14,8) | 199/780 |
 | 1990s | 1887 | 8281 | 762 | 9,2 (8,0–10,4) | 271/736 |
-| 2000s | 2201 | 13310 | 834 | 6,3 (5,4–7,1) | 217/754 |
-| 2010s | 1809 | 9191 | 735 | 8,0 (6,7–9,3) | 155/612 |
-| 2020s | 1660 | 8491 | 440 | 5,2 (3,8–6,6) | 106/635 |
+| 2000s | 2199 | 13307 | 834 | 6,3 (5,4–7,1) | 217/754 |
+| 2010s | 1808 | 9143 | 731 | 8,0 (6,7–9,3) | 154/611 |
+| 2020s | 1665 | 8500 | 440 | 5,2 (3,8–6,6) | 106/637 |
 
-**4.1** Década × norma ter falha (qui²): X²=153.7, gl=9, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
+**4.1** Década × norma ter falha (qui²): X²=154.1, gl=9, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
 
 | Governo (data da norma) | Normas | Remissões | Falhas | Falhas/100 remissões (IC) |
 |---|---:|---:|---:|---|
-| antes de 1930 | 577 | 58 | 0 | 0,0 (0,0–0,0) |
-| Vargas 1930-45 | 8457 | 334 | 41 | 12,3 (7,3–17,2) |
-| Linhares/Dutra 1945-51 | 3033 | 611 | 28 | 4,6 (1,1–8,1) |
-| Vargas 1951-54 | 926 | 439 | 39 | 8,9 (4,6–13,1) |
+| antes de 1930 | 576 | 57 | 0 | 0,0 (0,0–0,0) |
+| Vargas 1930-45 | 8458 | 334 | 41 | 12,3 (7,3–17,2) |
+| Linhares/Dutra 1945-51 | 3033 | 616 | 28 | 4,5 (1,1–8,0) |
+| Vargas 1951-54 | 927 | 446 | 40 | 9,0 (4,8–13,2) |
 | Café Filho e interinos 1954-56 | 405 | 158 | 20 | 12,7 (5,2–20,1) |
 | JK 1956-61 | 1123 | 856 | 110 | 12,9 (8,4–17,3) |
-| Jânio/Jango 1961-64 | 405 | 536 | 60 | 11,2 (7,3–15,0) |
-| Castelo Branco 1964-67 | 1133 | 2600 | 284 | 10,9 (8,8–13,1) |
-| Costa e Silva 1967-69 | 674 | 723 | 121 | 16,7 (11,7–21,8) |
-| Junta/Médici 1969-74 | 856 | 1566 | 157 | 10,0 (6,9–13,1) |
+| Jânio/Jango 1961-64 | 405 | 577 | 62 | 10,7 (7,1–14,4) |
+| Castelo Branco 1964-67 | 1133 | 2594 | 283 | 10,9 (8,8–13,1) |
+| Costa e Silva 1967-69 | 674 | 726 | 122 | 16,8 (11,8–21,8) |
+| Junta/Médici 1969-74 | 856 | 1565 | 155 | 9,9 (6,8–13,0) |
 | Geisel 1974-79 | 849 | 2006 | 213 | 10,6 (7,1–14,2) |
 | Figueiredo 1979-85 | 1151 | 1820 | 254 | 14,0 (11,3–16,7) |
 | Sarney 1985-90 | 851 | 2257 | 264 | 11,7 (9,3–14,1) |
 | Collor 1990-92 | 430 | 2226 | 159 | 7,1 (5,2–9,1) |
 | Itamar 1992-94 | 486 | 1425 | 213 | 14,9 (11,4–18,5) |
-| FHC 1995-2002 | 1634 | 7184 | 496 | 6,9 (5,7–8,1) |
+| FHC 1995-2002 | 1632 | 7181 | 496 | 6,9 (5,7–8,1) |
 | Lula 2003-10 | 1718 | 11931 | 811 | 6,8 (5,8–7,8) |
-| Dilma 2011-16 | 917 | 5366 | 382 | 7,1 (5,6–8,7) |
+| Dilma 2011-16 | 916 | 5318 | 378 | 7,1 (5,5–8,7) |
 | Temer 2016-18 | 506 | 1577 | 182 | 11,5 (7,7–15,4) |
 | Bolsonaro 2019-22 | 754 | 4814 | 413 | 8,6 (7,0–10,2) |
-| Lula 2023-26 | 1098 | 4630 | 110 | 2,4 (1,2–3,5) |
+| Lula 2023-26 | 1103 | 4639 | 110 | 2,4 (1,2–3,5) |
 
-**4.2** Governo × norma ter falha (qui²): X²=184.9, gl=20, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001. Os governos se confundem com a espécie (decretos-leis no Estado Novo e na ditadura) e com o tempo de exposição; não é um ranking de governos.
+**4.2** Governo × norma ter falha (qui²): X²=185.8, gl=20, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001. Os governos se confundem com a espécie (decretos-leis no Estado Novo e na ditadura) e com o tempo de exposição; não é um ranking de governos.
 
-**4.3 DEL/LEI:** 12,2 contra 8,1 falhas por 100 remissões, razão 1,52 (IC 1,29–1,79); RR=1.52, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
+**4.3 DEL/LEI:** 12,2 contra 8,1 falhas por 100 remissões, razão 1,51 (IC 1,29–1,78); RR=1.51, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
 **4.3 LCP/LEI:** 3,6 contra 8,1 falhas por 100 remissões, razão 0,45 (IC 0,29–0,71); RR=0.45, p = 0,0006, p corrigido (Holm, 37 testes) = 0,014.
 **4.3 C/O:** 7,1 contra 10,1 falhas por 100 remissões, razão 0,70 (IC 0,61–0,81); RR=0.70, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
 
 **4.4 Correlações de Spearman (por norma):**
-- ano × falhas/100 remissões (normas com ≥1 remissão): rho = 0,021 (IC -0,006 a 0,047, n = 6023); rho=0.021, p = 0,110, p corrigido (Holm, 37 testes) = 1,000.
-- dispositivos × falhas/100 remissões (normas com ≥1 remissão): rho = 0,230 (IC 0,204 a 0,255, n = 6023); rho=0.230, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
-- remissões × falhas de remissão (contagem; normas com ≥1 remissão): rho = 0,408 (IC 0,385 a 0,430, n = 6023); rho=0.408, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
+- ano × falhas/100 remissões (normas com ≥1 remissão): rho = 0,021 (IC -0,006 a 0,047, n = 6029); rho=0.021, p = 0,108, p corrigido (Holm, 37 testes) = 1,000.
+- dispositivos × falhas/100 remissões (normas com ≥1 remissão): rho = 0,230 (IC 0,205 a 0,256, n = 6029); rho=0.230, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
+- remissões × falhas de remissão (contagem; normas com ≥1 remissão): rho = 0,408 (IC 0,385 a 0,430, n = 6029); rho=0.408, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
 - emendas × falhas/100 remissões (compiladas com ≥1 remissão): rho = 0,271 (IC 0,224 a 0,317, n = 1736); rho=0.271, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
-- emendas × falhas de numeração/100 dispositivos (compiladas): rho = 0,214 (IC 0,170 a 0,257, n = 2084); rho=0.214, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
-- dispositivos × falhas de numeração/100 dispositivos (compiladas): rho = 0,291 (IC 0,249 a 0,332, n = 2084); rho=0.291, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
-- ano × falhas de numeração/100 dispositivos (compiladas): rho = 0,004 (IC -0,042 a 0,049, n = 2084); rho=0.004, p = 0,863, p corrigido (Holm, 37 testes) = 1,000.
+- emendas × falhas de numeração/100 dispositivos (compiladas): rho = 0,216 (IC 0,172 a 0,259, n = 2085); rho=0.216, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
+- dispositivos × falhas de numeração/100 dispositivos (compiladas): rho = 0,291 (IC 0,249 a 0,332, n = 2085); rho=0.291, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001.
+- ano × falhas de numeração/100 dispositivos (compiladas): rho = 0,005 (IC -0,041 a 0,050, n = 2085); rho=0.005, p = 0,826, p corrigido (Holm, 37 testes) = 1,000.
 Com milhares de normas, até rho de 0,05 é "significativo"; olhe o tamanho do rho. A maioria das normas tem zero falha, o que achata os postos.
 
-**4.5 STF.** Das 303 decisões sobre dispositivos federais (sem a Constituição de SP), 189 anulam ou suspendem algo (inclui "expressão"). Dispositivos atingidos por 10 mil, por data da norma: anteriores a 5/10/1988 46 em 238003 (1,93), posteriores 133 em 222318 (5,98); OR=0.32, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001. Esperado: o controle concentrado começa a valer de verdade com a Constituição de 1988, e leis anteriores só caem por não recepção (ADPF). Por década em `stf_por_decada.tsv`.
+**4.5 STF.** Das 303 decisões sobre dispositivos federais (sem a Constituição de SP), 189 anulam ou suspendem algo (inclui "expressão"). Dispositivos atingidos por 10 mil, por data da norma: anteriores a 5/10/1988 46 em 237963 (1,93), posteriores 133 em 222313 (5,98); OR=0.32, p = < 0,0001, p corrigido (Holm, 37 testes) = < 0,0001. Esperado: o controle concentrado começa a valer de verdade com a Constituição de 1988, e leis anteriores só caem por não recepção (ADPF). Por década em `stf_por_decada.tsv`.
 
 **4.6 Tempo até a decisão** (data da norma → data do acórdão, decisões que anulam/suspendem, n = 189): mediana 18,7 anos (IC bootstrap 13,7–19,8), quartis 7,0 e 24,7, mínimo 0,2, máximo 80,3. Para 52 dispositivos cuja redação foi dada por norma posterior, contando do ano dessa redação: mediana 4,0 anos. A data da norma superestima o tempo quando o dispositivo foi inserido depois; a base só tem acórdãos, não liminares monocráticas.
 
@@ -253,15 +253,15 @@ Com milhares de normas, até rho de 0,05 é "significativo"; olhe o tamanho do r
 - LEI-1711-1952: 252 remissões, 112 normas vigentes.
 - LEI-5869-1973: 127 remissões, 64 normas vigentes.
 - LEI-8490-1992: 105 remissões, 44 normas vigentes.
-- LEI-3071-1916: 88 remissões, 61 normas vigentes.
-- LEI-3807-1960: 86 remissões, 32 normas vigentes.
+- LEI-3071-1916: 87 remissões, 60 normas vigentes.
+- LEI-3807-1960: 87 remissões, 33 normas vigentes.
 - LEI-5540-1968: 56 remissões, 25 normas vigentes.
 - LEI-12101-2009: 51 remissões, 17 normas vigentes.
 - LEI-5682-1971: 50 remissões, 17 normas vigentes.
 - LEI-2004-1953: 40 remissões, 20 normas vigentes.
 Lista em `leis_revogadas_mais_citadas.tsv`. Muitas são leis antigas substituídas por consolidações; parte das remissões pode estar em dispositivos já sem efeito prático.
 
-**5.2 Normas que, ao revogar ou mudar outra, deixaram mais remissões quebradas** (coluna `causa` de `todas.tsv`, só quando o Senado anota quem revogou; 523 falhas de dispositivo revogado/inexistente/vetado não têm a anotação):
+**5.2 Normas que, ao revogar ou mudar outra, deixaram mais remissões quebradas** (coluna `causa` de `todas.tsv`, só quando o Senado anota quem revogou; 524 falhas de dispositivo revogado/inexistente/vetado não têm a anotação):
 - Lei 13.097/2015: 44 remissões quebradas em 7 normas.
 - Lei 9.430/1996: 36 remissões quebradas em 11 normas.
 - Lei 9.527/1997: 36 remissões quebradas em 27 normas.
@@ -295,15 +295,15 @@ Lista em `leis_revogadas_mais_citadas.tsv`. Muitas são leis antigas substituíd
 - Q1 altera norma × não altera (Fisher): OR=15.00, p corrigido < 0,0001.
 - Q1 Spearman achados × dispositivos alterados (permutação): rho=0.426, p corrigido 0,0052.
 - Q1 Spearman achados × remissões (permutação): rho=0.302, p corrigido 0,0052.
-- Q4 norma com falha de remissão × década (qui², normas com ≥1 remissão): X²=153.7, gl=9, p corrigido < 0,0001.
-- Q4 norma com falha de remissão × governo (qui², normas com ≥1 remissão): X²=184.9, gl=20, p corrigido < 0,0001.
-- Q4 taxa de falhas por remissão DEL ÷ LEI: RR=1.52, p corrigido < 0,0001.
+- Q4 norma com falha de remissão × década (qui², normas com ≥1 remissão): X²=154.1, gl=9, p corrigido < 0,0001.
+- Q4 norma com falha de remissão × governo (qui², normas com ≥1 remissão): X²=185.8, gl=20, p corrigido < 0,0001.
+- Q4 taxa de falhas por remissão DEL ÷ LEI: RR=1.51, p corrigido < 0,0001.
 - Q4 taxa de falhas por remissão LCP ÷ LEI: RR=0.45, p corrigido 0,014.
 - Q4 taxa de falhas por remissão compiladas ÷ só original: RR=0.70, p corrigido < 0,0001.
 - Q4 Spearman dispositivos × falhas/100 remissões (normas com ≥1 remissão): rho=0.230, p corrigido < 0,0001.
 - Q4 Spearman remissões × falhas de remissão (contagem; normas com ≥1 remissão): rho=0.408, p corrigido < 0,0001.
 - Q4 Spearman emendas × falhas/100 remissões (compiladas com ≥1 remissão): rho=0.271, p corrigido < 0,0001.
-- Q4 Spearman emendas × falhas de numeração/100 dispositivos (compiladas): rho=0.214, p corrigido < 0,0001.
+- Q4 Spearman emendas × falhas de numeração/100 dispositivos (compiladas): rho=0.216, p corrigido < 0,0001.
 - Q4 Spearman dispositivos × falhas de numeração/100 dispositivos (compiladas): rho=0.291, p corrigido < 0,0001.
 - Q4 dispositivo atingido pelo STF: norma anterior × posterior a 5/10/1988 (Fisher): OR=0.32, p corrigido < 0,0001.
 
