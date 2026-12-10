@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2024,
+      "codTipo": 139,
+      "dataApresentacao": "2024-10-15T21:21",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+      "ementaDetalhada": "",
+      "id": 2462635,
+      "justificativa": null,
+      "keywords": "Criação, Dia Nacional dos Professores, Professoras e Profissionais de Educação, feriado letivo, data comemorativa, outubro.",
+      "numero": 3965,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 926,
+        "codTipoTramitacao": "190",
+        "dataHora": "2026-12-08T00:00",
+        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+        "descricaoTramitacao": "Expedição de Documento",
+        "despacho": "Remessa ao Senado Federal por meio do Of. nº 295/2026/SGM-P.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 80,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211230"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2009",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2485562",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:14:35.267Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635"
+}

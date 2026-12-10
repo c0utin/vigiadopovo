@@ -1,0 +1,86 @@
+{
+  "body": {
+    "dados": [
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-09T18:27",
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
+        "id": 2664044,
+        "numero": 6236,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-09T18:18",
+        "ementa": "Altera a Lei nº 8.894, de 21 de junho de 1994, para vedar a majoração, por ato do Poder Executivo, das alíquotas do Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários (IOF) incidente sobre operações cujos rendimentos ou ganhos sejam isentos do imposto sobre a renda.",
+        "id": 2664029,
+        "numero": 6235,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664029"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-09T16:08",
+        "ementa": "Altera a Lei nº 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), para dispor sobre a educação midiática antirracista e o enfrentamento ao racismo algorítmico e à desinformação de cunho racial.",
+        "id": 2663896,
+        "numero": 6231,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-09T14:45",
+        "ementa": "Denomina “Viaduto Engenheiro Mário Carneiro da Costa” o viaduto localizado no entroncamento da BR-230 com a BR-412, no Município de Pocinhos, Estado da Paraíba.",
+        "id": 2663834,
+        "numero": 6228,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-09T14:07",
+        "ementa": "Altera as Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, para dispor que o aposentado pelo Regime Geral de Previdência Social – RGPS que exerce ou volte a exercer atividade abrangida por este Regime fica dispensado das respectivas contribuições.",
+        "id": 2663748,
+        "numero": 6227,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663748"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-09T14:06",
+        "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança da sociedade e do Estado, e assegurar a transparência das informações relativas à aplicação de recursos públicos.",
+        "id": 2663747,
+        "numero": 6226,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663747"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=2&itens=6",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=1&itens=6",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=945&itens=6",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:10:56.800Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id"
+}

@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Wilson Santiago",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74044"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:48.444Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044/autores"
+}

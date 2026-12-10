@@ -1,0 +1,19 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 48,
+        "relevancia": 0,
+        "tema": "Meio Ambiente e Desenvolvimento Sustentável"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:57.662Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/temas"
+}

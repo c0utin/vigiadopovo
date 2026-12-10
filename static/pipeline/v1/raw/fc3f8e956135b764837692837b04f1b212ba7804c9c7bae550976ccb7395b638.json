@@ -1,0 +1,29 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 44,
+        "relevancia": 0,
+        "tema": "Direitos Humanos e Minorias"
+      },
+      {
+        "codTema": 48,
+        "relevancia": 0,
+        "tema": "Meio Ambiente e Desenvolvimento Sustentável"
+      },
+      {
+        "codTema": 58,
+        "relevancia": 0,
+        "tema": "Trabalho e Emprego"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458624/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:59.712Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458624/temas"
+}

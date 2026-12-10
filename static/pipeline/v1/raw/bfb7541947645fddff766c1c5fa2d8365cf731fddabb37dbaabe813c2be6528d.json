@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2023,
+      "codTipo": 139,
+      "dataApresentacao": "2023-05-11T15:36",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+      "ementaDetalhada": "",
+      "id": 2361928,
+      "justificativa": null,
+      "keywords": "Criação, Política de Convivência com a Seca Nordestina, fomento, desenvolvimento sustentável, semiárido, nordeste, limite geográfico, diretrizes, garantia, segurança hídrica, segurança alimentar e nutricional, população. _Implantação, monitoramento hidrometeorológico, elaboração, Zoneamento Ecológico-Econômico (ZEE), Plano de Contingência para Mitigação dos Efeitos da Seca. _Criação, Programa de Segurança Hídrica do Semiárido, garantia, oferta, água família, semiárido, zona rural, zona urbana. _Programa Semiárido Produtor de Energia, financiamento, aquisição, instalação, placa, geração, Energia solar fotovoltaica. _Programa Preservação Regeneração e Uso Sustentável da Caatinga, conservação, vegetação primária, recuperação de área degradada, manejo ecológico.",
+      "numero": 2525,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 900,
+        "codTipoTramitacao": "506",
+        "dataHora": "2026-12-08T00:00",
+        "descricaoSituacao": "Aguardando Autógrafos na Mesa",
+        "descricaoTramitacao": "Recebimento - Redação Final",
+        "despacho": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Benes Leocádio (UNIÃO/RN).",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 85,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/109429",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2012",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2271571",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:54.789Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2024,
+      "codTipo": 139,
+      "dataApresentacao": "2024-12-06T11:30",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+      "ementaDetalhada": "",
+      "id": 2476625,
+      "justificativa": null,
+      "keywords": "Alteração, Código de Defesa do Consumidor (1990), cancelamento, Renovação do contrato, Cobrança automática.",
+      "numero": 4734,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 900,
+        "codTipoTramitacao": "104",
+        "dataHora": "2026-12-08T13:55",
+        "descricaoSituacao": "Aguardando Autógrafos na Mesa",
+        "descricaoTramitacao": "Desapensação",
+        "despacho": "Desapensação do Projeto de Lei nº 593, de 2025, apensado, em face da aprovação, em Plenário, da Subemenda Substitutiva ao Projeto de Lei nº 4.734, de 2024, adotada pelo relator da Comissão de Defesa do Consumidor. (Sessão Deliberativa Extraordinária Semipresencial de 08/12/2026 - 13:55 - 199ª Sessão)",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 63,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2004",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2835637",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:53.488Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625"
+}

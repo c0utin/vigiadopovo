@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 46,
+        "relevancia": 0,
+        "tema": "Educação"
+      },
+      {
+        "codTema": 44,
+        "relevancia": 1,
+        "tema": "Direitos Humanos e Minorias"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:11:04.371Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041/temas"
+}

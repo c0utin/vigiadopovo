@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Adriano do Baldy",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/121948"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661649/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:11:25.488Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661649/autores"
+}

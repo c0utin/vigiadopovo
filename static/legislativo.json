@@ -1,8 +1,146 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-08T21:26:33.781Z",
+  "collectedAt": "2026-12-10T00:10:54.850Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2663053,
+      "label": "PL 6196/2026",
+      "ementa": "Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663053",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663053/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663053/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2663051,
+      "label": "PL 6195/2026",
+      "ementa": "Institui o Programa Nacional de Apoio ao Estudante com Deficiência nas instituições públicas de ensino, em todos os níveis e modalidades educacionais.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663051",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663051/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663051/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2663048,
+      "label": "PL 6194/2026",
+      "ementa": "Altera a Lei nº 9.394/1996 para incluir a educação inclusiva na formação docente",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663048",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663048/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663048/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663048/temas",
+          "relevance": 2
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2663044,
+      "label": "PL 6193/2026",
+      "ementa": "Institui o Plano de Acessibilidade Escolar nas instituições de educação básica.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663044",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663044/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663044/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2663041,
+      "label": "PL 6192/2026",
+      "ementa": "Dispõe sobre o acesso de estudantes com deficiência a tecnologia assistiva e a materiais didáticos acessíveis.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663041",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2663038,
+      "label": "PL 6191/2026",
+      "ementa": "Altera a Lei nº 10.880/2004 para assegurar transporte escolar acessível.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663038",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663038/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663038/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663038/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
     {
       "id": 2662627,
       "label": "PL 6154/2026",
@@ -86,7 +224,26 @@
       "label": "PL 6150/2026",
       "ementa": "Institui o Auxílio Menopausa e estabelece medidas de apoio às mulheres no climatério e na menopausa, e altera a Consolidação das Leis do Trabalho e a Lei nº 9.656, de 3 de junho de 1998.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662614",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662614/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662614/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662614/temas",
+          "relevance": 2
+        }
+      ],
       "votingIds": []
     },
     {
@@ -94,7 +251,20 @@
       "label": "PL 6149/2026",
       "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre a produção e a divulgação de dados sobre profissionais do magistério contratados por tempo determinado na educação básica pública e sobre a continuidade desses contratos durante o recesso e as férias escolares.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662601",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662601/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662601/temas",
+          "relevance": 0
+        }
+      ],
       "votingIds": []
     },
     {
@@ -129,7 +299,26 @@
       "label": "PL 6128/2026",
       "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662397",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662397/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:46",
+          "name": "Educação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662397/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662397/temas",
+          "relevance": 1
+        }
+      ],
       "votingIds": []
     },
     {
@@ -137,7 +326,20 @@
       "label": "PL 6126/2026",
       "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662396",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662396/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662396/temas",
+          "relevance": 1
+        }
+      ],
       "votingIds": []
     },
     {
@@ -145,7 +347,32 @@
       "label": "PL 6125/2026",
       "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662395",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:37",
+          "name": "Comunicações",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395/temas",
+          "relevance": 3
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:62",
+          "name": "Ciência, Tecnologia e Inovação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395/temas",
+          "relevance": 2
+        }
+      ],
       "votingIds": []
     },
     {
@@ -174,7 +401,26 @@
       "label": "PL 6119/2026",
       "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662232",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662232/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662232/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662232/temas",
+          "relevance": 0
+        }
+      ],
       "votingIds": []
     },
     {
@@ -182,7 +428,20 @@
       "label": "PL 6118/2026",
       "ementa": "Institui normas gerais de integração operacional, delimitação de competências, controle interno e externo, corregedorias, ouvidorias, padronização tecnológica, auditoria, transparência e fiscalização das Polícias Municipais, no âmbito do Sistema Único de Segurança Pública – Susp, e dá outras providências.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662231",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662231/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662231/temas",
+          "relevance": 0
+        }
+      ],
       "votingIds": []
     },
     {
@@ -190,7 +449,20 @@
       "label": "PL 6117/2026",
       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662229",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:41",
+          "name": "Cidades e Desenvolvimento Urbano",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662229/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662229/temas",
+          "relevance": 0
+        }
+      ],
       "votingIds": []
     },
     {
@@ -198,7 +470,20 @@
       "label": "PL 6116/2026",
       "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662228",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662228/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662228/temas",
+          "relevance": 1
+        }
+      ],
       "votingIds": []
     },
     {
@@ -227,7 +512,20 @@
       "label": "PL 6120/2026",
       "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662268",
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662268/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662268/temas",
+          "relevance": 1
+        }
+      ],
       "votingIds": []
     },
     {
@@ -1546,6 +1844,7 @@
         }
       ],
       "votingIds": [
+        "2655695-23",
         "2655695-12",
         "2655695-11",
         "2661567-7"
@@ -3926,7 +4225,7 @@
         }
       ],
       "votingIds": [
-        "2338753-119",
+        "2338753-118",
         "2338753-114",
         "2600339-18",
         "2600339-15",
@@ -4257,52 +4556,193 @@
       ]
     },
     {
-      "id": 2663053,
-      "label": "PL 6196/2026",
-      "ementa": "Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663053",
+      "id": 2664044,
+      "label": "PL 6236/2026",
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664044",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2664029,
+      "label": "PL 6235/2026",
+      "ementa": "Altera a Lei nº 8.894, de 21 de junho de 1994, para vedar a majoração, por ato do Poder Executivo, das alíquotas do Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários (IOF) incidente sobre operações cujos rendimentos ou ganhos sejam isentos do imposto sobre a renda.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664029",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2663051,
-      "label": "PL 6195/2026",
-      "ementa": "Institui o Programa Nacional de Apoio ao Estudante com Deficiência nas instituições públicas de ensino, em todos os níveis e modalidades educacionais.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663051",
+      "id": 2663896,
+      "label": "PL 6231/2026",
+      "ementa": "Altera a Lei nº 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), para dispor sobre a educação midiática antirracista e o enfrentamento ao racismo algorítmico e à desinformação de cunho racial.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663896",
+      "labels": [
+        {
+          "id": "camara:tema:37",
+          "name": "Comunicações",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:62",
+          "name": "Ciência, Tecnologia e Inovação",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2663834,
+      "label": "PL 6228/2026",
+      "ementa": "Denomina “Viaduto Engenheiro Mário Carneiro da Costa” o viaduto localizado no entroncamento da BR-230 com a BR-412, no Município de Pocinhos, Estado da Paraíba.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663834",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2663048,
-      "label": "PL 6194/2026",
-      "ementa": "Altera a Lei nº 9.394/1996 para incluir a educação inclusiva na formação docente",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663048",
+      "id": 2663748,
+      "label": "PL 6227/2026",
+      "ementa": "Altera as Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, para dispor que o aposentado pelo Regime Geral de Previdência Social – RGPS que exerce ou volte a exercer atividade abrangida por este Regime fica dispensado das respectivas contribuições.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663748",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2663044,
-      "label": "PL 6193/2026",
-      "ementa": "Institui o Plano de Acessibilidade Escolar nas instituições de educação básica.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663044",
+      "id": 2663747,
+      "label": "PL 6226/2026",
+      "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança da sociedade e do Estado, e assegurar a transparência das informações relativas à aplicação de recursos públicos.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663747",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2663041,
-      "label": "PL 6192/2026",
-      "ementa": "Dispõe sobre o acesso de estudantes com deficiência a tecnologia assistiva e a materiais didáticos acessíveis.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663041",
-      "labels": [],
-      "votingIds": []
+      "id": 2476625,
+      "label": "PL 4734/2024",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476625",
+      "labels": [
+        {
+          "id": "camara:tema:67",
+          "name": "Direito e Defesa do Consumidor",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2476625-61",
+        "2476625-58",
+        "2651872-8",
+        "2476625-33"
+      ]
     },
     {
-      "id": 2663038,
-      "label": "PL 6191/2026",
-      "ementa": "Altera a Lei nº 10.880/2004 para assegurar transporte escolar acessível.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663038",
-      "labels": [],
-      "votingIds": []
+      "id": 2361928,
+      "label": "PL 2525/2023",
+      "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361928",
+      "labels": [
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2361928-84",
+        "2361928-81",
+        "2361928-61",
+        "2632741-7",
+        "2361928-53",
+        "2361928-39",
+        "2361928-25"
+      ]
+    },
+    {
+      "id": 2457270,
+      "label": "PL 3485/2024",
+      "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457270",
+      "labels": [
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2457270-31",
+        "2661968-8"
+      ]
+    },
+    {
+      "id": 2458624,
+      "label": "PL 3621/2024",
+      "ementa": "Dispõe sobre criação, regulamentação e medidas de valorização, proteção e promoção da profissão de Brigadistas Florestais.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458624",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458624/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458624/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458624/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2458624-18",
+        "2458624-17"
+      ]
     }
   ],
   "votings": [
@@ -8902,12 +9342,12 @@
       "ballots": []
     },
     {
-      "id": "2338753-119",
+      "id": "2338753-118",
       "date": "2026-12-08",
-      "description": "Aprovada a Redação Final, apresentaram votos em separado as Deputadas Rosangela Moro e Capitão Alden.",
+      "description": "Aprovada a Redação Final, apresentaram votos em separado os Deputados Rosangela Moro e Capitão Alden.",
       "organ": "CCJC",
-      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-119",
-      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-119/votos",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-118",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2338753-118/votos",
       "approval": 1,
       "propositionIds": [
         2338753
@@ -10075,6 +10515,90 @@
           "registeredAt": "2025-12-03T15:53:11"
         }
       ]
+    },
+    {
+      "id": "2361928-25",
+      "date": "2024-03-27",
+      "description": "Aprovado o Parecer.",
+      "organ": "CME",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-25",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-25/votos",
+      "approval": 1,
+      "propositionIds": [
+        2361928
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2361928-39",
+      "date": "2025-08-20",
+      "description": "Aprovado o Parecer.",
+      "organ": "CINDRE",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-39",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-39/votos",
+      "approval": 1,
+      "propositionIds": [
+        2361928
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2361928-53",
+      "date": "2026-04-15",
+      "description": "Aprovado o Parecer.",
+      "organ": "CMADS",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-53",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-53/votos",
+      "approval": 1,
+      "propositionIds": [
+        2361928
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2361928-61",
+      "date": "2026-06-30",
+      "description": "Realizar o encaminhamento do PL-2525/2023 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "organ": "CCP",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-61",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-61/votos",
+      "approval": 1,
+      "propositionIds": [
+        2361928
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2361928-81",
+      "date": "2026-12-08",
+      "description": "Aprovado o Substitutivo ao Projeto de Lei nº 2.525, de 2023, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-81",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-81/votos",
+      "approval": 1,
+      "propositionIds": [
+        2361928
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2361928-84",
+      "date": "2026-12-08",
+      "description": "Aprovada a Redação Final assinada pelo relator, Dep. Benes Leocádio (UNIÃO-RN).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-84",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-84/votos",
+      "approval": 1,
+      "propositionIds": [
+        2361928
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
     },
     {
       "id": "2366492-2",
@@ -18355,6 +18879,48 @@
       "approval": 1,
       "propositionIds": [
         2428685
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2457270-31",
+      "date": "2026-12-08",
+      "description": "Realizar o encaminhamento do PL-3485/2024 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "organ": "CCP",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-31",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-31/votos",
+      "approval": 1,
+      "propositionIds": [
+        2457270
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2458624-17",
+      "date": "2026-12-08",
+      "description": "Aprovado o requerimento nº 4618/2026, Da Sra. Célia Xakriabá, que solicita urgência (art. 155) para o PL 3485/2024.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-17",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-17/votos",
+      "approval": 1,
+      "propositionIds": [
+        2458624
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2458624-18",
+      "date": "2026-12-08",
+      "description": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 3485/2024, por ter sido aprovado o REQ 4618/2026 que está apensado ao primeiro.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-18",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-18/votos",
+      "approval": 1,
+      "propositionIds": [
+        2458624
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []
@@ -26928,6 +27494,48 @@
       "ballots": []
     },
     {
+      "id": "2476625-33",
+      "date": "2025-09-17",
+      "description": "Aprovado o Parecer.",
+      "organ": "CDC",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-33",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-33/votos",
+      "approval": 1,
+      "propositionIds": [
+        2476625
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2476625-58",
+      "date": "2026-12-08",
+      "description": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.734, de 2024, adotada pelo relator da Comissão de Defesa do Consumidor.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-58",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-58/votos",
+      "approval": 1,
+      "propositionIds": [
+        2476625
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2476625-61",
+      "date": "2026-12-08",
+      "description": "Aprovada a Redação Final assinada pelo relator, Dep. Kim Kataguiri (Missão/SP).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-61",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-61/votos",
+      "approval": 1,
+      "propositionIds": [
+        2476625
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2497011-2",
       "date": "2025-04-23",
       "description": "Aprovado o Requerimento.",
@@ -28078,6 +28686,20 @@
       "ballots": []
     },
     {
+      "id": "2632741-7",
+      "date": "2026-06-30",
+      "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632741-7",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632741-7/votos",
+      "approval": 1,
+      "propositionIds": [
+        2361928
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2633467-12",
       "date": "2026-12-02",
       "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
@@ -28521,6 +29143,20 @@
       "approval": 1,
       "propositionIds": [
         2389679
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2651872-8",
+      "date": "2026-11-17",
+      "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2651872-8",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2651872-8/votos",
+      "approval": 1,
+      "propositionIds": [
+        2476625
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []
@@ -66632,6 +67268,20 @@
       "ballots": []
     },
     {
+      "id": "2655695-23",
+      "date": "2026-12-09",
+      "description": "Aprovado o Projeto de Lei nº 5.756, de 2026.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-23",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-23/votos",
+      "approval": 1,
+      "propositionIds": [
+        2655695
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2655708-8",
       "date": "2026-11-23",
       "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 135; Abstenção: 6; Total: 459.",
@@ -70882,6 +71532,20 @@
       "approval": 1,
       "propositionIds": [
         2458742
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2661968-8",
+      "date": "2026-12-08",
+      "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661968-8",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661968-8/votos",
+      "approval": 1,
+      "propositionIds": [
+        2457270
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []

@@ -1,0 +1,97 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-04-15",
+      "dataHoraRegistro": "2026-04-15T11:38:40",
+      "dataHoraUltimaAberturaVotacao": "2026-04-15T11:38:11",
+      "descUltimaAberturaVotacao": "Iniciada a Votação da Matéria.",
+      "descricao": "Aprovado o Parecer da Relatora, Deputada Dandara (PT-MG).",
+      "efeitosRegistrados": [],
+      "id": "2462635-28",
+      "idEvento": 81555,
+      "idOrgao": 2009,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 876,
+          "dataApresentacao": "2026-04-15T09:09",
+          "ementa": "Requerimento de Inversão da Pauta - PL 3965/2024",
+          "id": 2616205,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616205"
+        },
+        {
+          "ano": 0,
+          "codTipo": 876,
+          "dataApresentacao": "2026-04-15T09:00",
+          "ementa": "Requerimento de Inversão da Pauta - PL 3965/2024",
+          "id": 2616179,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616179"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2025-12-02T13:05",
+          "ementa": "PARECER PROJETO DE LEI Nº 3.965, DE 2024",
+          "id": 2590126,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2590126"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-12-02T13:05",
+          "ementa": "Parecer da Relatora, Dep. Dandara (PT-MG), pela aprovação deste, com substitutivo.",
+          "id": 2590124,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2590124"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 294,
+          "dataApresentacao": "2025-08-06T14:07",
+          "ementa": "Requer a realização de Audiência Pública para debater o Projeto de Lei nº 3.965, de 2024, que “Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação”.",
+          "id": 2540994,
+          "numero": 145,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540994"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 139,
+          "dataApresentacao": "2024-10-15T21:21",
+          "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+          "id": 2462635,
+          "numero": 3965,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635"
+        }
+      ],
+      "siglaOrgao": "CE",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2025-12-02T14:21:23",
+        "descricao": "Parecer da Relatora, Dep. Dandara (PT-MG), pela aprovação deste, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2590124"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-28",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81555",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2009"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-28",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:14:37.798Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-28"
+}

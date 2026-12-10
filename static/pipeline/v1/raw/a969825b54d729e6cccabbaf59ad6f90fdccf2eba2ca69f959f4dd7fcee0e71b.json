@@ -1,0 +1,34 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 64,
+        "relevancia": 0,
+        "tema": "Agricultura, Pecuária, Pesca e Extrativismo"
+      },
+      {
+        "codTema": 44,
+        "relevancia": 1,
+        "tema": "Direitos Humanos e Minorias"
+      },
+      {
+        "codTema": 70,
+        "relevancia": 2,
+        "tema": "Finanças Públicas e Orçamento"
+      },
+      {
+        "codTema": 48,
+        "relevancia": 3,
+        "tema": "Meio Ambiente e Desenvolvimento Sustentável"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:11:27.537Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637/temas"
+}

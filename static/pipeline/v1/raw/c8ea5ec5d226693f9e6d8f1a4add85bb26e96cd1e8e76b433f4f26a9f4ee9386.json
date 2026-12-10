@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:48:27",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Kim Kataguiri (Missão/SP).",
+        "id": "2476625-61",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-61",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:46:07",
+        "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.734, de 2024, adotada pelo relator da Comissão de Defesa do Consumidor.",
+        "id": "2476625-58",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-58",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:37:32",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Benes Leocádio (UNIÃO-RN).",
+        "id": "2361928-84",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-84",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:34:19",
+        "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.525, de 2023, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+        "id": "2361928-81",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-81",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:07:27",
+        "descricao": "Realizar o encaminhamento do PL-3485/2024 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2457270-31",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-31",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:07:27",
+        "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 3485/2024, por ter sido aprovado o REQ 4618/2026 que está apensado ao primeiro.",
+        "id": "2458624-18",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-18",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:07:27",
+        "descricao": "Aprovado o requerimento nº 4618/2026, Da Sra. Célia Xakriabá, que solicita urgência (art. 155) para o PL 3485/2024.",
+        "id": "2458624-17",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-17",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:07:27",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2661968-8",
+        "proposicaoObjeto": "REQ 4618/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661968-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661968"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-09&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-09&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=2&itens=8",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-09&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=8",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-09&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=72&itens=8",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:10:58.244Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-09&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}

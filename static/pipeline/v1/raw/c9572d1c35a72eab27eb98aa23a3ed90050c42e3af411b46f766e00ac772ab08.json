@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 34,
+        "relevancia": 0,
+        "tema": "Administração Pública"
+      },
+      {
+        "codTema": 43,
+        "relevancia": 1,
+        "tema": "Direito Penal e Processual Penal"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662268/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:11:22.711Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662268/temas"
+}

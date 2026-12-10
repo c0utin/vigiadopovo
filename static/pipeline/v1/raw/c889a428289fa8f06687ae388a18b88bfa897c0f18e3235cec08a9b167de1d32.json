@@ -1,0 +1,66 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:48:27",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Kim Kataguiri (Missão/SP).",
+        "id": "2476625-61",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-61",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:46:07",
+        "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.734, de 2024, adotada pelo relator da Comissão de Defesa do Consumidor.",
+        "id": "2476625-58",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-58",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-11-17",
+        "dataHoraRegistro": "2026-11-17T16:34:26",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2651872-8",
+        "proposicaoObjeto": "REQ 4410/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2651872-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83363",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651872"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2025-09-17",
+        "dataHoraRegistro": "2025-09-17T11:20:25",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2476625-33",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CDC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-33",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/79122",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2004",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:53.945Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625/votacoes"
+}

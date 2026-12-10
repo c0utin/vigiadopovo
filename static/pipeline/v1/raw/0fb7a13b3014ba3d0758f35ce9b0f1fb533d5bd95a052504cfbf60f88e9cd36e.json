@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-07T18:00",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa.",
+      "ementaDetalhada": null,
+      "id": 2662618,
+      "justificativa": null,
+      "keywords": "alteração; Lei de Combate ao Crime Organizado (2013); imputação; enquadramento; Enquadramento jurídico; Direito penal; Organização criminosa; Associação criminosa; Crime; Infração penal",
+      "numero": 6152,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-07T18:00",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6152/2026 (Projeto de Lei), pelo Deputado Kim Kataguiri (MISSÃO/SP), que \"Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211317",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:11:07.200Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618"
+}

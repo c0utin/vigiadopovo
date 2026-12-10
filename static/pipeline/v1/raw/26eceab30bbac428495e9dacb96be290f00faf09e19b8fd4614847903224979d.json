@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-09T16:08",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), para dispor sobre a educação midiática antirracista e o enfrentamento ao racismo algorítmico e à desinformação de cunho racial.",
+      "ementaDetalhada": null,
+      "id": 2663896,
+      "justificativa": null,
+      "keywords": "alteração; Estatuto da Igualdade Racial (2010); Algoritmo; Educação midiática; Antirracismo; Discurso de ódio; Inteligência artificial; Plataforma digital; Educação digital; População negra; População quilombola; Tradição de matriz africana; Comunidade de terreiro; Sistema Nacional de Promoção da Igualdade Racial (Sinapir); Discriminação racial; Racismo",
+      "numero": 6231,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-09T16:08",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6231/2026 (Projeto de Lei), pela Deputada Dandara (PT/MG -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), para dispor sobre a educação midiática antirracista e o enfrentamento ao racismo algorítmico e à desinformação de cunho racial. \".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213288",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:50.003Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896"
+}

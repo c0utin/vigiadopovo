@@ -1,0 +1,40 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:07:27",
+        "descricao": "Realizar o encaminhamento do PL-3485/2024 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2457270-31",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-31",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:07:27",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2661968-8",
+        "proposicaoObjeto": "REQ 4618/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661968-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661968"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:58.354Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/votacoes"
+}

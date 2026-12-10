@@ -1,0 +1,82 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-11-17",
+      "dataHoraRegistro": "2026-11-17T16:34:26",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2026-11-17T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2025-10-08T15:05",
+          "descResultado": "Aprovado o requerimento nº 4410/2026, Dos Srs. Kim Kataguiri e Adolfo Viana, que solicita urgência (art. 155) para o PL 4734/2024.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do REQ n. 4190/2025 (Requerimento de Apensação), pelo Comissão de Defesa do Consumidor, que \"Requer, nos termos regimentais, a tramitação conjunta das proposições que enumera. \".",
+          "tituloProposicao": "PL 4734/2024",
+          "tituloProposicaoCitada": "REQ 4190/2025",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2569891"
+        },
+        {
+          "dataHoraResultado": "2026-11-17T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2025-10-08T15:05",
+          "descResultado": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4410/2026.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do REQ n. 4190/2025 (Requerimento de Apensação), pelo Comissão de Defesa do Consumidor, que \"Requer, nos termos regimentais, a tramitação conjunta das proposições que enumera. \".",
+          "tituloProposicao": "PL 4734/2024",
+          "tituloProposicaoCitada": "REQ 4190/2025",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2569891"
+        }
+      ],
+      "id": "2651872-8",
+      "idEvento": 83363,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-11-09T18:55",
+          "ementa": "Requer regime de urgência para apreciação do Projeto de Lei nº 4.734/2024.",
+          "id": 2651872,
+          "numero": 4410,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651872"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 139,
+          "dataApresentacao": "2024-12-06T11:30",
+          "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+          "id": 2476625,
+          "numero": 4734,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": null,
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2651872-8",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83363",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2651872-8",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:54.168Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2651872-8"
+}

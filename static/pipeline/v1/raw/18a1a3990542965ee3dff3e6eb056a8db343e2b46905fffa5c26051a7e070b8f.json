@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-25T14:13",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 9.718, de 27 de novembro de 1998, para atualizar os limites de receita relativos à opção pela tributação com base no lucro presumido.",
+      "ementaDetalhada": null,
+      "id": 2659905,
+      "justificativa": null,
+      "keywords": "alteração; Legislação Tributária Federal (1998); Tributação; Receita bruta; Lucro presumido; limite; Correção monetária; Lucro real; opção",
+      "numero": 5967,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": 1201,
+        "codTipoTramitacao": "194",
+        "dataHora": "2026-11-30T11:51",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+        "descricaoTramitacao": "Apresentação de Requerimento",
+        "despacho": "Apresentação do REQ n. 4570/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Gilson Daniel (PODE/ES) e Rodrigo Gambale PODE      , que \"Requer a urgência para a apreciação do PL nº 5967/2026\".",
+        "regime": ".",
+        "sequencia": 7,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209645"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659905",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659905/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205082",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659905",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:12:00.717Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659905"
+}

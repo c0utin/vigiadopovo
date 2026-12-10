@@ -1,0 +1,1382 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Alberto Fraga",
+        "ordemAssinatura": 97,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73579"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Albuquerque",
+        "ordemAssinatura": 125,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220538"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Alencar Santana",
+        "ordemAssinatura": 28,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204501"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Alexandre Guimarães",
+        "ordemAssinatura": 136,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220542"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Alice Portugal",
+        "ordemAssinatura": 98,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74057"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Allan Garcês",
+        "ordemAssinatura": 139,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/226708"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Amanda Gentil",
+        "ordemAssinatura": 54,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Ana Paula Lima",
+        "ordemAssinatura": 79,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220556"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Ana Pimentel",
+        "ordemAssinatura": 31,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220632"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Andreia Siqueira",
+        "ordemAssinatura": 59,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220676"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Antônia Lúcia",
+        "ordemAssinatura": 85,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/123756"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Antonio Brito",
+        "ordemAssinatura": 65,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160553"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Any Ortiz",
+        "ordemAssinatura": 129,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220549"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Átila Lins",
+        "ordemAssinatura": 157,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74090"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Aureo Ribeiro",
+        "ordemAssinatura": 101,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Bebeto",
+        "ordemAssinatura": 58,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220612"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Benedita da Silva",
+        "ordemAssinatura": 70,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73701"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Beto Preto",
+        "ordemAssinatura": 23,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220698"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Bibo Nunes",
+        "ordemAssinatura": 10,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204388"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Bruno Ganem",
+        "ordemAssinatura": 18,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220635"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Camila Jara",
+        "ordemAssinatura": 51,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220548"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Capitão Alberto Neto",
+        "ordemAssinatura": 12,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204572"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Carlos Sampaio",
+        "ordemAssinatura": 92,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74262"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Carmen Zanotto",
+        "ordemAssinatura": 72,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/164360"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Carol Dartora",
+        "ordemAssinatura": 71,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220704"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Castro Neto",
+        "ordemAssinatura": 78,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220699"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Célia Xakriabá",
+        "ordemAssinatura": 52,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/206018"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Célio Silveira",
+        "ordemAssinatura": 160,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178876"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Célio Studart",
+        "ordemAssinatura": 5,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204488"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Cezinha de Madureira",
+        "ordemAssinatura": 30,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204504"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Coronel Chrisóstomo",
+        "ordemAssinatura": 165,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204378"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Coronel Fernanda",
+        "ordemAssinatura": 126,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220595"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Daiana Santos",
+        "ordemAssinatura": 135,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220555"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Damião Feliciano",
+        "ordemAssinatura": 69,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74467"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Dandara",
+        "ordemAssinatura": 87,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Daniel Agrobom",
+        "ordemAssinatura": 123,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Daniel Almeida",
+        "ordemAssinatura": 141,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74060"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Daniela Reinehr",
+        "ordemAssinatura": 148,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220557"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Darci de Matos",
+        "ordemAssinatura": 50,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/116379"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Dayany Bittencourt",
+        "ordemAssinatura": 46,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220659"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Delegada Ione",
+        "ordemAssinatura": 145,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220625"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Delegada Katarina",
+        "ordemAssinatura": 74,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220561"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Delegado da Cunha",
+        "ordemAssinatura": 162,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220649"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Delegado Fabio Costa",
+        "ordemAssinatura": 158,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220583"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Diego Coronel",
+        "ordemAssinatura": 17,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220691"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Dilvanda Faro",
+        "ordemAssinatura": 134,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220671"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Domingos Neto",
+        "ordemAssinatura": 53,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/143632"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Domingos Sávio",
+        "ordemAssinatura": 130,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160758"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Dorinaldo Malafaia",
+        "ordemAssinatura": 20,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220573"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Dr. Fernando Máximo",
+        "ordemAssinatura": 83,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220610"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Dr. Victor Linhalis",
+        "ordemAssinatura": 56,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220528"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Dr. Zacharias Calil",
+        "ordemAssinatura": 4,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204412"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Dra. Alessandra Haber",
+        "ordemAssinatura": 29,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220674"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Duda Ramos",
+        "ordemAssinatura": 9,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220540"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Duda Salabert",
+        "ordemAssinatura": 41,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220623"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Eduardo Bismarck",
+        "ordemAssinatura": 155,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204541"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Elcione Barbalho",
+        "ordemAssinatura": 48,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74075"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Eliza Virgínia",
+        "ordemAssinatura": 137,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220008"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Elmar Nascimento",
+        "ordemAssinatura": 166,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178854"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Ely Santos",
+        "ordemAssinatura": 152,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/218086"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Erika Hilton",
+        "ordemAssinatura": 131,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220645"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Erika Kokay",
+        "ordemAssinatura": 19,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160575"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Fábio Henrique",
+        "ordemAssinatura": 14,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/68720"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Fausto Pinato",
+        "ordemAssinatura": 149,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/66828"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Fernanda Melchionna",
+        "ordemAssinatura": 89,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204407"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Fernanda Pessoa",
+        "ordemAssinatura": 36,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220656"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Fernando Rodolfo",
+        "ordemAssinatura": 151,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204427"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Flávia Morais",
+        "ordemAssinatura": 7,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160598"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Flávio Nogueira",
+        "ordemAssinatura": 117,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/191923"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Franciane Bayer",
+        "ordemAssinatura": 112,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220551"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Fred Linhares",
+        "ordemAssinatura": 82,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220534"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Gabriel Nunes",
+        "ordemAssinatura": 93,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220708"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Geraldo Resende",
+        "ordemAssinatura": 73,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74374"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Gilberto Abramo",
+        "ordemAssinatura": 32,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204491"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Gilvan Maximo",
+        "ordemAssinatura": 45,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220531"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Gisela Simona",
+        "ordemAssinatura": 26,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/226179"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Helder Salomão",
+        "ordemAssinatura": 142,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178873"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Hélio Leite",
+        "ordemAssinatura": 27,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178909"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Idilvan Alencar",
+        "ordemAssinatura": 39,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204533"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Ismael",
+        "ordemAssinatura": 90,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/98615"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Ismael Alexandrino",
+        "ordemAssinatura": 76,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220570"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Iza Arruda",
+        "ordemAssinatura": 40,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220670"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Jack Rocha",
+        "ordemAssinatura": 140,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220527"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Jadyel Alencar",
+        "ordemAssinatura": 128,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220697"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Jandira Feghali",
+        "ordemAssinatura": 22,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74848"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "João Daniel",
+        "ordemAssinatura": 113,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178970"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Jorge Goetten",
+        "ordemAssinatura": 150,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/214694"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Jorge Solla",
+        "ordemAssinatura": 171,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178857"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "José Guimarães",
+        "ordemAssinatura": 159,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/141470"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Josenildo",
+        "ordemAssinatura": 103,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Josivaldo Jp",
+        "ordemAssinatura": 122,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/215043"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Juliana Cardoso",
+        "ordemAssinatura": 81,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220640"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Júlio Cesar",
+        "ordemAssinatura": 96,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74317"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Julio Cesar Ribeiro",
+        "ordemAssinatura": 105,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204372"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Júnior Ferrari",
+        "ordemAssinatura": 16,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204497"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Kim Kataguiri",
+        "ordemAssinatura": 110,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Laura Carneiro",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Leo Prates",
+        "ordemAssinatura": 167,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/80815"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Lídice da Mata",
+        "ordemAssinatura": 99,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Lincoln Portela",
+        "ordemAssinatura": 164,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74585"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Lucas Ramos",
+        "ordemAssinatura": 38,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220662"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Luciano Amaral",
+        "ordemAssinatura": 3,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220581"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Luisa Canziani",
+        "ordemAssinatura": 44,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204410"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Luiz Carlos Hauly",
+        "ordemAssinatura": 84,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73778"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Luiz Couto",
+        "ordemAssinatura": 25,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74041"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Luiz Gastão",
+        "ordemAssinatura": 161,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220658"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Luiz Nishimori",
+        "ordemAssinatura": 133,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/162332"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Marangoni",
+        "ordemAssinatura": 114,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Marcelo Crivella",
+        "ordemAssinatura": 156,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220599"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Marco Brasil",
+        "ordemAssinatura": 147,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/219585"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Marcos Pollon",
+        "ordemAssinatura": 118,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220547"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Maria Arraes",
+        "ordemAssinatura": 13,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220668"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Maria do Rosário",
+        "ordemAssinatura": 55,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74398"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Maria Rosas",
+        "ordemAssinatura": 119,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204540"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Mário Heringer",
+        "ordemAssinatura": 61,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74158"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Mário Negromonte Jr.",
+        "ordemAssinatura": 11,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178858"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Marussa Boldrin",
+        "ordemAssinatura": 35,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220572"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Marx Beltrão",
+        "ordemAssinatura": 102,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178843"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Meire Serafim",
+        "ordemAssinatura": 80,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220591"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Miguel Lombardi",
+        "ordemAssinatura": 168,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178985"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Nely Aquino",
+        "ordemAssinatura": 88,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220622"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Nitinho",
+        "ordemAssinatura": 153,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/227660"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Orlando Silva",
+        "ordemAssinatura": 124,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178987"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Ossesio Silva",
+        "ordemAssinatura": 104,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204422"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Otoni de Paula",
+        "ordemAssinatura": 169,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204441"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Pastor Eurico",
+        "ordemAssinatura": 49,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160642"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Pastor Gil",
+        "ordemAssinatura": 138,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204570"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Pastor Sargento Isidório",
+        "ordemAssinatura": 107,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204553"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Patrus Ananias",
+        "ordemAssinatura": 62,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74160"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Pauderney Avelino",
+        "ordemAssinatura": 86,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74095"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Paulão",
+        "ordemAssinatura": 66,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/171617"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Pedro Campos",
+        "ordemAssinatura": 144,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220667"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Pedro Paulo",
+        "ordemAssinatura": 6,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/122158"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Prof. Reginaldo Veras",
+        "ordemAssinatura": 170,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220533"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Professor Alcides",
+        "ordemAssinatura": 34,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204390"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Professora Goreth",
+        "ordemAssinatura": 143,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220580"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Professora Luciene Cavalcante",
+        "ordemAssinatura": 8,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/221338"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Rafael Brito",
+        "ordemAssinatura": 42,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220586"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Raimundo Santos",
+        "ordemAssinatura": 95,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74084"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Reginete Bispo",
+        "ordemAssinatura": 77,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/221378"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Ricardo Ayres",
+        "ordemAssinatura": 2,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220543"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Ricardo Silva",
+        "ordemAssinatura": 163,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/213274"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Roberta Roma",
+        "ordemAssinatura": 64,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220693"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Roberto Duarte",
+        "ordemAssinatura": 100,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220588"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Rodrigo Estacho",
+        "ordemAssinatura": 15,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/223128"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Rogéria Santos",
+        "ordemAssinatura": 111,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220695"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Romero Rodrigues",
+        "ordemAssinatura": 127,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160629"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Rosangela Moro",
+        "ordemAssinatura": 37,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220644"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Roseana Sarney",
+        "ordemAssinatura": 115,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73806"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Rubens Otoni",
+        "ordemAssinatura": 57,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74371"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Rubens Pereira Júnior",
+        "ordemAssinatura": 106,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178887"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Sâmia Bomfim",
+        "ordemAssinatura": 47,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204535"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Sargento Portugal",
+        "ordemAssinatura": 67,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220618"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Sidney Leite",
+        "ordemAssinatura": 63,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204557"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Silvia Cristina",
+        "ordemAssinatura": 60,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204360"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Silvia Waiãpi",
+        "ordemAssinatura": 108,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220579"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Silvye Alves",
+        "ordemAssinatura": 33,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220569"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Socorro Neri",
+        "ordemAssinatura": 24,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Sonize Barbosa",
+        "ordemAssinatura": 146,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220575"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Soraya Santos",
+        "ordemAssinatura": 121,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178946"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Sóstenes Cavalcante",
+        "ordemAssinatura": 109,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178947"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Stefano Aguiar",
+        "ordemAssinatura": 75,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/92776"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Tabata Amaral",
+        "ordemAssinatura": 43,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204534"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Talíria Petrone",
+        "ordemAssinatura": 116,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204464"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Tiririca",
+        "ordemAssinatura": 154,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160976"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Túlio Gadêlha",
+        "ordemAssinatura": 68,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/157130"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Vermelho",
+        "ordemAssinatura": 94,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204396"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Weliton Prado",
+        "ordemAssinatura": 120,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160518"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Zé Haroldo Cathedral",
+        "ordemAssinatura": 21,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220536"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Zé Silva",
+        "ordemAssinatura": 91,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160632"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Zé Vitor",
+        "ordemAssinatura": 132,
+        "proponente": 0,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204517"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:14:42.269Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742/autores"
+}

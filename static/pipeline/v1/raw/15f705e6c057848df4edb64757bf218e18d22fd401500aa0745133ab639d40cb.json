@@ -1,0 +1,70 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-04",
+      "dataHoraRegistro": "2026-12-04T11:56:33",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2026-12-04T00:00",
+          "dataHoraUltimaAberturaVotacao": "2026-12-04T11:22",
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Aprovado o requerimento nº 4611/2026, Da Sra. Laura Carneiro que rEQUERIMENTO DE QUEBRA DE INTERSTÍCIO DA PEC 34/2024, QUE Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+          "descUltimaAberturaVotacao": "Votação em primeiro turno.",
+          "descUltimaApresentacaoProposicao": null,
+          "tituloProposicao": "PEC 34/2024",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+          "uriProposicaoCitada": null
+        }
+      ],
+      "id": "2661740-5",
+      "idEvento": 85651,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 323,
+          "dataApresentacao": "2026-12-02T20:42",
+          "ementa": "REQUERIMENTO DE QUEBRA DE INTERSTÍCIO DA PEC 34/2024, QUE Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+          "id": 2661740,
+          "numero": 4611,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661740"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 136,
+          "dataApresentacao": "2024-09-19T13:19",
+          "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+          "id": 2458742,
+          "numero": 34,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": "Apresentação do REQ n. 4611/2026 (Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia), pelas Deputada Laura Carneiro (PSD/RJ) e outros, que \"REQUERIMENTO DE QUEBRA DE INTERSTÍCIO DA PEC 34/2024, QUE Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661740-5",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661740-5",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:14:43.168Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661740-5"
+}

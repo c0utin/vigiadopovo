@@ -1,0 +1,29 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 57,
+        "relevancia": 0,
+        "tema": "Defesa e Segurança"
+      },
+      {
+        "codTema": 48,
+        "relevancia": 0,
+        "tema": "Meio Ambiente e Desenvolvimento Sustentável"
+      },
+      {
+        "codTema": 58,
+        "relevancia": 0,
+        "tema": "Trabalho e Emprego"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-10T00:15:58.902Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/temas"
+}
