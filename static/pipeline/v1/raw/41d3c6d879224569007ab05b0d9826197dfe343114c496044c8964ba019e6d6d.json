@@ -1,0 +1,66 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-09T18:30:37",
+        "descricao": "Aprovado o Projeto de Lei nº 5.756, de 2026.",
+        "id": "2655695-23",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-23",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85690",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:11:54",
+        "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4607/2026.",
+        "id": "2655695-12",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-12",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:11:54",
+        "descricao": "Aprovado o requerimento nº 4607/2026, Da Sra. Soraya Santos, que solicita urgência (art. 155) para o PL 5756/2026.",
+        "id": "2655695-11",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-11",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T21:05:02",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2661567-7",
+        "proposicaoObjeto": "REQ 4607/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661567-7",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661567"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655695/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:45:01.869Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655695/votacoes"
+}

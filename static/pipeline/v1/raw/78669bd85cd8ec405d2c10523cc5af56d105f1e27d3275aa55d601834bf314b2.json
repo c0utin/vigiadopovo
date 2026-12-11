@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2025,
+      "codTipo": 139,
+      "dataApresentacao": "2025-10-08T17:34",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui o Dia Nacional das Mulheres no Setor Marítimo",
+      "ementaDetalhada": "",
+      "id": 2570117,
+      "justificativa": null,
+      "keywords": "Criação, Dia Nacional das Mulheres no Setor Marítimo, data comemorativa, maio, mulher, homenagem.",
+      "numero": 5049,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 924,
+        "codTipoTramitacao": "196",
+        "dataHora": "2026-12-09T13:55",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "despacho": "Aprovado o requerimento nº 4613/2026, Da Sra. Jandira Feghali, que solicita urgência (art. 155) para o PL 5049/2025.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 30,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/536996",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3017982",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:48:19.776Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117"
+}

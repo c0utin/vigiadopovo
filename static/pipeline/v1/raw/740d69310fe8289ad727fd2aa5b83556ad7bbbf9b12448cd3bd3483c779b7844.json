@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-10T16:14",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS).",
+      "ementaDetalhada": null,
+      "id": 2664370,
+      "justificativa": null,
+      "keywords": "alteração; Marco Regulatório das Organizações da Sociedade Civil (2014); Saúde pública; parceria; Organização da sociedade civil; Administração pública; Sistema Único de Saúde (SUS); Interesse público; Contrato; Convênio; Participação complementar; Entidade filantrópica; Entidade sem fins lucrativos; Regra de transição",
+      "numero": 6245,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-10T16:14",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6245/2026 (Projeto de Lei), pelo Deputado Clodoaldo Magalhães (PV/PE -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS)\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214328",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:48:16.363Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370"
+}

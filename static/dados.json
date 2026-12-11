@@ -1,7 +1,246 @@
 {
-  "collectedAt": "2026-12-10T00:10:54.850Z",
+  "collectedAt": "2026-12-11T02:43:07.351Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2664406,
+      "label": "PL 6248/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro.",
+      "presentedAt": "2026-12-10T17:47",
+      "status": {
+        "dataHora": "2026-12-10T17:47",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6248/2026 (Projeto de Lei), pelo Deputado Eros Biondini (PL/MG), que \"Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro\"."
+      },
+      "authors": [
+        {
+          "name": "Eros Biondini",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:72",
+          "name": "Homenagens e Datas Comemorativas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664406",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214372",
+      "votes": [],
+      "sourceHash": "9237701d682159d7eafd6acebe9a9b6da7d54367d39332d7a3d92dc845643bc2",
+      "summary": null
+    },
+    {
+      "id": 2664382,
+      "label": "PL 6246/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Programa Nacional de Conversão de Pastagens Degradadas em Sistemas de Produção Agropecuários e Florestais Sustentáveis (PNCPD).",
+      "presentedAt": "2026-12-10T17:14",
+      "status": {
+        "dataHora": "2026-12-10T17:14",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6246/2026 (Projeto de Lei), pela Deputada Laura Carneiro (PSD/RJ), que \"Institui o Programa Nacional de Conversão de Pastagens Degradadas em Sistemas de Produção Agropecuários e Florestais Sustentáveis (PNCPD)\"."
+      },
+      "authors": [
+        {
+          "name": "Laura Carneiro",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664382/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664382",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664382",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214346",
+      "votes": [],
+      "sourceHash": "3be4965cf640304c44c05c377cbce2cf959d32a3662455f772b8db947bd12c3b",
+      "summary": null
+    },
+    {
+      "id": 2664370,
+      "label": "PL 6245/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS).",
+      "presentedAt": "2026-12-10T16:14",
+      "status": {
+        "dataHora": "2026-12-10T16:14",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6245/2026 (Projeto de Lei), pelo Deputado Clodoaldo Magalhães (PV/PE -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS)\"."
+      },
+      "authors": [
+        {
+          "name": "Clodoaldo Magalhães",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664370",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214328",
+      "votes": [],
+      "sourceHash": "5bdde6b06a628b70763a8fe9b4ce9c1da44e14594d05ff443c8ecffb4682d701",
+      "summary": null
+    },
+    {
+      "id": 2664337,
+      "label": "PL 6244/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa",
+      "presentedAt": "2026-12-10T15:42",
+      "status": {
+        "dataHora": "2026-12-10T15:42",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6244/2026 (Projeto de Lei), pela Deputada Julia Zanatta (PL/SC), que \"Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa\"."
+      },
+      "authors": [
+        {
+          "name": "Julia Zanatta",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664337/temas",
+          "relevance": 3
+        },
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664337/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:53",
+          "name": "Processo Legislativo e Atuação Parlamentar",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664337/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664337/temas",
+          "relevance": 2
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664337",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664337",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214260",
+      "votes": [],
+      "sourceHash": "f3f1022d0a943ba7051ae2ec09063436dd8c1f0c2bea9880dc3d6583217d258a",
+      "summary": null
+    },
+    {
+      "id": 2664293,
+      "label": "PL 6242/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 11.952, de 25 de junho de 2009, Lei nº 4.947, de 6 de abril de 1966, e a Lei 9.393, de 19 de dezembro de 1996 para admitir a regularização fundiária de ocupante que seja proprietário de imóvel rural recebido por doação de ascendente ou por herança.",
+      "presentedAt": "2026-12-10T14:18",
+      "status": {
+        "dataHora": "2026-12-10T14:18",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6242/2026 (Projeto de Lei), pelo Deputado Lucio Mosquini (PL/RO), que \"Altera a Lei nº 11.952, de 25 de junho de 2009, Lei nº 4.947, de 6 de abril de 1966, e a Lei 9.393, de 19 de dezembro de 1996 para admitir a regularização fundiária de ocupante que seja proprietário de imóvel rural recebido por doação de ascendente ou por herança\"."
+      },
+      "authors": [
+        {
+          "name": "Lucio Mosquini",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664293",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214170",
+      "votes": [],
+      "sourceHash": "71e95850cf6ab9737c03631203bd5b36f9a68e5998d7af5b08a06dfeaaca7b37",
+      "summary": null
+    },
+    {
+      "id": 2664251,
+      "label": "PL 6241/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Dia Nacional da Mãe Atípica, a ser celebrado anualmente no dia 30 de novembro.",
+      "presentedAt": "2026-12-10T13:36",
+      "status": {
+        "dataHora": "2026-12-10T13:36",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6241/2026 (Projeto de Lei), pela Deputada Rogéria Santos (REPUBLIC/BA), que \"Institui o Dia Nacional da Mãe Atípica, a ser celebrado anualmente no dia 30 de novembro\"."
+      },
+      "authors": [
+        {
+          "name": "Rogéria Santos",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664251/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664251/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:72",
+          "name": "Homenagens e Datas Comemorativas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664251/temas",
+          "relevance": 1
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664251",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664251",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214118",
+      "votes": [],
+      "sourceHash": "358700709777b18d643b563af1684054b45c02c011cc85dd56b47aa56326a067",
+      "summary": null
+    },
     {
       "id": 2664044,
       "label": "PL 6236/2026",
@@ -71,7 +310,14 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664029/temas",
+          "relevance": 0
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664029",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664029",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213505",
@@ -144,7 +390,20 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:72",
+          "name": "Homenagens e Datas Comemorativas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834/temas",
+          "relevance": 0
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663834",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213199",
@@ -171,7 +430,20 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:52",
+          "name": "Previdência e Assistência Social",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663748/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663748/temas",
+          "relevance": 1
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663748",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663748",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213066",
@@ -198,7 +470,14 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663747/temas",
+          "relevance": 0
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663747",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663747",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213064",
@@ -752,7 +1031,7 @@
       "presentedAt": "2026-12-04T16:58",
       "status": {
         "dataHora": "2026-12-04T16:58",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6128/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho\"."
@@ -798,7 +1077,7 @@
       "presentedAt": "2026-12-04T16:45",
       "status": {
         "dataHora": "2026-12-04T16:45",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6126/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes\"."
@@ -838,7 +1117,7 @@
       "presentedAt": "2026-12-04T16:44",
       "status": {
         "dataHora": "2026-12-04T16:44",
-        "descricaoSituacao": null,
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6125/2026 (Projeto de Lei), pelo Deputado Fábio Teruel (MDB/SP), que \"Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro\"."
@@ -930,7 +1209,7 @@
       "presentedAt": "2026-12-04T10:06",
       "status": {
         "dataHora": "2026-12-04T10:06",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6119/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri\"."
@@ -976,7 +1255,7 @@
       "presentedAt": "2026-12-04T10:04",
       "status": {
         "dataHora": "2026-12-04T10:04",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6118/2026 (Projeto de Lei), pelo Deputado Capitão Augusto (PL/SP), que \"Institui normas gerais de integração operacional, delimitação de competências, controle interno e externo, corregedorias, ouvidorias, padronização tecnológica, auditoria, transparência e fiscalização das Polícias Municipais, no âmbito do Sistema Único de Segurança Pública – Susp, e dá outras providências\"."
@@ -1296,7 +1575,7 @@
       "presentedAt": "2026-12-02T18:54",
       "status": {
         "dataHora": "2026-12-02T18:54",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6075/2026 (Projeto de Lei), pelo Deputado Adriano do Baldy (PP/GO), que \"Altera a Lei nº 9.956, de 12 de janeiro de 2000, para autorizar, em caráter facultativo e sob condições de segurança, acessibilidade e proteção ao consumidor e ao trabalhador, o funcionamento de bombas de autosserviço aos sábados, domingos e feriados nacionais, dispensada a presença de frentista nesses períodos\"."
@@ -1342,7 +1621,7 @@
       "presentedAt": "2026-12-02T18:48",
       "status": {
         "dataHora": "2026-12-02T18:48",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Ag. Análise de Inconstitucionalidade",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6073/2026 (Projeto de Lei), pelo Deputado Giovani Cherini (PL/RS), que \"Institui o Comitê Nacional de Investigação Técnico-Científica sobre Tecnologias de Modificação Ambiental, estabelece diretrizes para a investigação de seus efeitos e dá outras providências\"."
@@ -3700,7 +3979,7 @@
       "presentedAt": "2026-11-19T16:05",
       "status": {
         "dataHora": "2026-12-09T00:00",
-        "descricaoSituacao": "Aguardando Recebimento",
+        "descricaoSituacao": "Aguardando Encaminhamento",
         "descricaoTramitacao": "Publicação de Proposição",
         "siglaOrgao": "CCP",
         "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 10/12/2026."
@@ -7286,11 +7565,11 @@
       "ementa": "Dispõe sobre o rastreamento precoce do diabetes mellitus tipo 1 e da doença celíaca na população pediátrica, no âmbito do Sistema Único de Saúde (SUS), e altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética.",
       "presentedAt": "2026-11-06T12:16",
       "status": {
-        "dataHora": "2026-12-07T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 08/12/2026."
+        "dataHora": "2026-12-11T00:00",
+        "descricaoSituacao": "Aguardando Parecer",
+        "descricaoTramitacao": "Abertura de Prazo",
+        "siglaOrgao": "CSAUDE",
+        "despacho": "Prazo para Emendas ao Projeto (5 sessões a partir de 14/12/2026)."
       },
       "authors": [
         {
@@ -8210,11 +8489,11 @@
       "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 – Lei Maria da Penha, a fim de estabelecer garantias mínimas para a execução da monitoração eletrônica como medida protetiva de urgência, inclusive quanto à emissão de alertas sonoros e luminosos, à utilização excepcional de mecanismo de contenção física remota e à proteção da vítima.",
       "presentedAt": "2026-10-13T13:26",
       "status": {
-        "dataHora": "2026-12-01T00:00",
-        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
-        "descricaoTramitacao": "Expedição de Documento",
-        "siglaOrgao": "MESA",
-        "despacho": "Remessa ao Senado Federal por meio do Of. nº 279/2026/SGM-P."
+        "dataHora": "2026-12-10T18:23",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Devolução à CCP",
+        "siglaOrgao": "CFT",
+        "despacho": "Devolução à CCP"
       },
       "authors": [
         {
@@ -8278,6 +8557,122 @@
         "scope": "ementa",
         "method": "Inferência neste chat · sem revisão humana"
       }
+    },
+    {
+      "id": 2646595,
+      "label": "PL 4794/2020",
+      "type": "Projeto de Lei",
+      "ementa": "Dispõe, no âmbito federal, sobre a conversão de multa ambiental em serviços de preservação, de melhoria e de recuperação da qualidade do meio ambiente.",
+      "presentedAt": "2026-09-16T16:27",
+      "status": {
+        "dataHora": "2026-12-09T13:55",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "siglaOrgao": "PLEN",
+        "despacho": "Aprovado o requerimento nº 4628/2026, Do Sr. Pedro Uczai, que solicita urgência (art. 155) para o PL 4794/2020."
+      },
+      "authors": [
+        {
+          "name": "Senado Federal - Soraya Thronicke",
+          "type": "Órgão do Poder Legislativo"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646595",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180869",
+      "votes": [
+        {
+          "id": "2662338-8",
+          "date": "2026-12-09",
+          "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662338-8"
+        }
+      ],
+      "sourceHash": "402ad20d8e0f6e69d0df4d97caf655297e033cb6fcea1831cb89f8a6cdd13ca0",
+      "summary": null
+    },
+    {
+      "id": 2646260,
+      "label": "PL 5325/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera o art. 149-A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tornar crime o aliciamento ou recrutamento de pessoa com a finalidade de combate em conflito armado.",
+      "presentedAt": "2026-09-09T13:44",
+      "status": {
+        "dataHora": "2026-12-09T13:55",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "siglaOrgao": "PLEN",
+        "despacho": "Aprovado o requerimento nº 4637/2026, Dos Srs. Augusto Coutinho e Rodrigo Gambale, que solicita urgência (art. 155) para o PL 5325/2026."
+      },
+      "authors": [
+        {
+          "name": "Augusto Coutinho",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260/temas",
+          "relevance": 1
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646260",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179262",
+      "votes": [
+        {
+          "id": "2646260-18",
+          "date": "2026-12-09",
+          "description": "Realizar o encaminhamento do PL-5325/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "organ": "CCP",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2646260-18"
+        },
+        {
+          "id": "2646260-17",
+          "date": "2026-12-09",
+          "description": "Realizar o encaminhamento do PL-5325/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "organ": "CCP",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2646260-17"
+        },
+        {
+          "id": "2662729-8",
+          "date": "2026-12-09",
+          "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662729-8"
+        }
+      ],
+      "sourceHash": "28a1eb093bb2a068bad076b281d8bcca33f0355144fccc3a5d78e3f2f037c555",
+      "summary": null
     },
     {
       "id": 2644208,
@@ -9553,6 +9948,61 @@
         }
       ],
       "sourceHash": "9d3ebadb564709b7c6e26697d365e2f8b4d6b723e4e37174a44d9e94d759345e",
+      "summary": null
+    },
+    {
+      "id": 2570117,
+      "label": "PL 5049/2025",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Dia Nacional das Mulheres no Setor Marítimo",
+      "presentedAt": "2025-10-08T17:34",
+      "status": {
+        "dataHora": "2026-12-09T13:55",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "siglaOrgao": "PLEN",
+        "despacho": "Aprovado o requerimento nº 4613/2026, Da Sra. Jandira Feghali, que solicita urgência (art. 155) para o PL 5049/2025."
+      },
+      "authors": [
+        {
+          "name": "Jandira Feghali",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:72",
+          "name": "Homenagens e Datas Comemorativas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570117",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3017982",
+      "votes": [
+        {
+          "id": "2661831-8",
+          "date": "2026-12-09",
+          "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661831-8"
+        },
+        {
+          "id": "2570117-22",
+          "date": "2026-03-11",
+          "description": "Aprovado o Parecer.",
+          "organ": "CCULT",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2570117-22"
+        }
+      ],
+      "sourceHash": "d63855c3e6f99d8492ec773eea68c3e1574c81313f56561f399d7082b0f3c4d7",
       "summary": null
     },
     {
@@ -11127,11 +11577,11 @@
       "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
       "presentedAt": "2024-09-09T17:53",
       "status": {
-        "dataHora": "2026-12-09T18:11",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Recebimento - Relator(a)",
-        "siglaOrgao": "MESA",
-        "despacho": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Airton Faleiro (PT/PA -Fdr PT-PCdoB-PV)."
+        "dataHora": "2026-12-10T00:00",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Encerramento de Prazo",
+        "siglaOrgao": "CTRAB",
+        "despacho": "Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 26/11/2026 a 10/12/2026). Não foram apresentadas emendas ao substitutivo."
       },
       "authors": [
         {
@@ -11192,11 +11642,11 @@
       "ementa": "Institui a Política Nacional para as Comissões de Apoio à Cinematografia (film commissions).",
       "presentedAt": "2024-04-23T12:34",
       "status": {
-        "dataHora": "2026-11-27T00:00",
-        "descricaoSituacao": "Aguardando Recurso",
-        "descricaoTramitacao": "Abertura de Prazo",
+        "dataHora": "2026-12-10T00:00",
+        "descricaoSituacao": "Aguardando Envio à Redação Final",
+        "descricaoTramitacao": "Encerramento de Prazo",
         "siglaOrgao": "MESA",
-        "despacho": "Prazo para apresentação de recurso, nos termos do § 1º do art. 58 combinado com o § 2º do art. 132 do RICD (5 sessões a partir de 30/11/2026)."
+        "despacho": "Encerramento automático do Prazo de Recurso 10/12/2026. Não foram apresentados recursos."
       },
       "authors": [
         {
@@ -12266,11 +12716,11 @@
       "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
       "presentedAt": "2023-10-09T13:11",
       "status": {
-        "dataHora": "2026-12-01T00:00",
-        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
-        "descricaoTramitacao": "Expedição de Documento",
-        "siglaOrgao": "MESA",
-        "despacho": "Remessa ao Senado Federal por meio do Of. nº 280/2026/SGM-P."
+        "dataHora": "2026-12-10T17:38",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Devolução à CCP",
+        "siglaOrgao": "CFT",
+        "despacho": "Devolução à CCP"
       },
       "authors": [
         {
@@ -12424,11 +12874,11 @@
       "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
       "presentedAt": "2023-05-11T15:36",
       "status": {
-        "dataHora": "2026-12-08T00:00",
-        "descricaoSituacao": "Aguardando Autógrafos na Mesa",
-        "descricaoTramitacao": "Recebimento - Redação Final",
-        "siglaOrgao": "MESA",
-        "despacho": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Benes Leocádio (UNIÃO/RN)."
+        "dataHora": "2026-12-10T16:19",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Devolução à CCP",
+        "siglaOrgao": "CFT",
+        "despacho": "Devolução à CCP"
       },
       "authors": [
         {
@@ -12510,7 +12960,7 @@
       "status": {
         "dataHora": "2026-12-08T14:30",
         "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Aprovação do Parecer",
+        "descricaoTramitacao": "Aprovação da Redação Final",
         "siglaOrgao": "CCJC",
         "despacho": "Aprovada a Redação Final, apresentaram votos em separado os Deputados Rosangela Moro e Capitão Alden."
       },
@@ -12854,11 +13304,11 @@
       "ementa": "Reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari.",
       "presentedAt": "2022-07-11T18:00",
       "status": {
-        "dataHora": "2026-12-01T00:00",
-        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
-        "descricaoTramitacao": "Expedição de Documento",
-        "siglaOrgao": "MESA",
-        "despacho": "Remessa ao Senado Federal por meio do Of. nº 277/2026/SGM-P."
+        "dataHora": "2026-12-10T18:08",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Devolução à CCP",
+        "siglaOrgao": "CFT",
+        "despacho": "Devolução à CCP"
       },
       "authors": [
         {
@@ -13006,17 +13456,80 @@
       "summary": null
     },
     {
+      "id": 2285123,
+      "label": "PL 1993/2021",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.426, de 30 de março de 2017, para dispor sobre método de esterilização de caninos e felinos domésticos de vida livre.",
+      "presentedAt": "2021-05-28T11:56",
+      "status": {
+        "dataHora": "2026-12-09T13:55",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "siglaOrgao": "PLEN",
+        "despacho": "Aprovado o requerimento nº 4577/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 1993/2021."
+      },
+      "authors": [
+        {
+          "name": "Marx Beltrão",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285123",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2020262",
+      "votes": [
+        {
+          "id": "2285123-25",
+          "date": "2026-12-09",
+          "description": "Realizar o encaminhamento do PL-1993/2021 à CMADS (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "organ": "CCP",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-25"
+        },
+        {
+          "id": "2285123-24",
+          "date": "2026-12-09",
+          "description": "Realizar o encaminhamento do PL-1993/2021 à CSAUDE (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "organ": "CCP",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-24"
+        },
+        {
+          "id": "2285123-23",
+          "date": "2026-12-09",
+          "description": "Realizar o encaminhamento do PL-1993/2021 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "organ": "CCP",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-23"
+        },
+        {
+          "id": "2660852-8",
+          "date": "2026-12-09",
+          "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660852-8"
+        }
+      ],
+      "sourceHash": "4aa1a4de7ce7ede3a54e4c5723ad1783b1651febb42077ab58053007c9c69c77",
+      "summary": null
+    },
+    {
       "id": 2270540,
       "label": "PL 504/2021",
       "type": "Projeto de Lei",
       "ementa": "Cria a Política Nacional de Residência em Área Profissional da Saúde.",
       "presentedAt": "2021-02-19T17:13",
       "status": {
-        "dataHora": "2026-11-17T00:00",
-        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
-        "descricaoTramitacao": "Expedição de Documento",
-        "siglaOrgao": "MESA",
-        "despacho": "Remessa ao Senado Federal por meio do Of. nº 257/2026/SGM-P."
+        "dataHora": "2026-12-10T18:30",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Devolução à CCP",
+        "siglaOrgao": "CFT",
+        "despacho": "Devolução à CCP"
       },
       "authors": [
         {
@@ -13122,11 +13635,11 @@
       "ementa": "Dispõe sobre medidas de garantia da equidade na atenção integral à saúde da população negra em casos de epidemias ou pandemias, surtos provocados por doenças contagiosas ou durante a decretação de Estado de Calamidade Pública.",
       "presentedAt": "2020-05-21T14:46",
       "status": {
-        "dataHora": "2026-12-01T00:00",
-        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
-        "descricaoTramitacao": "Expedição de Documento",
-        "siglaOrgao": "MESA",
-        "despacho": "Remessa ao Senado Federal por meio do Of. nº 276/2026/SGM-P."
+        "dataHora": "2026-12-10T18:10",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Devolução à CCP",
+        "siglaOrgao": "CFT",
+        "despacho": "Devolução à CCP"
       },
       "authors": [
         {
@@ -13479,11 +13992,11 @@
       "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação - LDB), para dispor sobre educação em tempo integral.",
       "presentedAt": "2015-02-26T11:02",
       "status": {
-        "dataHora": "2026-12-01T00:00",
-        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
-        "descricaoTramitacao": "Expedição de Documento",
-        "siglaOrgao": "MESA",
-        "despacho": "Remessa ao Senado Federal por meio do Of. nº 282/2026/SGM-P."
+        "dataHora": "2026-12-10T18:22",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Devolução à CCP",
+        "siglaOrgao": "CFT",
+        "despacho": "Devolução à CCP"
       },
       "authors": [
         {

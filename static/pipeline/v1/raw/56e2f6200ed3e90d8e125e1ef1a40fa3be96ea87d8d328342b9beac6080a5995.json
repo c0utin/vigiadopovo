@@ -1,0 +1,97 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2025-08-20",
+      "dataHoraRegistro": "2025-08-20T11:24:10",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2361928-39",
+      "idEvento": 77668,
+      "idOrgao": 2017,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-08-20T09:26",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2525/2023",
+          "id": 2549868,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549868"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2025-08-20T09:26",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2525/2023-Requerimento de Retirada de Matéria da Pauta - PL 2525/2023",
+          "id": 2549871,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549871"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-08-20T09:04",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2525/2023",
+          "id": 2549826,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549826"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2025-08-20T09:04",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2525/2023-Requerimento de Retirada de Matéria da Pauta - PL 2525/2023",
+          "id": 2549828,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549828"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-08-18T15:38",
+          "ementa": "Parecer da Relatora, Dep. Yandra Moura (UNIÃO-SE), pela aprovação deste, com emenda da Comissão de Minas e Energia.",
+          "id": 2548855,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2548855"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2023,
+          "codTipo": 139,
+          "dataApresentacao": "2023-05-11T15:36",
+          "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+          "id": 2361928,
+          "numero": 2525,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928"
+        }
+      ],
+      "siglaOrgao": "CINDRE",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2025-08-18T15:52:01",
+        "descricao": "Parecer da Relatora, Dep. Yandra Moura (UNIÃO-SE), pela aprovação deste, com emenda da Comissão de Minas e Energia.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2548855"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-39",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/77668",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2017"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-39",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:47:39.841Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-39"
+}

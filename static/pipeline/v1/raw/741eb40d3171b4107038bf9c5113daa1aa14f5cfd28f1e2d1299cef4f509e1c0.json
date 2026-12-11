@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Iza Arruda",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220670"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:47:38.439Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/autores"
+}

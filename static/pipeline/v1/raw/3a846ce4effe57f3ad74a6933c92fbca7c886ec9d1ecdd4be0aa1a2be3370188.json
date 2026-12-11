@@ -1,0 +1,30 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Gilson Marques",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204365"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Luiz Lima",
+        "ordemAssinatura": 2,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204455"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664029/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:43:19.470Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664029/autores"
+}

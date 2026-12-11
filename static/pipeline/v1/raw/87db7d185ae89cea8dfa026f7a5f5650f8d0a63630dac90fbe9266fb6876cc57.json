@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-09T14:45",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Denomina “Viaduto Engenheiro Mário Carneiro da Costa” o viaduto localizado no entroncamento da BR-230 com a BR-412, no Município de Pocinhos, Estado da Paraíba.",
+      "ementaDetalhada": null,
+      "id": 2663834,
+      "justificativa": null,
+      "keywords": "denominação; Viaduto; Interseção rodoviária; Pocinhos (PB); Paraíba; Engenheiro; Homenagem póstuma; Logradouro público",
+      "numero": 6228,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-09T14:45",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6228/2026 (Projeto de Lei), pelo Deputado Romero Rodrigues (PODE/PB), que \"Denomina “Viaduto Engenheiro Mário Carneiro da Costa” o viaduto localizado no entroncamento da BR-230 com a BR-412, no Município de Pocinhos, Estado da Paraíba\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213199",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:43:21.721Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834"
+}

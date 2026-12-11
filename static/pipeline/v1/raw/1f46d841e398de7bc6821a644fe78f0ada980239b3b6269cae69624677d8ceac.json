@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-17T11:24",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Denomina “Rodovia Marconi Malagoli” trecho da rodovia BR-365 em toda sua extensão no estado de Minas Gerais, entre o município de Montes Claros (MG) e a divisa com Goiás.",
+      "ementaDetalhada": null,
+      "id": 2654412,
+      "justificativa": null,
+      "keywords": "denominação; Rodovia; Pessoa homenageada; Produtor rural; Trecho rodoviário; Montes Claros (MG); Minas Gerais; Divisão territorial; Goiás; Homenagem póstuma; Logradouro público",
+      "numero": 5876,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 907,
+        "codTipoTramitacao": "500",
+        "dataHora": "2026-12-07T08:53",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "despacho": "Recebimento pelo(a) CVT.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 13,
+        "siglaOrgao": "CVT",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2016",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654412",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654412/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196988",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654412",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:45:30.060Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654412"
+}

@@ -1,0 +1,107 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-02",
+      "dataHoraRegistro": "2026-12-02T21:56:48",
+      "dataHoraUltimaAberturaVotacao": "2026-12-02T21:49:41",
+      "descUltimaAberturaVotacao": "Votação em turno único.",
+      "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.621, de 2023, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+      "efeitosRegistrados": [],
+      "id": "2405324-63",
+      "idEvento": 85597,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-12-02T21:41",
+          "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias com crianças e adolescentes com câncer.",
+          "id": 2661751,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661751"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-02T21:35",
+          "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias com crianças e adolescentes com câncer.",
+          "id": 2661749,
+          "numero": 2,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661749"
+        },
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-02T13:55",
+          "ementa": "Leitura realizada em Plenário pela Dep. Erika Kokay (PT/DF) do parecer da Relatora pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.621, de 2023, e do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (CPASF), na forma do Substitutivo de técnica legislativa adotado.",
+          "id": 2661750,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661750"
+        },
+        {
+          "ano": 0,
+          "codTipo": 197,
+          "dataApresentacao": "2026-12-02T00:00",
+          "ementa": "Redação Final ao PL 5621/2023",
+          "id": 2663013,
+          "numero": 1,
+          "siglaTipo": "RDF",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663013"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-11-17T16:52",
+          "ementa": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças e adolescentes e com pessoas com câncer",
+          "id": 2654767,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654767"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-08-27T16:36",
+          "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime de urgência do Projeto de Lei nº 5.621, de 2023.",
+          "id": 2644738,
+          "numero": 4127,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2644738"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2023,
+          "codTipo": 139,
+          "dataApresentacao": "2023-11-21T22:04",
+          "ementa": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças e adolescentes e com pessoas com câncer",
+          "id": 2405324,
+          "numero": 5621,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405324"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-02T21:41:48",
+        "descricao": "Leitura realizada em Plenário pela Dep. Erika Kokay (PT/DF) do parecer da Relatora pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.621, de 2023, e do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (CPASF), na forma do Substitutivo de técnica legislativa adotado.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661750"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-63",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-63",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:47:32.683Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-63"
+}

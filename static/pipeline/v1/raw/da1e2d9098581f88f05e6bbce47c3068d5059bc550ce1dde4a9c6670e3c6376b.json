@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Laura Carneiro",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664382/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:48:15.794Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664382/autores"
+}

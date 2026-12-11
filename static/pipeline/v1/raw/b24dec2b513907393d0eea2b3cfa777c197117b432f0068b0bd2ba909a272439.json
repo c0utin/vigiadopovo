@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:04:02",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2661831-8",
+        "proposicaoObjeto": "REQ 4613/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661831-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85690",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661831"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:02:09",
+        "descricao": "Realizar o encaminhamento do PL-5325/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2646260-18",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2646260-18",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:02:09",
+        "descricao": "Realizar o encaminhamento do PL-5325/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2646260-17",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2646260-17",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:02:09",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2662729-8",
+        "proposicaoObjeto": "REQ 4637/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662729-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85690",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662729"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:00:03",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2662338-8",
+        "proposicaoObjeto": "REQ 4628/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662338-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85690",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662338"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-09T23:57:55",
+        "descricao": "Realizar o encaminhamento do PL-1993/2021 à CMADS (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2285123-25",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-25",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-09T23:57:55",
+        "descricao": "Realizar o encaminhamento do PL-1993/2021 à CSAUDE (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2285123-24",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-24",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-09T23:57:55",
+        "descricao": "Realizar o encaminhamento do PL-1993/2021 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2285123-23",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-23",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-10&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-10&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=2&itens=8",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-10&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=8",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-10&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=109&itens=8",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:43:16.618Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-10&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}

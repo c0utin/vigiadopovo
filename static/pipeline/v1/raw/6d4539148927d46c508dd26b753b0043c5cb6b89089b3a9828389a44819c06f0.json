@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-04T09:57",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências.",
+      "ementaDetalhada": null,
+      "id": 2662227,
+      "justificativa": null,
+      "keywords": "Norma geral; treinamento; Educação e formação profissional; Educação continuada; acreditação; Guarda municipal; Polícia municipal; Carreira policial; Saúde ocupacional; Avaliação psicológica",
+      "numero": 6115,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": 1200,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-04T09:57",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6115/2026 (Projeto de Lei), pelo Deputado Capitão Augusto (PL/SP), que \"Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213529"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210415",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:43:51.142Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227"
+}

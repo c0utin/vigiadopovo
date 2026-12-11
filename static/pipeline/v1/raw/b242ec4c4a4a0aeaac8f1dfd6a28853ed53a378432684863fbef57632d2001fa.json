@@ -1,0 +1,157 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-03",
+      "dataHoraRegistro": "2026-12-03T17:57:54",
+      "dataHoraUltimaAberturaVotacao": "2026-12-03T17:53:41",
+      "descUltimaAberturaVotacao": "Votação em turno único.",
+      "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.",
+      "efeitosRegistrados": [],
+      "id": "2462635-67",
+      "idEvento": 85631,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-03T17:09",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3965/2024",
+          "id": 2662104,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662104"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-03T17:09",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3965/2024-Requerimento de Retirada de Matéria da Pauta - PL 3965/2024",
+          "id": 2662105,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662105"
+        },
+        {
+          "ano": 0,
+          "codTipo": 892,
+          "dataApresentacao": "2026-12-03T17:09",
+          "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 3965/2024",
+          "id": 2662106,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662106"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1041,
+          "dataApresentacao": "2026-12-03T17:09",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 3965/2024-Requerimento de Adiamento da Discussão Matéria Urgente - PL 3965/2024",
+          "id": 2662107,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662107"
+        },
+        {
+          "ano": 0,
+          "codTipo": 467,
+          "dataApresentacao": "2026-12-03T17:09",
+          "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 3965/2024",
+          "id": 2662108,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662108"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1043,
+          "dataApresentacao": "2026-12-03T17:09",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 3965/2024-Requerimento de Adiamento da Votação Matéria Urgente - PL 3965/2024",
+          "id": 2662109,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662109"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2026-12-03T17:09",
+          "ementa": "Requerimento de Votação Nominal - PL 3965/2024",
+          "id": 2662110,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662110"
+        },
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-03T11:00",
+          "ementa": "Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo.",
+          "id": 2662155,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662155"
+        },
+        {
+          "ano": 0,
+          "codTipo": 197,
+          "dataApresentacao": "2026-12-03T00:00",
+          "ementa": "Redação Final ao PL 3965/2024",
+          "id": 2662599,
+          "numero": 1,
+          "siglaTipo": "RDF",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662599"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-11-11T13:42",
+          "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação.",
+          "id": 2652836,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652836"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-11-10T12:06",
+          "ementa": "Requer regime de urgência na apreciação do Projeto de Lei n° 3965/2024, que “Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação”.",
+          "id": 2651995,
+          "numero": 4416,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651995"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 139,
+          "dataApresentacao": "2024-10-15T21:21",
+          "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+          "id": 2462635,
+          "numero": 3965,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-03T17:47:46",
+        "descricao": "Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:\r\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662155"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-67",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85631",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-67",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:47:01.083Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-67"
+}

@@ -1,0 +1,19 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 34,
+        "relevancia": 0,
+        "tema": "Administração Pública"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660119/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:44:30.529Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660119/temas"
+}

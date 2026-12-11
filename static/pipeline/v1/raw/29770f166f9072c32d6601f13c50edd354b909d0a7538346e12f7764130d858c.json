@@ -1,0 +1,147 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 0,
+      "data": "2026-12-03",
+      "dataHoraRegistro": "2026-12-03T17:39:26",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Rejeitado o Requerimento.",
+      "efeitosRegistrados": [],
+      "id": "2629121-26",
+      "idEvento": 85631,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-03T17:18",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2653/2026",
+          "id": 2662128,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662128"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-03T17:18",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2653/2026-Requerimento de Retirada de Matéria da Pauta - PL 2653/2026",
+          "id": 2662129,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662129"
+        },
+        {
+          "ano": 0,
+          "codTipo": 467,
+          "dataApresentacao": "2026-12-03T17:18",
+          "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 2653/2026",
+          "id": 2662130,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662130"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1043,
+          "dataApresentacao": "2026-12-03T17:18",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 2653/2026-Requerimento de Adiamento da Votação Matéria Urgente - PL 2653/2026",
+          "id": 2662131,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662131"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2026-12-03T17:18",
+          "ementa": "Requerimento de Votação Nominal - PL 2653/2026",
+          "id": 2662132,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662132"
+        },
+        {
+          "ano": 0,
+          "codTipo": 892,
+          "dataApresentacao": "2026-12-03T17:12",
+          "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 2653/2026",
+          "id": 2662111,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662111"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1041,
+          "dataApresentacao": "2026-12-03T17:12",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 2653/2026-Requerimento de Adiamento da Discussão Matéria Urgente - PL 2653/2026",
+          "id": 2662113,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662113"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-03T13:16",
+          "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+          "id": 2661950,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661950"
+        },
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-03T11:00",
+          "ementa": "Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela: • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026.",
+          "id": 2662125,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662125"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-06-09T16:44",
+          "ementa": "Requer a urgência do PL 2653/2026 , que dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+          "id": 2630670,
+          "numero": 3404,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630670"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 139,
+          "dataApresentacao": "2026-05-28T18:32",
+          "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+          "id": 2629121,
+          "numero": 2653,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-03T17:20:42",
+        "descricao": "Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela:\r\n• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.\r\n• Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662125"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-26",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85631",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-26",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:46:35.539Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-26"
+}

@@ -1,5 +1,41 @@
 [
   {
+    "id": 2664044,
+    "sourceHash": "417ca013b240673dc0f5362bdfda90ff362a8db825e2eb8d870b1b54308e96db",
+    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044"
+  },
+  {
+    "id": 2664029,
+    "sourceHash": "10b325ec64ca34c7a987b4dd9f979f21fae5bc95e077f0a6dde7c04dda66dd20",
+    "ementa": "Altera a Lei nº 8.894, de 21 de junho de 1994, para vedar a majoração, por ato do Poder Executivo, das alíquotas do Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários (IOF) incidente sobre operações cujos rendimentos ou ganhos sejam isentos do imposto sobre a renda.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664029"
+  },
+  {
+    "id": 2663896,
+    "sourceHash": "b21bae938e6b20059985dac9eccaccb22ee2487f7ceabd3c52afbb516144b790",
+    "ementa": "Altera a Lei nº 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), para dispor sobre a educação midiática antirracista e o enfrentamento ao racismo algorítmico e à desinformação de cunho racial.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896"
+  },
+  {
+    "id": 2663834,
+    "sourceHash": "4cfa3d8e59b24f0920136e80579204bd0ae84b52811a95d2fb41a888072cf5a0",
+    "ementa": "Denomina “Viaduto Engenheiro Mário Carneiro da Costa” o viaduto localizado no entroncamento da BR-230 com a BR-412, no Município de Pocinhos, Estado da Paraíba.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834"
+  },
+  {
+    "id": 2663748,
+    "sourceHash": "643f0790728bd2f2f3542f2477a583f0a7ca877c72e65d8de0c5c067f7d4950c",
+    "ementa": "Altera as Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, para dispor que o aposentado pelo Regime Geral de Previdência Social – RGPS que exerce ou volte a exercer atividade abrangida por este Regime fica dispensado das respectivas contribuições.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663748"
+  },
+  {
+    "id": 2663747,
+    "sourceHash": "b74e62831ff75332106a481e5855f84bc7b0f35b91c8630f442250fbcf66788b",
+    "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança da sociedade e do Estado, e assegurar a transparência das informações relativas à aplicação de recursos públicos.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663747"
+  },
+  {
     "id": 2663053,
     "sourceHash": "b7db7a5e51b12d97ad3dfb69ccee20a54d9ba2c48622e582c18a3e6bc3975f54",
     "ementa": "Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar.",
@@ -960,6 +996,12 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515534"
   },
   {
+    "id": 2476625,
+    "sourceHash": "0f20a6b1b0d9fa7ad6e019f5c9f25ed1bb086e6b25d4740d8d4a13a1d497f1e9",
+    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625"
+  },
+  {
     "id": 2462635,
     "sourceHash": "e98206da3299e3bcc5c060a16b841904cdfe5e5977100635c36a9736667cae38",
     "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
@@ -970,6 +1012,18 @@
     "sourceHash": "a17baad97bdb711b498fd944f7b4d9eabd7e70f4abf9bb4db2af6703996060be",
     "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
+  },
+  {
+    "id": 2458624,
+    "sourceHash": "885a53147302273c906412d4bcd6afc0d637b14f52479d96080e49312b6d99c2",
+    "ementa": "Dispõe sobre criação, regulamentação e medidas de valorização, proteção e promoção da profissão de Brigadistas Florestais.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458624"
+  },
+  {
+    "id": 2457270,
+    "sourceHash": "8c564b9670814b9f6ef38ab1b04f4be41bcb3078b07f0aeb364ae8264a43895d",
+    "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270"
   },
   {
     "id": 2428685,
@@ -1012,6 +1066,12 @@
     "sourceHash": "447773991efe6cdf482988748431bb22692931311a754fc7bce213ba5b5f662e",
     "ementa": "Dá ao túnel que conecta os anexos II e IV da Câmara dos Deputados a denominação José Richa.",
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2389679"
+  },
+  {
+    "id": 2361928,
+    "sourceHash": "63e48f2c754dc67cf832daf6c29033cd85d3c1f03fb5efd983431bf935d8d073",
+    "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928"
   },
   {
     "id": 2338753,
@@ -1080,63 +1140,63 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/606005"
   },
   {
-    "id": 2664044,
-    "sourceHash": "417ca013b240673dc0f5362bdfda90ff362a8db825e2eb8d870b1b54308e96db",
-    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044"
+    "id": 2664406,
+    "sourceHash": "9237701d682159d7eafd6acebe9a9b6da7d54367d39332d7a3d92dc845643bc2",
+    "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406"
   },
   {
-    "id": 2664029,
-    "sourceHash": "10b325ec64ca34c7a987b4dd9f979f21fae5bc95e077f0a6dde7c04dda66dd20",
-    "ementa": "Altera a Lei nº 8.894, de 21 de junho de 1994, para vedar a majoração, por ato do Poder Executivo, das alíquotas do Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários (IOF) incidente sobre operações cujos rendimentos ou ganhos sejam isentos do imposto sobre a renda.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664029"
+    "id": 2664382,
+    "sourceHash": "3be4965cf640304c44c05c377cbce2cf959d32a3662455f772b8db947bd12c3b",
+    "ementa": "Institui o Programa Nacional de Conversão de Pastagens Degradadas em Sistemas de Produção Agropecuários e Florestais Sustentáveis (PNCPD).",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664382"
   },
   {
-    "id": 2663896,
-    "sourceHash": "b21bae938e6b20059985dac9eccaccb22ee2487f7ceabd3c52afbb516144b790",
-    "ementa": "Altera a Lei nº 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), para dispor sobre a educação midiática antirracista e o enfrentamento ao racismo algorítmico e à desinformação de cunho racial.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663896"
+    "id": 2664370,
+    "sourceHash": "5bdde6b06a628b70763a8fe9b4ce9c1da44e14594d05ff443c8ecffb4682d701",
+    "ementa": "Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS).",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370"
   },
   {
-    "id": 2663834,
-    "sourceHash": "4cfa3d8e59b24f0920136e80579204bd0ae84b52811a95d2fb41a888072cf5a0",
-    "ementa": "Denomina “Viaduto Engenheiro Mário Carneiro da Costa” o viaduto localizado no entroncamento da BR-230 com a BR-412, no Município de Pocinhos, Estado da Paraíba.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663834"
+    "id": 2664337,
+    "sourceHash": "f3f1022d0a943ba7051ae2ec09063436dd8c1f0c2bea9880dc3d6583217d258a",
+    "ementa": "Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664337"
   },
   {
-    "id": 2663748,
-    "sourceHash": "643f0790728bd2f2f3542f2477a583f0a7ca877c72e65d8de0c5c067f7d4950c",
-    "ementa": "Altera as Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, para dispor que o aposentado pelo Regime Geral de Previdência Social – RGPS que exerce ou volte a exercer atividade abrangida por este Regime fica dispensado das respectivas contribuições.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663748"
+    "id": 2664293,
+    "sourceHash": "71e95850cf6ab9737c03631203bd5b36f9a68e5998d7af5b08a06dfeaaca7b37",
+    "ementa": "Altera a Lei nº 11.952, de 25 de junho de 2009, Lei nº 4.947, de 6 de abril de 1966, e a Lei 9.393, de 19 de dezembro de 1996 para admitir a regularização fundiária de ocupante que seja proprietário de imóvel rural recebido por doação de ascendente ou por herança.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293"
   },
   {
-    "id": 2663747,
-    "sourceHash": "b74e62831ff75332106a481e5855f84bc7b0f35b91c8630f442250fbcf66788b",
-    "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança da sociedade e do Estado, e assegurar a transparência das informações relativas à aplicação de recursos públicos.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663747"
+    "id": 2664251,
+    "sourceHash": "358700709777b18d643b563af1684054b45c02c011cc85dd56b47aa56326a067",
+    "ementa": "Institui o Dia Nacional da Mãe Atípica, a ser celebrado anualmente no dia 30 de novembro.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664251"
   },
   {
-    "id": 2476625,
-    "sourceHash": "0f20a6b1b0d9fa7ad6e019f5c9f25ed1bb086e6b25d4740d8d4a13a1d497f1e9",
-    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625"
+    "id": 2570117,
+    "sourceHash": "d63855c3e6f99d8492ec773eea68c3e1574c81313f56561f399d7082b0f3c4d7",
+    "ementa": "Institui o Dia Nacional das Mulheres no Setor Marítimo",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117"
   },
   {
-    "id": 2361928,
-    "sourceHash": "63e48f2c754dc67cf832daf6c29033cd85d3c1f03fb5efd983431bf935d8d073",
-    "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928"
+    "id": 2646260,
+    "sourceHash": "28a1eb093bb2a068bad076b281d8bcca33f0355144fccc3a5d78e3f2f037c555",
+    "ementa": "Altera o art. 149-A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tornar crime o aliciamento ou recrutamento de pessoa com a finalidade de combate em conflito armado.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260"
   },
   {
-    "id": 2457270,
-    "sourceHash": "8c564b9670814b9f6ef38ab1b04f4be41bcb3078b07f0aeb364ae8264a43895d",
-    "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270"
+    "id": 2646595,
+    "sourceHash": "402ad20d8e0f6e69d0df4d97caf655297e033cb6fcea1831cb89f8a6cdd13ca0",
+    "ementa": "Dispõe, no âmbito federal, sobre a conversão de multa ambiental em serviços de preservação, de melhoria e de recuperação da qualidade do meio ambiente.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595"
   },
   {
-    "id": 2458624,
-    "sourceHash": "885a53147302273c906412d4bcd6afc0d637b14f52479d96080e49312b6d99c2",
-    "ementa": "Dispõe sobre criação, regulamentação e medidas de valorização, proteção e promoção da profissão de Brigadistas Florestais.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458624"
+    "id": 2285123,
+    "sourceHash": "4aa1a4de7ce7ede3a54e4c5723ad1783b1651febb42077ab58053007c9c69c77",
+    "ementa": "Altera a Lei nº 13.426, de 30 de março de 2017, para dispor sobre método de esterilização de caninos e felinos domésticos de vida livre.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123"
   }
 ]

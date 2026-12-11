@@ -1,0 +1,40 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:04:02",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2661831-8",
+        "proposicaoObjeto": "REQ 4613/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661831-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85690",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661831"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-03-11",
+        "dataHoraRegistro": "2026-03-11T14:06:04",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2570117-22",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCULT",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2570117-22",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81205",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/536996",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:48:20.293Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117/votacoes"
+}

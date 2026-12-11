@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-04T16:44",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
+      "ementaDetalhada": null,
+      "id": 2662395,
+      "justificativa": null,
+      "keywords": "alteração; Lei federal; Política Nacional de Busca de Pessoas Desaparecidas; prioridade; Sistema de alerta; localização; Criança; Adolescente; Sequestro; Reconhecimento facial; Cadastro Nacional de Pessoas Desaparecidas (CNPD); Relatório de impacto à proteção de dados pessoais; Câmera de segurança; Videomonitoramento",
+      "numero": 6125,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": 1200,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-04T16:44",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6125/2026 (Projeto de Lei), pelo Deputado Fábio Teruel (MDB/SP), que \"Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214207"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210797",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:43:43.284Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662395"
+}

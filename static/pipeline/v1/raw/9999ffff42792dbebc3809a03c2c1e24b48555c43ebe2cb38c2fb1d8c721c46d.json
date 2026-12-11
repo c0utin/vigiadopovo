@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-09-09T13:44",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera o art. 149-A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tornar crime o aliciamento ou recrutamento de pessoa com a finalidade de combate em conflito armado.",
+      "ementaDetalhada": null,
+      "id": 2646260,
+      "justificativa": null,
+      "keywords": "alteração; Código Penal (1940); Tráfico de pessoas; Crime contra a liberdade pessoal; Crime contra a liberdade individual; recrutamento; Aliciamento; Pessoa ameaçada; finalidade; combate; Conflito armado",
+      "numero": 5325,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 924,
+        "codTipoTramitacao": "196",
+        "dataHora": "2026-12-09T13:55",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "despacho": "Aprovado o requerimento nº 4637/2026, Dos Srs. Augusto Coutinho e Rodrigo Gambale, que solicita urgência (art. 155) para o PL 5325/2026.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 16,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179262",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:48:21.074Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260"
+}

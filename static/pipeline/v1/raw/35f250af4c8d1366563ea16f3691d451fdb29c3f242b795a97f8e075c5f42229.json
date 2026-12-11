@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-07T18:26",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC.",
+      "ementaDetalhada": null,
+      "id": 2662627,
+      "justificativa": null,
+      "keywords": "alteração; lei federal; Empresa; Locação; Veículo automotor; ausência; Condutor; contribuição compulsória; destinação; Serviço Social do Comércio (Sesc); Serviço Nacional de Aprendizagem do Comércio (Senac); Setor rodoviário; Setor de transporte",
+      "numero": 6154,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-07T18:26",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6154/2026 (Projeto de Lei), pelo Deputado Luiz Gastão (PSD/CE), que \"Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211346",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:43:32.140Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627"
+}

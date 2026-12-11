@@ -1,0 +1,237 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2025-09-17",
+      "dataHoraRegistro": "2025-09-17T11:20:25",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2476625-33",
+      "idEvento": 79122,
+      "idOrgao": 2004,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-09-17T10:04",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2561701,
+          "numero": 13,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561701"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2025-09-17T10:04",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 4734/2024-Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2561719,
+          "numero": 14,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561719"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-08-27T10:24",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2553425,
+          "numero": 10,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2553425"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2025-08-27T10:24",
+          "ementa": "Requerimento de Votação Nominal - PL 4734/2024",
+          "id": 2553461,
+          "numero": 11,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2553461"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2025-08-27T10:24",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 4734/2024-Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2553485,
+          "numero": 12,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2553485"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-08-20T10:15",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2550063,
+          "numero": 8,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2550063"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2025-08-20T10:15",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 4734/2024-Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2550064,
+          "numero": 9,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2550064"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2025-08-19T15:27",
+          "ementa": "",
+          "id": 2549465,
+          "numero": 2,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549465"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-08-19T12:42",
+          "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+          "id": 2549412,
+          "numero": 2,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549412"
+        },
+        {
+          "ano": 0,
+          "codTipo": 329,
+          "dataApresentacao": "2025-08-06T10:33",
+          "ementa": "Requerimento de Adiamento da Discussão - PL 4734/2024",
+          "id": 2540683,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540683"
+        },
+        {
+          "ano": 0,
+          "codTipo": 336,
+          "dataApresentacao": "2025-08-06T10:33",
+          "ementa": "Requerimento de Adiamento da Votação - PL 4734/2024",
+          "id": 2540690,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540690"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1040,
+          "dataApresentacao": "2025-08-06T10:33",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão - PL 4734/2024-Requerimento de Adiamento da Discussão - PL 4734/2024",
+          "id": 2540717,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540717"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1042,
+          "dataApresentacao": "2025-08-06T10:33",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Votação - PL 4734/2024-Requerimento de Adiamento da Votação - PL 4734/2024",
+          "id": 2540732,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540732"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-08-06T10:20",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2540631,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540631"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2025-08-06T10:20",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 4734/2024-Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2540737,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540737"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-08-06T08:55",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 4734/2024",
+          "id": 2540090,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2540090"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2025-06-13T19:00",
+          "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+          "id": 2525648,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2525648"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-06-13T19:00",
+          "ementa": "Parecer do Relator, Dep. Márcio Marinho (REPUBLIC-BA), pela aprovação deste, da Emenda 1/2025 da CDC, apresentada ao Projeto, e do PL 593/2025, apensado, com substitutivo.",
+          "id": 2525637,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2525637"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 130,
+          "dataApresentacao": "2025-04-28T20:44",
+          "ementa": "COMISSÃO DE DEFESA DO CONSUMIDOR\n\nPROJETO DE LEI Nº 4.734, DE 2024\n\nAltera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.\nEMENDA SUBSTITUTIVA",
+          "id": 2501606,
+          "numero": 1,
+          "siglaTipo": "EMC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2501606"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 139,
+          "dataApresentacao": "2024-12-06T11:30",
+          "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+          "id": 2476625,
+          "numero": 4734,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625"
+        }
+      ],
+      "siglaOrgao": "CDC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2025-08-19T15:28:44",
+        "descricao": "Parecer do Relator, Dep. Márcio Marinho (REPUBLIC-BA), pela aprovação deste, da Emenda 1/2025 da CDC, e do PL 593/2025, apensado, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549412"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-33",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/79122",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2004"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-33",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:46:59.600Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476625-33"
+}

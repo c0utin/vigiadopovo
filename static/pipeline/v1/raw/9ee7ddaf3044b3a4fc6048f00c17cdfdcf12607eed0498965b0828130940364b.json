@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 40000,
+        "nome": "Senado Federal - Soraya Thronicke",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Órgão do Poder Legislativo",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/78"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:48:22.079Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595/autores"
+}

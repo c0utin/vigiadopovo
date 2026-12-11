@@ -1,0 +1,29 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 61,
+        "relevancia": 0,
+        "tema": "Viação, Transporte e Mobilidade"
+      },
+      {
+        "codTema": 44,
+        "relevancia": 1,
+        "tema": "Direitos Humanos e Minorias"
+      },
+      {
+        "codTema": 34,
+        "relevancia": 2,
+        "tema": "Administração Pública"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:43:19.065Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044/temas"
+}

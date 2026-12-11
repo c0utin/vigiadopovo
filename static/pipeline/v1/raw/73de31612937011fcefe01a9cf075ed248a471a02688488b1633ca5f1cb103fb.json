@@ -1,0 +1,29 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 44,
+        "relevancia": 0,
+        "tema": "Direitos Humanos e Minorias"
+      },
+      {
+        "codTema": 72,
+        "relevancia": 1,
+        "tema": "Homenagens e Datas Comemorativas"
+      },
+      {
+        "codTema": 56,
+        "relevancia": 2,
+        "tema": "Saúde"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664251/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-11T02:48:19.618Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664251/temas"
+}
