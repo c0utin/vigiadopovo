@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-10T14:18",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 11.952, de 25 de junho de 2009, Lei nº 4.947, de 6 de abril de 1966, e a Lei 9.393, de 19 de dezembro de 1996 para admitir a regularização fundiária de ocupante que seja proprietário de imóvel rural recebido por doação de ascendente ou por herança.",
+      "ementaDetalhada": null,
+      "id": 2664293,
+      "justificativa": null,
+      "keywords": "alteração; Lei do ITR e Pagamento das Dívidas por Títulos da Dívida Agrária (1996); Lei federal; Regularização fundiária rural; Amazônia Legal; Terras públicas; União; Imóvel rural; Doação; Herança; Ata notarial; Tabelião de notas; Condição resolutiva; Certificado de Cadastro de Imóveis Rurais (CCIR); Imposto sobre a Propriedade Territorial Rural (ITR); Cláusula de inalienabilidade; Usucapião; Instituto Nacional de Colonização e Reforma Agrária (INCRA)",
+      "numero": 6242,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-10T14:18",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6242/2026 (Projeto de Lei), pelo Deputado Lucio Mosquini (PL/RO), que \"Altera a Lei nº 11.952, de 25 de junho de 2009, Lei nº 4.947, de 6 de abril de 1966, e a Lei 9.393, de 19 de dezembro de 1996 para admitir a regularização fundiária de ocupante que seja proprietário de imóvel rural recebido por doação de ascendente ou por herança\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214170",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:34:34.880Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293"
+}

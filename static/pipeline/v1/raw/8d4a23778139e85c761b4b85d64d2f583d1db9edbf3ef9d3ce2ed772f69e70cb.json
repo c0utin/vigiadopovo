@@ -1,0 +1,19 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 61,
+        "relevancia": 0,
+        "tema": "Viação, Transporte e Mobilidade"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660076/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:35:29.344Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660076/temas"
+}

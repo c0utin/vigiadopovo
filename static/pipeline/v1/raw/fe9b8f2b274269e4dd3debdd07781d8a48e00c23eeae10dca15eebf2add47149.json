@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-08T17:21",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Dispõe sobre o acesso de estudantes com deficiência a tecnologia assistiva e a materiais didáticos acessíveis.",
+      "ementaDetalhada": null,
+      "id": 2663041,
+      "justificativa": null,
+      "keywords": "Rede pública de ensino; Empréstimo; Recursos didáticos; formato acessível; Tecnologia assistiva; Aluno com deficiência; Língua Brasileira de Sinais (LIBRAS); Sistema Braille; Acessibilidade comunicacional; Comunicação alternativa",
+      "numero": 6192,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-08T17:21",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6192/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Dispõe sobre o acesso de estudantes com deficiência a tecnologia assistiva e a materiais didáticos acessíveis\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211992",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:34:44.527Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663041"
+}

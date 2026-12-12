@@ -1,0 +1,87 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-02",
+      "dataHoraRegistro": "2026-12-11T11:00:29",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Relatório n. 8/2026.",
+      "efeitosRegistrados": [],
+      "id": "2607058-9",
+      "idEvento": null,
+      "idOrgao": 2011,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 292,
+          "dataApresentacao": "2026-11-27T15:23",
+          "ementa": "Relatório Anual de Fiscalização e Controle (RAFC 2026) pelo Relator, Deputado Jorge Solla (PT/BA), em 30/11/2026, relativo à implementação do Plano Anual de Fiscalização e Controle (PAFC 2026).",
+          "id": 2660623,
+          "numero": 8,
+          "siglaTipo": "REL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660623"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 294,
+          "dataApresentacao": "2026-05-20T20:09",
+          "ementa": "Requer, nos termos regimentais, a realização de audiência pública, com a presença de representantes da Agência Nacional de Transportes Terrestres (ANTT), do Departamento Nacional de Infraestrutura de Transportes (DNIT), do Tribunal de Contas da União (TCU) e da Controladoria-Geral da União (CGU).",
+          "id": 2627253,
+          "numero": 133,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627253"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 294,
+          "dataApresentacao": "2026-03-24T17:32",
+          "ementa": "Requer o envio de convite para o comparecimento do Senhor Ministro da Saúde, Alexandre Padilha, a fim de apresentar os resultados das principais ações implementadas pelo Ministério da Saúde, bem como as prioridades da pasta para o ano de 2026.",
+          "id": 2611621,
+          "numero": 72,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611621"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 294,
+          "dataApresentacao": "2026-03-19T16:13",
+          "ementa": "Requer, nos termos regimentais, a realização de audiência pública, com a presença de representantes da Instituição Fiscal Independente do Senado Federal (IFI), da Consultoria Legislativa da Câmara dos Deputados (Conle) e da Consultoria de Orçamento e Fiscalização Financeira da Câmara dos Deputados (Conof).",
+          "id": 2610950,
+          "numero": 59,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2610950"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 1004,
+          "dataApresentacao": "2026-03-04T19:01",
+          "ementa": "Propõe o Plano Anual de Fiscalização e Controle – PAFC 2026, nos termos do art. 61-A do Regimento Interno e da Resolução nº 25, de 2017.",
+          "id": 2607058,
+          "numero": 2,
+          "siglaTipo": "PRO",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058"
+        }
+      ],
+      "siglaOrgao": "CFFC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-11-30T14:43:54",
+        "descricao": "Apresentado Relatório Anual de Fiscalização e Controle (RAFC 2026) pelo Relator, Deputado Jorge Solla (PT/BA), em 30/11/2026, relativo à implementação do Plano Anual de Fiscalização e Controle (PAFC 2026).",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660623"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2607058-9",
+      "uriEvento": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2607058-9",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:34:30.263Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2607058-9"
+}

@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-04-08",
+      "dataHoraRegistro": "2026-04-08T10:39:34",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Requerimento.",
+      "efeitosRegistrados": [],
+      "id": "2611621-2",
+      "idEvento": 81499,
+      "idOrgao": 2011,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 294,
+          "dataApresentacao": "2026-03-24T17:32",
+          "ementa": "Requer o envio de convite para o comparecimento do Senhor Ministro da Saúde, Alexandre Padilha, a fim de apresentar os resultados das principais ações implementadas pelo Ministério da Saúde, bem como as prioridades da pasta para o ano de 2026.",
+          "id": 2611621,
+          "numero": 72,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611621"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 1004,
+          "dataApresentacao": "2026-03-04T19:01",
+          "ementa": "Propõe o Plano Anual de Fiscalização e Controle – PAFC 2026, nos termos do art. 61-A do Regimento Interno e da Resolução nº 25, de 2017.",
+          "id": 2607058,
+          "numero": 2,
+          "siglaTipo": "PRO",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058"
+        }
+      ],
+      "siglaOrgao": "CFFC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": "Apresentação do REQ n. 72/2026 (Requerimento de Audiência Pública), pelo Deputado Jorge Solla (PT/BA -Fdr PT-PCdoB-PV), que \"Requer o envio de convite para o comparecimento do Senhor Ministro da Saúde, Alexandre Padilha, a fim de apresentar os resultados das principais ações implementadas pelo Ministério da Saúde, bem como as prioridades da pasta para o ano de 2026\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611621-2",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81499",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611621-2",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:13.797Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611621-2"
+}

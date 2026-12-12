@@ -1,0 +1,71 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-08",
+      "dataHoraRegistro": "2026-12-08T21:07:27",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o requerimento nº 4618/2026, Da Sra. Célia Xakriabá, que solicita urgência (art. 155) para o PL 3485/2024.",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2026-12-08T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4618/2026.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do PL n. 3485/2024 (Projeto de Lei), pelo Deputado Weliton Prado (SOLIDARI/MG), que \"Cria e regulamenta a profissão de Brigadista Florestal\".",
+          "tituloProposicao": "PL 3485/2024",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270",
+          "uriProposicaoCitada": null
+        },
+        {
+          "dataHoraResultado": "2026-12-08T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Realizar o encaminhamento do PL-3485/2024 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": null,
+          "tituloProposicao": "PL 3485/2024",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270",
+          "uriProposicaoCitada": null
+        }
+      ],
+      "id": "2458624-17",
+      "idEvento": null,
+      "idOrgao": 180,
+      "objetosPossiveis": [],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 139,
+          "dataApresentacao": "2024-09-18T14:37",
+          "ementa": "Dispõe sobre criação, regulamentação e medidas de valorização, proteção e promoção da profissão de Brigadistas Florestais.",
+          "id": 2458624,
+          "numero": 3621,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458624"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": null,
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-17",
+      "uriEvento": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-17",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:37:55.485Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458624-17"
+}

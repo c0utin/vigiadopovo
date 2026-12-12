@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-03-11",
+      "dataHoraRegistro": "2026-03-11T14:06:04",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2570117-22",
+      "idEvento": 81205,
+      "idOrgao": 536996,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-03-02T16:38",
+          "ementa": "Parecer da Relatora, Dep. Lídice da Mata (PSB-BA), pela aprovação.",
+          "id": 2605591,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605591"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 139,
+          "dataApresentacao": "2025-10-08T17:34",
+          "ementa": "Institui o Dia Nacional das Mulheres no Setor Marítimo",
+          "id": 2570117,
+          "numero": 5049,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2570117"
+        }
+      ],
+      "siglaOrgao": "CCULT",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-03-02T17:04:40",
+        "descricao": "Parecer da Relatora, Dep. Lídice da Mata (PSB-BA), pela aprovação.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605591"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2570117-22",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81205",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/536996"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2570117-22",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:37:28.069Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2570117-22"
+}

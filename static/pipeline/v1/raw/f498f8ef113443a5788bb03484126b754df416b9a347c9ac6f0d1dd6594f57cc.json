@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-27T11:02",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos Internacionais e dá outras providências.",
+      "ementaDetalhada": null,
+      "id": 2660404,
+      "justificativa": null,
+      "keywords": "alteração; Lei Caó (1989); Lei de Migração (2017); Lei Geral do Processo Administrativo (1999); Lei federal; política pública; combate; Discriminação; preconceito; Estigma social; Racismo; Perseguição política; Xenofobia; Supremacismo; Genocídio; Migrante; Refugiado; Apátrida; Estrangeiro; Repatriação; Deportação; Expulsão de estrangeiro; Devido processo legal; Refúgio; Soberania nacional; Direitos humanos; Liberdade de expressão; classificação; Organização terrorista; Terrorismo",
+      "numero": 5995,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": 1201,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-11-27T11:02",
+        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 5995/2026 (Projeto de Lei), pelos Deputado João Daniel (PT/SE -Fdr PT-PCdoB-PV) e outros, que \"Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos Internacionais e dá outras providências\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209777"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206416",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:35:23.756Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404"
+}

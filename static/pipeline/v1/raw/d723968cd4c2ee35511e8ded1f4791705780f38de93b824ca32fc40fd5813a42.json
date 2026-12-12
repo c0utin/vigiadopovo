@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-07T21:55",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+      "ementaDetalhada": null,
+      "id": 2662639,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6155,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 1150,
+        "codTipoTramitacao": "604",
+        "dataHora": "2026-12-11T00:00",
+        "descricaoSituacao": "Aguardando Sanção",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 12/12/2026, Letra B.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 128,
+        "siglaOrgao": "CCP",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74537",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215084"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:14.622Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639"
+}

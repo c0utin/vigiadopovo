@@ -1,0 +1,29 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 44,
+        "relevancia": 0,
+        "tema": "Direitos Humanos e Minorias"
+      },
+      {
+        "codTema": 39,
+        "relevancia": 0,
+        "tema": "Esporte e Lazer"
+      },
+      {
+        "codTema": 72,
+        "relevancia": 0,
+        "tema": "Homenagens e Datas Comemorativas"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:37:15.457Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121/temas"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-04T10:06",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri.",
+      "ementaDetalhada": null,
+      "id": 2662232,
+      "justificativa": null,
+      "keywords": "alteração; Lei federal; Homicídio doloso; Taxa de elucidação de crimes; Tribunal do júri; Responsabilidade penal; Acesso à informação; Dados estatísticos; transparência; Sistema Nacional de Informações de Segurança Pública, Prisionais, de Rastreabilidade de Armas e Munições, de Material Genético, de Digitais e de Drogas (Sinesp); Órgão de segurança pública; Ministério público; Poder Judiciário; Conselho Nacional do Ministério Público (CNMP); Conselho Nacional de Justiça (CNJ); Painel de dados (dashboard); Criminalidade; Denúncia",
+      "numero": 6119,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": 1200,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-04T10:06",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6119/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214758"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662232",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662232/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210423",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662232",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:34:54.938Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662232"
+}

@@ -1,0 +1,147 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2016-12-14",
+      "dataHoraRegistro": "2016-12-15T02:54:49",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer, apresentaram votos em separado os Deputados Arnaldo Faria de Sá, Júlio Delgado, Antonio Bulhões, Lincoln Portela, Capitão Augusto, Chico Alencar, Rubens Pereira Júnior, Maia Filho, Rocha, Marcos Rogério, Maria do Rosário, Luiz Couto, Valmir Prascidelli, Patrus Ananias, José Mentor, Reginaldo Lopes, Vicentinho, José Guimarães, Gabriel Guimarães, Paulo Teixeira, Moema Gramacho, Erika Kokay e Ana Perugini.",
+      "efeitosRegistrados": [],
+      "id": "2119881-84",
+      "idEvento": 46142,
+      "idOrgao": 2003,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 260,
+          "dataApresentacao": "2016-12-14T14:35",
+          "ementa": "Voto em Separado nº 001, da Bancada do Partido dos Trabalhadores.",
+          "id": 2121253,
+          "numero": 8,
+          "siglaTipo": "VTS",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121253"
+        },
+        {
+          "ano": 0,
+          "codTipo": 260,
+          "dataApresentacao": "2016-12-14T14:23",
+          "ementa": "\"Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências\"",
+          "id": 2121241,
+          "numero": 7,
+          "siglaTipo": "VTS",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121241"
+        },
+        {
+          "ano": 0,
+          "codTipo": 260,
+          "dataApresentacao": "2016-12-14T14:06",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+          "id": 2121231,
+          "numero": 6,
+          "siglaTipo": "VTS",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121231"
+        },
+        {
+          "ano": 0,
+          "codTipo": 187,
+          "dataApresentacao": "2016-12-14T14:00",
+          "ementa": "Aprovado o Parecer, apresentaram votos em separado os Deputados Arnaldo Faria de Sá, Júlio Delgado, Antonio Bulhões, Lincoln Portela, Capitão Augusto, Chico Alencar, Rubens Pereira Júnior, Maia Filho, Rocha, Marcos Rogério, Maria do Rosário, Luiz Couto, Valmir Prascidelli, Patrus Ananias, José Mentor, Reginaldo Lopes, Vicentinho, José Guimarães, Gabriel Guimarães, Paulo Teixeira, Moema Gramacho, Erika Kokay e Ana Perugini..  Parecer do Relator, Dep. Alceu Moreira (PMDB-RS), pela admissibilidade.",
+          "id": 2121445,
+          "numero": 1,
+          "siglaTipo": "PAR",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121445"
+        },
+        {
+          "ano": 0,
+          "codTipo": 260,
+          "dataApresentacao": "2016-12-14T12:27",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2121187,
+          "numero": 5,
+          "siglaTipo": "VTS",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121187"
+        },
+        {
+          "ano": 0,
+          "codTipo": 260,
+          "dataApresentacao": "2016-12-14T12:11",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2121178,
+          "numero": 4,
+          "siglaTipo": "VTS",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121178"
+        },
+        {
+          "ano": 0,
+          "codTipo": 260,
+          "dataApresentacao": "2016-12-14T10:16",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2121100,
+          "numero": 3,
+          "siglaTipo": "VTS",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121100"
+        },
+        {
+          "ano": 0,
+          "codTipo": 260,
+          "dataApresentacao": "2016-12-13T15:13",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2120778,
+          "numero": 2,
+          "siglaTipo": "VTS",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2120778"
+        },
+        {
+          "ano": 0,
+          "codTipo": 260,
+          "dataApresentacao": "2016-12-12T15:56",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2120650,
+          "numero": 1,
+          "siglaTipo": "VTS",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2120650"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2016-12-08T12:41",
+          "ementa": "Parecer do Relator, Dep. Alceu Moreira (PMDB-RS), pela admissibilidade.",
+          "id": 2120458,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2120458"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2016,
+          "codTipo": 136,
+          "dataApresentacao": "2016-12-05T13:09",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+          "id": 2119881,
+          "numero": 287,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+        }
+      ],
+      "siglaOrgao": "CCJC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2016-12-13T19:55:56",
+        "descricao": "Apresentação do Requerimento de Audiência Pública n. 143/2016, pela Deputada Erika Kokay (PT-DF), que: \"Requer a realização de audiência pública com vistas a discutir a Proposta de Emenda à Constituição Nº 287/16 - do Poder Executivo - que 'altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências'\".",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121020"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-84",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/46142",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-84",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:12.354Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-84"
+}

@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2017-02-22",
+      "dataHoraRegistro": "2017-02-22T10:14:58",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado.",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2017-02-22T09:30",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2017-02-23T15:19",
+          "descResultado": "Aprovado requerimento do Sr. Arnaldo Faria de Sá que Requer a realização de Audiência Pública onde será ouvida Dra Jane Lucia Wilhelm Berwanger\".\r\n ",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do Requerimento de Audiência Pública n. 128/2017, pelo Deputado Arnaldo Faria de Sá (PTB-SP), que: \"\r\n 'Requer sejam convidados:  Associação Nacional dos Advogados Públicos Federais - ANAFE, Presidente Marcelino Vieira; Associação dos Procuradores do Estado de São Paulo - APESP, Presidente Marcos Fábio de Oliveira Nusdeo; e Sindicato dos Delegados da Polícia Federal de São Paulo - SINDPF Presidente José Mauri de Rosis Portugal, para em Audiência Pública desta Comissão debaterem a PEC 287/2016'. \r\n\r\n\".",
+          "tituloProposicao": "PEC 287/2016",
+          "tituloProposicaoCitada": "REQ 128/2017 PEC28716 => PEC 287/2016",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124224"
+        },
+        {
+          "dataHoraResultado": "2017-02-22T09:30",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2017-02-23T15:19",
+          "descResultado": "Aprovado requerimento do Sr. Arnaldo Faria de Sá que Requer a realização de Audiência Pública onde será ouvida Mirian Stein, representante do Portal dos Aposentados.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do Requerimento de Audiência Pública n. 128/2017, pelo Deputado Arnaldo Faria de Sá (PTB-SP), que: \"\r\n 'Requer sejam convidados:  Associação Nacional dos Advogados Públicos Federais - ANAFE, Presidente Marcelino Vieira; Associação dos Procuradores do Estado de São Paulo - APESP, Presidente Marcos Fábio de Oliveira Nusdeo; e Sindicato dos Delegados da Polícia Federal de São Paulo - SINDPF Presidente José Mauri de Rosis Portugal, para em Audiência Pública desta Comissão debaterem a PEC 287/2016'. \r\n\r\n\".",
+          "tituloProposicao": "PEC 287/2016",
+          "tituloProposicaoCitada": "REQ 128/2017 PEC28716 => PEC 287/2016",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124224"
+        },
+        {
+          "dataHoraResultado": "2017-02-22T09:30",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2017-02-23T15:19",
+          "descResultado": "Aprovado requerimento n. 111/2017 do Sr. Arnaldo Faria de Sá que requer a realização de audiência pública para debater propostas relativas à Reforma da Previdência, com o convidado Pedro da Silva Cavalcanti, Presidente da Federação Nacional dos Policiais Rodoviários Federais - FENAPRF.\r\n\r\n",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do Requerimento de Audiência Pública n. 128/2017, pelo Deputado Arnaldo Faria de Sá (PTB-SP), que: \"\r\n 'Requer sejam convidados:  Associação Nacional dos Advogados Públicos Federais - ANAFE, Presidente Marcelino Vieira; Associação dos Procuradores do Estado de São Paulo - APESP, Presidente Marcos Fábio de Oliveira Nusdeo; e Sindicato dos Delegados da Polícia Federal de São Paulo - SINDPF Presidente José Mauri de Rosis Portugal, para em Audiência Pública desta Comissão debaterem a PEC 287/2016'. \r\n\r\n\".",
+          "tituloProposicao": "PEC 287/2016",
+          "tituloProposicaoCitada": "REQ 128/2017 PEC28716 => PEC 287/2016",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124224"
+        },
+        {
+          "dataHoraResultado": "2017-02-22T09:30",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2017-02-23T15:19",
+          "descResultado": "Aprovado requerimento n. 114/2017 do Sr. Pepe Vargas que requer a inclusão de representantes de entidades às audiências públicas que debaterão a Reforma da Previdência\r\n\r\nConvidados:\r\nPedro da Silva Cavalcanti - Presidente da Federação Nacional dos Policiais Rodoviários Federais - FENAPRF\r\nEduardo Rolim de Oliveira - Presidente da Federação de Sindicatos de Professores e Professoras de Instituições Federais de Ensino Superior e de Ensino Básico Técnico e Tecnológico - PROIFES",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do Requerimento de Audiência Pública n. 128/2017, pelo Deputado Arnaldo Faria de Sá (PTB-SP), que: \"\r\n 'Requer sejam convidados:  Associação Nacional dos Advogados Públicos Federais - ANAFE, Presidente Marcelino Vieira; Associação dos Procuradores do Estado de São Paulo - APESP, Presidente Marcos Fábio de Oliveira Nusdeo; e Sindicato dos Delegados da Polícia Federal de São Paulo - SINDPF Presidente José Mauri de Rosis Portugal, para em Audiência Pública desta Comissão debaterem a PEC 287/2016'. \r\n\r\n\".",
+          "tituloProposicao": "PEC 287/2016",
+          "tituloProposicaoCitada": "REQ 128/2017 PEC28716 => PEC 287/2016",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124224"
+        },
+        {
+          "dataHoraResultado": "2017-02-22T09:30",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2017-02-23T15:19",
+          "descResultado": "Aprovado requerimento n. 116/2017 do Sr. Pepe Vargas que requerem que a Comissão Especial da PEC 287/16 - Reforma da Previdência oficialize pedido de informações ao Exmo. Sr. Ministro de Estado da Fazenda.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do Requerimento de Audiência Pública n. 128/2017, pelo Deputado Arnaldo Faria de Sá (PTB-SP), que: \"\r\n 'Requer sejam convidados:  Associação Nacional dos Advogados Públicos Federais - ANAFE, Presidente Marcelino Vieira; Associação dos Procuradores do Estado de São Paulo - APESP, Presidente Marcos Fábio de Oliveira Nusdeo; e Sindicato dos Delegados da Polícia Federal de São Paulo - SINDPF Presidente José Mauri de Rosis Portugal, para em Audiência Pública desta Comissão debaterem a PEC 287/2016'. \r\n\r\n\".",
+          "tituloProposicao": "PEC 287/2016",
+          "tituloProposicaoCitada": "REQ 128/2017 PEC28716 => PEC 287/2016",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124224"
+        },
+        {
+          "dataHoraResultado": "2017-02-22T09:30",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2017-02-23T15:19",
+          "descResultado": "Aprovado requerimento n. 117/2017 do Sr. Arnaldo Faria de Sá que requer a realização de audiência pública onde será ouvido o Sr. Carlos Silva - Presidente do Sindicato Nacional dos Auditores Fiscais do Trabalho - SNAIT",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do Requerimento de Audiência Pública n. 128/2017, pelo Deputado Arnaldo Faria de Sá (PTB-SP), que: \"\r\n 'Requer sejam convidados:  Associação Nacional dos Advogados Públicos Federais - ANAFE, Presidente Marcelino Vieira; Associação dos Procuradores do Estado de São Paulo - APESP, Presidente Marcos Fábio de Oliveira Nusdeo; e Sindicato dos Delegados da Polícia Federal de São Paulo - SINDPF Presidente José Mauri de Rosis Portugal, para em Audiência Pública desta Comissão debaterem a PEC 287/2016'. \r\n\r\n\".",
+          "tituloProposicao": "PEC 287/2016",
+          "tituloProposicaoCitada": "REQ 128/2017 PEC28716 => PEC 287/2016",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124224"
+        }
+      ],
+      "id": "2123754-2",
+      "idEvento": 46346,
+      "idOrgao": 537977,
+      "objetosPossiveis": [
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-15T16:09",
+          "ementa": "\"Requer a realização de Audiência Pública onde será ouvida Dra Jane Lucia Wilhelm Berwanger\".",
+          "id": 2123754,
+          "numero": 99,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123754"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2016,
+          "codTipo": 136,
+          "dataApresentacao": "2016-12-05T13:09",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+          "id": 2119881,
+          "numero": 287,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+        }
+      ],
+      "siglaOrgao": "PEC28716",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2017-02-15T16:15:07",
+        "descricao": "Apresentação do Requerimento de Audiência Pública n. 99/2017, pelo Deputado Arnaldo Faria de Sá (PTB-SP), que: \"'Requer a realização de Audiência Pública onde será ouvida Dra Jane Lucia Wilhelm Berwanger'.\r\n\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123754-2",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/46346",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537977"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123754-2",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:54.451Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123754-2"
+}

@@ -1,0 +1,92 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-11T11:00:29",
+        "descricao": "Aprovado o Relatório n. 8/2026.",
+        "id": "2607058-9",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CFFC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2607058-9",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-02",
+        "dataHoraRegistro": "2026-12-02T15:16:03",
+        "descricao": "Aprovado o Relatório",
+        "id": "2660623-3",
+        "proposicaoObjeto": "REL 8/2026 CFFC",
+        "siglaOrgao": "CFFC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660623-3",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85553",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660623"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-05-27",
+        "dataHoraRegistro": "2026-05-27T10:19:20",
+        "descricao": "Aprovado o Requerimento.",
+        "id": "2627253-2",
+        "proposicaoObjeto": "REQ 133/2026 CFFC",
+        "siglaOrgao": "CFFC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2627253-2",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82044",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627253"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-04-08",
+        "dataHoraRegistro": "2026-04-08T10:39:34",
+        "descricao": "Aprovado o Requerimento.",
+        "id": "2611621-2",
+        "proposicaoObjeto": "REQ 72/2026 CFFC",
+        "siglaOrgao": "CFFC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611621-2",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81499",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611621"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-03-25",
+        "dataHoraRegistro": "2026-03-25T10:21:12",
+        "descricao": "Aprovado o Requerimento.",
+        "id": "2610950-2",
+        "proposicaoObjeto": "REQ 59/2026 CFFC",
+        "siglaOrgao": "CFFC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610950-2",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81404",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2610950"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-03-18",
+        "dataHoraRegistro": "2026-03-18T10:43:47",
+        "descricao": "Aprovado o Requerimento.",
+        "id": "2608796-2",
+        "proposicaoObjeto": "REQ 51/2026 CFFC",
+        "siglaOrgao": "CFFC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2608796-2",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81318",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2608796"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:13.205Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058/votacoes"
+}

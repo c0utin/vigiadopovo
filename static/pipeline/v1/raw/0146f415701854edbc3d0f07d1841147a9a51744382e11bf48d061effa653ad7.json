@@ -1,0 +1,197 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-08",
+      "dataHoraRegistro": "2026-12-08T19:46:52",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4638/2026.",
+      "efeitosRegistrados": [],
+      "id": "2662639-14",
+      "idEvento": null,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-08T19:34",
+          "ementa": "Suprime o art. 16 do Projeto de Lei nº 6.155, de 2026, que “institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.”",
+          "id": 2663173,
+          "numero": 3,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663173"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-08T19:30",
+          "ementa": "Suprime o art. 16 do Projeto de Lei nº 6.155, de 2026, que “institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.”",
+          "id": 2663171,
+          "numero": 2,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663171"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-08T18:06",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6155/2026",
+          "id": 2663092,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663092"
+        },
+        {
+          "ano": 0,
+          "codTipo": 892,
+          "dataApresentacao": "2026-12-08T18:06",
+          "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 6155/2026",
+          "id": 2663093,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663093"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1041,
+          "dataApresentacao": "2026-12-08T18:06",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 6155/2026-Requerimento de Adiamento da Discussão Matéria Urgente - PL 6155/2026",
+          "id": 2663095,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663095"
+        },
+        {
+          "ano": 0,
+          "codTipo": 467,
+          "dataApresentacao": "2026-12-08T18:06",
+          "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 6155/2026",
+          "id": 2663096,
+          "numero": 8,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663096"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1043,
+          "dataApresentacao": "2026-12-08T18:06",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 6155/2026-Requerimento de Adiamento da Votação Matéria Urgente - PL 6155/2026",
+          "id": 2663097,
+          "numero": 9,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663097"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-08T18:06",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6155/2026-Requerimento de Retirada de Matéria da Pauta - PL 6155/2026",
+          "id": 2663098,
+          "numero": 10,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663098"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2026-12-08T18:06",
+          "ementa": "Requerimento de Votação Nominal - PL 6155/2026",
+          "id": 2663099,
+          "numero": 11,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663099"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-08T17:36",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6155/2026",
+          "id": 2663042,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663042"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2026-12-08T17:36",
+          "ementa": "Requerimento de Votação Nominal",
+          "id": 2663043,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663043"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-08T17:35",
+          "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+          "id": 2663039,
+          "numero": 1,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663039"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-08T17:06",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6155/2026",
+          "id": 2662999,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662999"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-08T17:06",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6155/2026-Requerimento de Retirada de Matéria da Pauta - PL 6155/2026",
+          "id": 2663000,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663000"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-12-08T13:01",
+          "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº 6.155, de 2026.",
+          "id": 2662802,
+          "numero": 4638,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662802"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 139,
+          "dataApresentacao": "2026-12-07T21:55",
+          "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+          "id": 2662639,
+          "numero": 6155,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": null,
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-14",
+      "uriEvento": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-14",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:18.724Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-14"
+}

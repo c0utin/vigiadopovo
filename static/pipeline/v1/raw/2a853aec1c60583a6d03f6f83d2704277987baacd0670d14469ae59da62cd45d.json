@@ -1,0 +1,105 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:37:32",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Benes Leocádio (UNIÃO-RN).",
+        "id": "2361928-84",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-84",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T21:34:19",
+        "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.525, de 2023, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+        "id": "2361928-81",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-81",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-06-30",
+        "dataHoraRegistro": "2026-06-30T18:41:17",
+        "descricao": "Realizar o encaminhamento do PL-2525/2023 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2361928-61",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-61",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-06-30",
+        "dataHoraRegistro": "2026-06-30T18:41:16",
+        "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2632741-7",
+        "proposicaoObjeto": "REQ 3526/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632741-7",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82635",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632741"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-04-15",
+        "dataHoraRegistro": "2026-04-15T11:10:01",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2361928-53",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CMADS",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-53",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81558",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6174",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2025-08-20",
+        "dataHoraRegistro": "2025-08-20T11:24:10",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2361928-39",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CINDRE",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-39",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/77668",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2017",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2024-03-27",
+        "dataHoraRegistro": "2024-03-27T11:41:25",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2361928-25",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CME",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-25",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/72177",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2012",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:11.968Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/votacoes"
+}

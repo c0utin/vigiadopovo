@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-11T15:08",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar.",
+      "ementaDetalhada": null,
+      "id": 2664812,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6252,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-11T15:08",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6252/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664812",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664812/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215112",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664812",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:45.534Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664812"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-11T15:09",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.",
+      "ementaDetalhada": null,
+      "id": 2664816,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6254,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-11T15:09",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6254/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664816",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664816/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215119",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664816",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:44.029Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664816"
+}

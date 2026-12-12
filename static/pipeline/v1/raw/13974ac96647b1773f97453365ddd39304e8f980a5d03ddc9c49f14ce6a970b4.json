@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-11T15:09",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão.",
+      "ementaDetalhada": null,
+      "id": 2664815,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6253,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-11T15:09",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6253/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664815",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664815/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215118",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664815",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:44.792Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664815"
+}

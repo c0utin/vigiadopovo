@@ -1,0 +1,70 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2017-02-22",
+      "dataHoraRegistro": "2017-02-22T10:15:00",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado.",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2017-02-22T09:30",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2017-02-23T15:19",
+          "descResultado": "Aprovado requerimento n. 130/2017 do Sr. Arthur Oliveira Maia que requer a realização de Seminário Internacional para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência), com a participação de especialistas nacionais e estrangeiros.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do Requerimento de Audiência Pública n. 128/2017, pelo Deputado Arnaldo Faria de Sá (PTB-SP), que: \"\r\n 'Requer sejam convidados:  Associação Nacional dos Advogados Públicos Federais - ANAFE, Presidente Marcelino Vieira; Associação dos Procuradores do Estado de São Paulo - APESP, Presidente Marcos Fábio de Oliveira Nusdeo; e Sindicato dos Delegados da Polícia Federal de São Paulo - SINDPF Presidente José Mauri de Rosis Portugal, para em Audiência Pública desta Comissão debaterem a PEC 287/2016'. \r\n\r\n\".",
+          "tituloProposicao": "PEC 287/2016",
+          "tituloProposicaoCitada": "REQ 128/2017 PEC28716 => PEC 287/2016",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124224"
+        }
+      ],
+      "id": "2124246-2",
+      "idEvento": 46346,
+      "idOrgao": 537977,
+      "objetosPossiveis": [
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-21T17:14",
+          "ementa": "Requer a realização de Seminário Internacional para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência), com a participação de especialistas nacionais e estrangeiros.",
+          "id": 2124246,
+          "numero": 130,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124246"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2016,
+          "codTipo": 136,
+          "dataApresentacao": "2016-12-05T13:09",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+          "id": 2119881,
+          "numero": 287,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+        }
+      ],
+      "siglaOrgao": "PEC28716",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2017-02-21T17:15:20",
+        "descricao": "Apresentação do Requerimento n. 130/2017, pelo Deputado Arthur Oliveira Maia (PPS-BA), que: \"Requer a realização de Seminário Internacional para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência), com a participação de especialistas nacionais e estrangeiros\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2124246-2",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/46346",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537977"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2124246-2",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:52.483Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2124246-2"
+}

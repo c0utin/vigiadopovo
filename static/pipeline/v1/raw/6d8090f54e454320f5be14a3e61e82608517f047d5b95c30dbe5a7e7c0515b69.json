@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2021,
+      "codTipo": 139,
+      "dataApresentacao": "2021-11-12T11:48",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Estabelece que os pagamentos realizados pela Conta de Desenvolvimento Energético - CDE observem as provisões definidas na Lei Orçamentária Anual.",
+      "ementaDetalhada": "Altera a Lei nº 10.438, de 2002.",
+      "id": 2307024,
+      "justificativa": null,
+      "keywords": "Alteração, Lei do Setor Elétrico, custeio, subsídio tarifário, energia elétrica, Conta de Desenvolvimento Energético (CDE), orçamento anual.",
+      "numero": 4012,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 907,
+        "codTipoTramitacao": "500",
+        "dataHora": "2026-12-07T11:16",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "despacho": "Recebimento pelo(a) CCJC.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 34,
+        "siglaOrgao": "CCJC",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/141531",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2012",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2104873",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:21.859Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307024"
+}

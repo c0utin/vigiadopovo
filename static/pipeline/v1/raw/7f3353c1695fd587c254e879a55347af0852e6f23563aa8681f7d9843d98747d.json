@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Acácio Favacho",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204379"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:35:00.876Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651/autores"
+}

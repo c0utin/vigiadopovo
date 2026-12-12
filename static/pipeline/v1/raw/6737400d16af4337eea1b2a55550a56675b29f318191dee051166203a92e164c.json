@@ -1,0 +1,53 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:02:09",
+        "descricao": "Realizar o encaminhamento do PL-5325/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2646260-18",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2646260-18",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:02:09",
+        "descricao": "Realizar o encaminhamento do PL-5325/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2646260-17",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2646260-17",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-10T00:02:09",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2662729-8",
+        "proposicaoObjeto": "REQ 4637/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662729-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85690",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662729"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:37:04.297Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646260/votacoes"
+}

@@ -1,0 +1,577 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-11",
+      "dataHoraRegistro": "2026-12-11T12:20:38",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o requerimento nº 4663/2026, Do Sr. Paulo Pimenta que requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
+      "efeitosRegistrados": [],
+      "id": "2119881-436",
+      "idEvento": null,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-11T12:12",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+          "id": 2664741,
+          "numero": 25,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664741"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-11T11:46",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+          "id": 2664732,
+          "numero": 24,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664732"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-11T11:23",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+          "id": 2664727,
+          "numero": 23,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664727"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-11T11:04",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+          "id": 2664723,
+          "numero": 22,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664723"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-11T10:49",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+          "id": 2664710,
+          "numero": 21,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664710"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 890,
+          "dataApresentacao": "2026-12-11T10:31",
+          "ementa": "Requerimento Procedimental Genérico - PEC 287/2016",
+          "id": 2664705,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664705"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-11T10:29",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+          "id": 2664704,
+          "numero": 20,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664704"
+        },
+        {
+          "ano": 0,
+          "codTipo": 336,
+          "dataApresentacao": "2026-12-11T10:01",
+          "ementa": "Requerimento de Adiamento da Votação - PEC 287/2016 Turno 2",
+          "id": 2664655,
+          "numero": 21,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664655"
+        },
+        {
+          "ano": 0,
+          "codTipo": 329,
+          "dataApresentacao": "2026-12-11T10:01",
+          "ementa": "Requerimento de Adiamento da Discussão - PEC 287/2016 Turno 2",
+          "id": 2664654,
+          "numero": 20,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664654"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-11T10:01",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PEC 287/2016 Turno 2",
+          "id": 2664651,
+          "numero": 19,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664651"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-11T09:27",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PEC 287/2016 Turno 1",
+          "id": 2664632,
+          "numero": 18,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664632"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-11T09:27",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PEC 287/2016 Turno 1",
+          "id": 2664631,
+          "numero": 17,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664631"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-11T09:00",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+          "id": 2664629,
+          "numero": 19,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664629"
+        },
+        {
+          "ano": 0,
+          "codTipo": 331,
+          "dataApresentacao": "2026-12-10T21:40",
+          "ementa": "Requerimento de Encerramento da Discussão - Plenário - PEC 287/2016 Turno 1",
+          "id": 2664571,
+          "numero": 16,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664571"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T21:21",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664567,
+          "numero": 18,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664567"
+        },
+        {
+          "ano": 0,
+          "codTipo": 890,
+          "dataApresentacao": "2026-12-10T21:19",
+          "ementa": "Requerimento Procedimental Genérico - PEC 287/2016",
+          "id": 2664566,
+          "numero": 14,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664566"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1053,
+          "dataApresentacao": "2026-12-10T20:22",
+          "ementa": "Votação Nominal do Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664537,
+          "numero": 13,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664537"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T20:22",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664536,
+          "numero": 17,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664536"
+        },
+        {
+          "ano": 0,
+          "codTipo": 336,
+          "dataApresentacao": "2026-12-10T20:05",
+          "ementa": "Requerimento de Adiamento da Votação - PEC 287/2016 Turno 1",
+          "id": 2664525,
+          "numero": 12,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664525"
+        },
+        {
+          "ano": 0,
+          "codTipo": 329,
+          "dataApresentacao": "2026-12-10T20:05",
+          "ementa": "Requerimento de Adiamento da Discussão - PEC 287/2016 Turno 1",
+          "id": 2664524,
+          "numero": 11,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664524"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-10T20:05",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PEC 287/2016 Turno 1",
+          "id": 2664523,
+          "numero": 10,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664523"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T19:59",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664522,
+          "numero": 16,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664522"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T19:53",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664521,
+          "numero": 15,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664521"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T19:29",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664513,
+          "numero": 14,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664513"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T19:01",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664469,
+          "numero": 13,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664469"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T18:59",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664467,
+          "numero": 12,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664467"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T18:58",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664465,
+          "numero": 11,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664465"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T18:35",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664430,
+          "numero": 10,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664430"
+        },
+        {
+          "ano": 0,
+          "codTipo": 331,
+          "dataApresentacao": "2026-12-10T18:25",
+          "ementa": "Requerimento de Encerramento da Discussão - Plenário - PEC 287/2016 - Turno 1",
+          "id": 2664570,
+          "numero": 15,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664570"
+        },
+        {
+          "ano": 0,
+          "codTipo": 486,
+          "dataApresentacao": "2026-12-10T18:09",
+          "ementa": "Requerimento Procedimental Genérico - PEC 287/2016",
+          "id": 2664415,
+          "numero": 9,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664415"
+        },
+        {
+          "ano": 0,
+          "codTipo": 890,
+          "dataApresentacao": "2026-12-10T18:05",
+          "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PEC 287/2016 Turno 1",
+          "id": 2664413,
+          "numero": 8,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664413"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T17:55",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664390,
+          "numero": 9,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664390"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T17:55",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664389,
+          "numero": 8,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664389"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1053,
+          "dataApresentacao": "2026-12-10T17:40",
+          "ementa": "Votação Nominal do Destaque para Votação em Separado - PEC 26/2026 (Fase 1 - CD) Turno 1",
+          "id": 2664383,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664383"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1053,
+          "dataApresentacao": "2026-12-10T17:40",
+          "ementa": "Votação Nominal do Destaque para Votação em Separado - PEC 26/2026 (Fase 1 - CD) Turno 1",
+          "id": 2664381,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664381"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T17:40",
+          "ementa": "Destaque para Votação em Separado - PEC 26/2026 (Fase 1 - CD) Turno 1",
+          "id": 2664379,
+          "numero": 7,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664379"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T17:40",
+          "ementa": "Destaque para Votação em Separado - PEC 26/2026 (Fase 1 - CD) Turno 1",
+          "id": 2664378,
+          "numero": 6,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664378"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T17:25",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664368,
+          "numero": 5,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664368"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T17:05",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664362,
+          "numero": 4,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664362"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1012,
+          "dataApresentacao": "2026-12-10T16:52",
+          "ementa": "Destaque de Preferência - PEC 287/2016 Turno 1",
+          "id": 2664361,
+          "numero": 3,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664361"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1053,
+          "dataApresentacao": "2026-12-10T16:43",
+          "ementa": "Votação Nominal do Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664360,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664360"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T16:43",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664359,
+          "numero": 2,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664359"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-10T16:38",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PEC 287/2016 Turno 1",
+          "id": 2664358,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664358"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-10T16:38",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PEC 287/2016 Turno 1",
+          "id": 2664357,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664357"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-10T16:36",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PEC 287/2016 Turno 1",
+          "id": 2664356,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664356"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-10T16:36",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PEC 287/2016 Turno 1",
+          "id": 2664355,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664355"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-10T16:34",
+          "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
+          "id": 2664350,
+          "numero": 1,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664350"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-03-14T15:18",
+          "ementa": "Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287 de 2016.",
+          "id": 2125266,
+          "numero": 6072,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2125266"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-03-14T13:05",
+          "ementa": "Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287-A, de 2016.",
+          "id": 2125234,
+          "numero": 6071,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2125234"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-03-09T18:05",
+          "ementa": "Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287-A de 2016.",
+          "id": 2125032,
+          "numero": 6058,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2125032"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-03-09T18:03",
+          "ementa": "Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287-A de 2016.",
+          "id": 2125031,
+          "numero": 6057,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2125031"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-03-09T14:44",
+          "ementa": "Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287-A de 2016.",
+          "id": 2124995,
+          "numero": 6050,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124995"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-03-09T11:53",
+          "ementa": "Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287-A de 2016.",
+          "id": 2124950,
+          "numero": 6049,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2124950"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2016,
+          "codTipo": 136,
+          "dataApresentacao": "2016-12-05T13:09",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+          "id": 2119881,
+          "numero": 287,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2017-03-14T15:18:43",
+        "descricao": "Apresentação do Requerimento n. 6072/2017, pela Deputada Professora Dorinha Seabra Rezende (DEM-TO), que: \"Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287 de 2016\".",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2125266"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-436",
+      "uriEvento": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-436",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:34:30.012Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-436"
+}

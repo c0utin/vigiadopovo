@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2016,
+      "codTipo": 136,
+      "dataApresentacao": "2016-12-05T13:09",
+      "descricaoTipo": "Proposta de Emenda à Constituição",
+      "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+      "ementaDetalhada": "",
+      "id": 2119881,
+      "justificativa": null,
+      "keywords": "Constituição Federal (1988), Reforma Previdenciária (2016), aumento, idade, tempo de contribuição, igualdade entre os sexos, aposentadoria, regra, servidor público, Regime Próprio de Previdência Social (RPPS), Regime Geral de Previdência Social (RGPS), regra de transição, garantia do direito adquirido, cálculo, pensão por  morte, critério, contribuição previdenciária,  aposentadoria, trabalhador rural, extinção, aposentadoria especial, professor, atividade insalubre, revisão, Benefício de Prestação Continuada (BPC), transferência, competência, processo, julgamento, justiça federal, ação previdenciária, acidente do trabalho, tributação.",
+      "numero": 287,
+      "siglaTipo": "PEC",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 923,
+        "codTipoTramitacao": "104",
+        "dataHora": "2026-12-11T10:00",
+        "descricaoSituacao": "Arquivada",
+        "descricaoTramitacao": "Desapensação",
+        "despacho": "Desapensação da PEC nº 26, de 2026, apensado, em face da aprovação, em Plenário, da Proposta de Emenda à Constituição nº 26, de 2026.. (Sessão Deliberativa Extraordinária Semipresencial de 11/12/2026 - 10:00 - 206ª Sessão)",
+        "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+        "sequencia": 468,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214944"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1514975",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:47.828Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+}

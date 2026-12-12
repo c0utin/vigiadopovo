@@ -1,0 +1,80 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2017-02-14",
+      "dataHoraRegistro": "2017-02-14T20:20:23",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2017-02-14T14:00",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": "2017-02-14T17:45",
+          "descResultado": "Aprovado requerimento do Sr. Ivan Valente que requer a realização de Audiência Pública para debater a PEC 287/2016.\r\n\r\nConvidados:\r\n\r\nKelly Mafort - MST/SP\r\nAtiliana Brunetto - MST/MT\r\nRosangela Piovizzani - Movimento das Mulheres Camponesas\r\nIridiani Seibert - Movimento das Mulheres Camponeseas\r\nJordana Avila - Escola do MST de Brasília\r\nMarilane Teixeira - Unicamp\r\nEdson Carneiro da Silva - Intersindical\r\nBernadette Menezes - FASUBRA\r\nVitor Tonin - Intersindical\r\nAntonio Carlos Cordeiro - Intersindical\r\nEdilson Montose - Sindicato dos Bancários de SP\r\nAlexandro Caso - Intersindical",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação do Requerimento n. 80/2017, pelo Deputado Cabo Sabino (PR-CE), que: \"Requer a realização de Encontro no Município de Fortaleza, no Estado de Ceará, para discutir a Reforma da Previdência\".",
+          "tituloProposicao": "PEC 287/2016",
+          "tituloProposicaoCitada": "REQ 80/2017 PEC28716 => PEC 287/2016",
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+          "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123599"
+        }
+      ],
+      "id": "2123556-4",
+      "idEvento": 46292,
+      "idOrgao": 537977,
+      "objetosPossiveis": [
+        {
+          "ano": 2017,
+          "codTipo": 688,
+          "dataApresentacao": "2017-02-14T16:09",
+          "ementa": "Requer a inclusão extra-pauta do Requerimento nº 77, de sua autoria.",
+          "id": 2123631,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123631"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2016,
+          "codTipo": 136,
+          "dataApresentacao": "2016-12-05T13:09",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+          "id": 2119881,
+          "numero": 287,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T16:24",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.  Convidados:  Kelly Mafort - MST/SP Atiliana Brunetto - MST/MT Rosangela Piovizzani - Movimento das Mulheres Camponesas Iridiani Seibert - Movimento das Mulheres Camponeseas Jordana Avila - Escola do MST de Brasília Marilane Teixeira - Unicamp Edson Carneiro da Silva - Intersindical Bernadette Menezes - FASUBRA Vitor Tonin - Intersindical Antonio Carlos Cordeiro - Intersindical Edilson Montose - Sindicato dos Bancários de SP Alexandro Caso - Intersindical",
+          "id": 2123556,
+          "numero": 77,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123556"
+        }
+      ],
+      "siglaOrgao": "PEC28716",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2017-02-14T19:55:23",
+        "descricao": "Apresentação do Requerimento de Inclusão de Matéria Extra-Pauta na Ordem do Dia das Comissões n. 4/2017, pelo Deputado Ivan Valente (PSOL-SP), que: \"Requer a inclusão extra-pauta do Requerimento nº 77, de sua autoria\".",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123631"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123556-4",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/46292",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537977"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123556-4",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:56.888Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123556-4"
+}

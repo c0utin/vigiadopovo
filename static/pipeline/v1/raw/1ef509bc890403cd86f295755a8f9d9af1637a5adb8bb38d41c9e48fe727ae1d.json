@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Dani Cunha",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220603"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649526/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:36:57.681Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649526/autores"
+}

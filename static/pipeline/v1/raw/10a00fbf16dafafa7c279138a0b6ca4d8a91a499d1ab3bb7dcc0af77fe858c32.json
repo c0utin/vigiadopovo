@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2021,
+      "codTipo": 139,
+      "dataApresentacao": "2021-05-28T11:56",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.426, de 30 de março de 2017, para dispor sobre método de esterilização de caninos e felinos domésticos de vida livre.",
+      "ementaDetalhada": "",
+      "id": 2285123,
+      "justificativa": null,
+      "keywords": "Alteração, Lei Federal, adoção, método CED, controle de natalidade animal, canino, felino, animal doméstico, animal de vida livre, procedimento.",
+      "numero": 1993,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 924,
+        "codTipoTramitacao": "196",
+        "dataHora": "2026-12-09T13:55",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "despacho": "Aprovado o requerimento nº 4577/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 1993/2021.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 21,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220641",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2020262",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:23.594Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123"
+}

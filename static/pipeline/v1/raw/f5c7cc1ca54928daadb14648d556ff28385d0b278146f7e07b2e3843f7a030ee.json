@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-02",
+      "dataHoraRegistro": "2026-12-02T15:16:03",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Relatório",
+      "efeitosRegistrados": [],
+      "id": "2660623-3",
+      "idEvento": 85553,
+      "idOrgao": 2011,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 292,
+          "dataApresentacao": "2026-11-27T15:23",
+          "ementa": "Relatório Anual de Fiscalização e Controle (RAFC 2026) pelo Relator, Deputado Jorge Solla (PT/BA), em 30/11/2026, relativo à implementação do Plano Anual de Fiscalização e Controle (PAFC 2026).",
+          "id": 2660623,
+          "numero": 8,
+          "siglaTipo": "REL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660623"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 1004,
+          "dataApresentacao": "2026-03-04T19:01",
+          "ementa": "Propõe o Plano Anual de Fiscalização e Controle – PAFC 2026, nos termos do art. 61-A do Regimento Interno e da Resolução nº 25, de 2017.",
+          "id": 2607058,
+          "numero": 2,
+          "siglaTipo": "PRO",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058"
+        }
+      ],
+      "siglaOrgao": "CFFC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-11-30T14:43:54",
+        "descricao": "Apresentado Relatório Anual de Fiscalização e Controle (RAFC 2026) pelo Relator, Deputado Jorge Solla (PT/BA), em 30/11/2026, relativo à implementação do Plano Anual de Fiscalização e Controle (PAFC 2026).",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660623-3",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85553",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660623-3",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:13.401Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660623-3"
+}

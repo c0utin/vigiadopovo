@@ -1,0 +1,67 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-04-15",
+      "dataHoraRegistro": "2026-04-15T11:10:01",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2361928-53",
+      "idEvento": 81558,
+      "idOrgao": 6174,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-03-19T15:40",
+          "ementa": "Propõe a instituição da Política de Convivência com a Seca Nordestina voltada para o semiárido nordestino.",
+          "id": 2611199,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611199"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-03-19T15:40",
+          "ementa": "Parecer do Relator, Dep. Fernando Mineiro (PT-RN), pela aprovação deste, com substitutivo, e pela rejeição da Emenda 1 Adotada pela CME.",
+          "id": 2611197,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611197"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2023,
+          "codTipo": 139,
+          "dataApresentacao": "2023-05-11T15:36",
+          "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+          "id": 2361928,
+          "numero": 2525,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928"
+        }
+      ],
+      "siglaOrgao": "CMADS",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-03-23T11:46:12",
+        "descricao": "Parecer do Relator, Dep. Fernando Mineiro (PT-RN), pela aprovação deste, com substitutivo, e pela rejeição da Emenda 1 Adotada pela CME.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611197"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-53",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81558",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6174"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-53",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:12.991Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-53"
+}

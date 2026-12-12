@@ -1,0 +1,66 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-09T23:57:55",
+        "descricao": "Realizar o encaminhamento do PL-1993/2021 à CMADS (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2285123-25",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-25",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-09T23:57:55",
+        "descricao": "Realizar o encaminhamento do PL-1993/2021 à CSAUDE (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2285123-24",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-24",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-09T23:57:55",
+        "descricao": "Realizar o encaminhamento do PL-1993/2021 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2285123-23",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2285123-23",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-09",
+        "dataHoraRegistro": "2026-12-09T23:57:55",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2660852-8",
+        "proposicaoObjeto": "REQ 4577/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660852-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85690",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660852"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:38:24.000Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2285123/votacoes"
+}

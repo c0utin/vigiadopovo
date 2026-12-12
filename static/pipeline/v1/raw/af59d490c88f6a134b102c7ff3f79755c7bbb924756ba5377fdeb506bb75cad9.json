@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-30T16:06",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, para determinar que os dias de trabalho educacional e de efetivo trabalho escolar na educação básica ocorram exclusivamente em dias úteis.",
+      "ementaDetalhada": null,
+      "id": 2660729,
+      "justificativa": null,
+      "keywords": "alteração; Lei de Diretrizes e Bases da Educação Nacional (1996); obrigatoriedade; Trabalho escolar; Dia letivo; Dia útil; Educação básica; critério; proibição; Atividade pedagógica; Sábado; Domingo; Feriado; Calendário escolar",
+      "numero": 6023,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": 1210,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-11-30T16:06",
+        "descricaoSituacao": "Aguardando Chancela e Publicação do Despacho",
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6023/2026 (Projeto de Lei), pela Deputada Duda Salabert (PSOL/MG -Fdr PSOL-REDE), que \"Altera a Lei nº 9.394, de 20 de dezembro de 1996, para determinar que os dias de trabalho educacional e de efetivo trabalho escolar na educação básica ocorram exclusivamente em dias úteis\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210666"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660729",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660729/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207204",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660729",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:35:10.659Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660729"
+}

@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 57,
+        "relevancia": 0,
+        "tema": "Defesa e Segurança"
+      },
+      {
+        "codTema": 34,
+        "relevancia": 1,
+        "tema": "Administração Pública"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662231/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:34:56.396Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662231/temas"
+}

@@ -1,7 +1,169 @@
 {
-  "collectedAt": "2026-12-11T02:43:07.351Z",
+  "collectedAt": "2026-12-12T02:34:26.770Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2664830,
+      "label": "PL 6255/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor.",
+      "presentedAt": "2026-12-11T17:09",
+      "status": {
+        "dataHora": "2026-12-11T17:09",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6255/2026 (Projeto de Lei), pelo Deputado Marcelo Queiroz (PSDB/RJ), que \"Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor\"."
+      },
+      "authors": [
+        {
+          "name": "Marcelo Queiroz",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664830",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664830",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215170",
+      "votes": [],
+      "sourceHash": "1de7980e4208da28ed04d882443717b85dddc6ff21b0aa50112b4a62d233a944",
+      "summary": null
+    },
+    {
+      "id": 2664816,
+      "label": "PL 6254/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.",
+      "presentedAt": "2026-12-11T15:09",
+      "status": {
+        "dataHora": "2026-12-11T15:09",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6254/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores\"."
+      },
+      "authors": [
+        {
+          "name": "Renata Abreu",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664816",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215119",
+      "votes": [],
+      "sourceHash": "d7249e9628973cb4d2b62527c4ffd237b5f6e5f9d42124a3991a1acaf719ae84",
+      "summary": null
+    },
+    {
+      "id": 2664815,
+      "label": "PL 6253/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão.",
+      "presentedAt": "2026-12-11T15:09",
+      "status": {
+        "dataHora": "2026-12-11T15:09",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6253/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão\"."
+      },
+      "authors": [
+        {
+          "name": "Renata Abreu",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664815",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664815",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215118",
+      "votes": [],
+      "sourceHash": "8172b9c9dc76b7a745f52220182736c49c9a45417a5d96cd5f4e028cc08822dc",
+      "summary": null
+    },
+    {
+      "id": 2664812,
+      "label": "PL 6252/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar.",
+      "presentedAt": "2026-12-11T15:08",
+      "status": {
+        "dataHora": "2026-12-11T15:08",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6252/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar\"."
+      },
+      "authors": [
+        {
+          "name": "Renata Abreu",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664812",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664812",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215112",
+      "votes": [],
+      "sourceHash": "630665b136bb24ed8ff8ec69cb20a802fa46eeaf36da60d2e59ab6ea291b3220",
+      "summary": null
+    },
+    {
+      "id": 2664810,
+      "label": "PL 6251/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a licença para acompanhamento e assistência de filho ou dependente em tratamento de saúde e assegurar a validade do atestado de acompanhamento para fins trabalhistas.",
+      "presentedAt": "2026-12-11T15:08",
+      "status": {
+        "dataHora": "2026-12-11T15:08",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6251/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a licença para acompanhamento e assistência de filho ou dependente em tratamento de saúde e assegurar a validade do atestado de acompanhamento para fins trabalhistas\"."
+      },
+      "authors": [
+        {
+          "name": "Renata Abreu",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664810",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664810",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215104",
+      "votes": [],
+      "sourceHash": "ee26ef96c0515d1794af953b3c648fb47734e390d5a24d0961d7d84b37287fe6",
+      "summary": null
+    },
+    {
+      "id": 2664809,
+      "label": "PL 6250/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena no crime de apologia de crime ou criminoso praticado na internet, mediante contratação de anúncio ou impulsionamento.",
+      "presentedAt": "2026-12-11T15:08",
+      "status": {
+        "dataHora": "2026-12-11T15:08",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6250/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena no crime de apologia de crime ou criminoso praticado na internet, mediante contratação de anúncio ou impulsionamento\"."
+      },
+      "authors": [
+        {
+          "name": "Renata Abreu",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664809",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664809",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215103",
+      "votes": [],
+      "sourceHash": "a775add1a5a3cfc77f947a09648bb8029eb27df7e327cc5af4eb8afe2905bed3",
+      "summary": null
+    },
     {
       "id": 2664406,
       "label": "PL 6248/2026",
@@ -67,6 +229,12 @@
           "name": "Meio Ambiente e Desenvolvimento Sustentável",
           "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664382/temas",
           "relevance": 0
+        },
+        {
+          "id": "camara:tema:64",
+          "name": "Agricultura, Pecuária, Pesca e Extrativismo",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664382/temas",
+          "relevance": 1
         }
       ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664382",
@@ -187,7 +355,20 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:42",
+          "name": "Direito Civil e Processual Civil",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:51",
+          "name": "Estrutura Fundiária",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293/temas",
+          "relevance": 0
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664293",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214170",
@@ -738,6 +919,230 @@
       "summary": null
     },
     {
+      "id": 2662639,
+      "label": "PL 6155/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+      "presentedAt": "2026-12-07T21:55",
+      "status": {
+        "dataHora": "2026-12-11T00:00",
+        "descricaoSituacao": "Aguardando Sanção",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 12/12/2026, Letra B."
+      },
+      "authors": [
+        {
+          "name": "Paulo Pimenta",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662639",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371",
+      "votes": [
+        {
+          "id": "2662639-116",
+          "date": "2026-12-10",
+          "description": "Aprovada a Redação Final assinada pelo relator, Dep. Claudio Cajado (PP/BA).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-116"
+        },
+        {
+          "id": "2662639-114",
+          "date": "2026-12-10",
+          "description": "Aprovada a Emenda de Redação.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-114"
+        },
+        {
+          "id": "2662639-112",
+          "date": "2026-12-10",
+          "description": "Aprovada a Emenda do Senado n° 6.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-112"
+        },
+        {
+          "id": "2662639-109",
+          "date": "2026-12-10",
+          "description": "Rejeitadas as Emendas do Senado Federal nºs 1, 3 e 5 ao Projeto de Lei nº 6.155, de 2026.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-109"
+        },
+        {
+          "id": "2662639-107",
+          "date": "2026-12-10",
+          "description": "Aprovadas as Emendas do Senado Federal nºs 2, 4, 6, 7, 8 e 9 ao Projeto de Lei nº 6.155, de 2026.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-107"
+        },
+        {
+          "id": "2662639-106",
+          "date": "2026-12-10",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-106"
+        },
+        {
+          "id": "2662639-100",
+          "date": "2026-12-10",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-100"
+        },
+        {
+          "id": "2662639-98",
+          "date": "2026-12-10",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-98"
+        },
+        {
+          "id": "2662639-96",
+          "date": "2026-12-10",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-96"
+        },
+        {
+          "id": "2662639-74",
+          "date": "2026-12-09",
+          "description": "Aprovada a Redação Final assinada pelo relator, Dep. Claudio Cajado (PP/BA).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-74"
+        },
+        {
+          "id": "2662639-72",
+          "date": "2026-12-09",
+          "description": "Suprimido o texto.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-72"
+        },
+        {
+          "id": "2662639-69",
+          "date": "2026-12-09",
+          "description": "Mantido o texto.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-69"
+        },
+        {
+          "id": "2662639-65",
+          "date": "2026-12-09",
+          "description": "Mantido o texto.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-65"
+        },
+        {
+          "id": "2662639-61",
+          "date": "2026-12-09",
+          "description": "Mantido o texto.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-61"
+        },
+        {
+          "id": "2662639-58",
+          "date": "2026-12-09",
+          "description": "Rejeitada a Emenda nº 31.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-58"
+        },
+        {
+          "id": "2662639-55",
+          "date": "2026-12-09",
+          "description": "Rejeitada a Emenda n° 11.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-55"
+        },
+        {
+          "id": "2662639-52",
+          "date": "2026-12-09",
+          "description": "Rejeitadas as Emendas ao Substitutivo.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-52"
+        },
+        {
+          "id": "2662639-49",
+          "date": "2026-12-09",
+          "description": "Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. Sim: 361; Não: 122; Abstenção: 2; Total: 485.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-49"
+        },
+        {
+          "id": "2662639-45",
+          "date": "2026-12-09",
+          "description": "Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-45"
+        },
+        {
+          "id": "2662639-41",
+          "date": "2026-12-09",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-41"
+        },
+        {
+          "id": "2662639-36",
+          "date": "2026-12-09",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-36"
+        },
+        {
+          "id": "2662639-29",
+          "date": "2026-12-09",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-29"
+        },
+        {
+          "id": "2662639-26",
+          "date": "2026-12-09",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-26"
+        },
+        {
+          "id": "2662639-14",
+          "date": "2026-12-08",
+          "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4638/2026.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-14"
+        },
+        {
+          "id": "2662639-13",
+          "date": "2026-12-08",
+          "description": "Aprovado o requerimento nº 4638/2026, Dos Srs. Paulo Pimenta e Rodrigo Gambale, que solicita urgência (art. 155) para o PL 6155/2026.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-13"
+        },
+        {
+          "id": "2662639-12",
+          "date": "2026-12-08",
+          "description": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4638/2026.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-12"
+        },
+        {
+          "id": "2662639-11",
+          "date": "2026-12-08",
+          "description": "Aprovado o requerimento nº 4638/2026, Dos Srs. Paulo Pimenta e Rodrigo Gambale, que solicita urgência (art. 155) para o PL 6155/2026.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-11"
+        },
+        {
+          "id": "2662802-8",
+          "date": "2026-12-08",
+          "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 153; Abstenção: 4; Total: 475.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662802-8"
+        }
+      ],
+      "sourceHash": "6bec0be1f606673e32d994ebffb99d0aa3cbb04203d07312e26fcc885bb6a5d7",
+      "summary": null
+    },
+    {
       "id": 2662627,
       "label": "PL 6154/2026",
       "type": "Projeto de Lei",
@@ -1031,7 +1436,7 @@
       "presentedAt": "2026-12-04T16:58",
       "status": {
         "dataHora": "2026-12-04T16:58",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6128/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho\"."
@@ -1295,7 +1700,7 @@
       "presentedAt": "2026-12-04T10:03",
       "status": {
         "dataHora": "2026-12-04T10:03",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6117/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais\"."
@@ -1335,7 +1740,7 @@
       "presentedAt": "2026-12-04T10:01",
       "status": {
         "dataHora": "2026-12-04T10:01",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6116/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher\"."
@@ -6993,11 +7398,11 @@
       "ementa": "Acrescenta o art. 47-A à Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para destinar percentual mínimo do horário eleitoral gratuito no rádio e na televisão, nas eleições majoritárias, à apresentação de propostas, projetos e compromissos dos candidatos e partidos políticos.",
       "presentedAt": "2026-11-13T11:30",
       "status": {
-        "dataHora": "2026-12-08T00:00",
-        "descricaoSituacao": null,
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 09/12/2026."
+        "dataHora": "2026-12-11T17:19",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CCJC",
+        "despacho": "Recebimento pelo(a) CCJC."
       },
       "authors": [
         {
@@ -9462,6 +9867,76 @@
       }
     },
     {
+      "id": 2607058,
+      "label": "PRO 2/2026",
+      "type": "Proposta de Plano para Comissão",
+      "ementa": "Propõe o Plano Anual de Fiscalização e Controle – PAFC 2026, nos termos do art. 61-A do Regimento Interno e da Resolução nº 25, de 2017.",
+      "presentedAt": "2026-03-04T19:01",
+      "status": {
+        "dataHora": "2026-12-02T00:00",
+        "descricaoSituacao": "Aguardando Parecer",
+        "descricaoTramitacao": "Aprovação",
+        "siglaOrgao": "CFFC",
+        "despacho": "Aprovado o Relatório n. 8/2026."
+      },
+      "authors": [
+        {
+          "name": "Alexandre Lindenmeyer",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607058",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3092970",
+      "votes": [
+        {
+          "id": "2607058-9",
+          "date": "2026-12-02",
+          "description": "Aprovado o Relatório n. 8/2026.",
+          "organ": "CFFC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2607058-9"
+        },
+        {
+          "id": "2660623-3",
+          "date": "2026-12-02",
+          "description": "Aprovado o Relatório",
+          "organ": "CFFC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660623-3"
+        },
+        {
+          "id": "2627253-2",
+          "date": "2026-05-27",
+          "description": "Aprovado o Requerimento.",
+          "organ": "CFFC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2627253-2"
+        },
+        {
+          "id": "2611621-2",
+          "date": "2026-04-08",
+          "description": "Aprovado o Requerimento.",
+          "organ": "CFFC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611621-2"
+        },
+        {
+          "id": "2610950-2",
+          "date": "2026-03-25",
+          "description": "Aprovado o Requerimento.",
+          "organ": "CFFC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610950-2"
+        },
+        {
+          "id": "2608796-2",
+          "date": "2026-03-18",
+          "description": "Aprovado o Requerimento.",
+          "organ": "CFFC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2608796-2"
+        }
+      ],
+      "sourceHash": "114f9e2a5b76647516bf2640f5fb9793740b40f35fc52777b3818586953a178c",
+      "summary": null
+    },
+    {
       "id": 2602370,
       "label": "PL 464/2026",
       "type": "Projeto de Lei",
@@ -11724,7 +12199,7 @@
       "presentedAt": "2023-12-12T15:44",
       "status": {
         "dataHora": "2026-12-03T00:00",
-        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoSituacao": "Aguardando Deliberação",
         "descricaoTramitacao": "Publicação de Proposição",
         "siglaOrgao": "CCP",
         "despacho": "Encaminhada à publicação. Redação Final publicada em avulso e no DCD de 04/12/2026, Letra D."
@@ -13810,11 +14285,11 @@
       "ementa": "Institui no calendário nacional o \"Dia Nacional do Autocuidado\".",
       "presentedAt": "2019-05-22T19:59",
       "status": {
-        "dataHora": "2026-12-09T19:16",
+        "dataHora": "2026-12-11T14:08",
         "descricaoSituacao": "Transformado em Norma Jurídica",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
-        "despacho": "Apresentação da MSC n. 932/2026 (Mensagem de Restituição de Autógrafos), pelo Poder Executivo, que \"Comunica o Excelentíssimo Senhor Presidente da República a sanção do  Projeto de Lei nº 3.099, de 2019, que 'Institui o Dia Nacional do Autocuidado; e altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para prever o estímulo ao autocuidado no âmbito do Sistema Único de Saúde (SUS' restitui para o arquivo do Congresso Nacional, autógrafo do texto ora convertido na Lei nº 15.571, de  de 4 de dezembro de 2026\"."
+        "despacho": "Remessa do Ofício nº 936/2026/PS-GSE ao Senado Federal, informando restituição de autógrafo sancionado."
       },
       "authors": [
         {
@@ -13889,8 +14364,764 @@
       }
     },
     {
+      "id": 2119881,
+      "label": "PEC 287/2016",
+      "type": "Proposta de Emenda à Constituição",
+      "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+      "presentedAt": "2016-12-05T13:09",
+      "status": {
+        "dataHora": "2026-12-11T10:00",
+        "descricaoSituacao": "Arquivada",
+        "descricaoTramitacao": "Desapensação",
+        "siglaOrgao": "MESA",
+        "despacho": "Desapensação da PEC nº 26, de 2026, apensado, em face da aprovação, em Plenário, da Proposta de Emenda à Constituição nº 26, de 2026.. (Sessão Deliberativa Extraordinária Semipresencial de 11/12/2026 - 10:00 - 206ª Sessão)"
+      },
+      "authors": [
+        {
+          "name": "Poder Executivo",
+          "type": "Órgão do Poder Executivo"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:52",
+          "name": "Previdência e Assistência Social",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1514975",
+      "votes": [
+        {
+          "id": "2119881-465",
+          "date": "2026-12-11",
+          "description": "Aprovada a Redação Final.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-465"
+        },
+        {
+          "id": "2119881-463",
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-463"
+        },
+        {
+          "id": "2119881-459",
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459"
+        },
+        {
+          "id": "2119881-457",
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-457"
+        },
+        {
+          "id": "2119881-454",
+          "date": "2026-12-11",
+          "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-454"
+        },
+        {
+          "id": "2119881-437",
+          "date": "2026-12-11",
+          "description": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-437"
+        },
+        {
+          "id": "2119881-436",
+          "date": "2026-12-11",
+          "description": "Aprovado o requerimento nº 4663/2026, Do Sr. Paulo Pimenta que requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-436"
+        },
+        {
+          "id": "2119881-433",
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 10; Não: 446; Total: 456.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-433"
+        },
+        {
+          "id": "2119881-431",
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 421; Não: 38; Total: 459.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-431"
+        },
+        {
+          "id": "2119881-428",
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 367; Não: 120; Total: 487.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-428"
+        },
+        {
+          "id": "2119881-425",
+          "date": "2026-12-11",
+          "description": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-425"
+        },
+        {
+          "id": "2119881-422",
+          "date": "2026-12-11",
+          "description": "Mantido o texto. Sim: 358; Não: 122; Total: 480.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-422"
+        },
+        {
+          "id": "2119881-419",
+          "date": "2026-12-11",
+          "description": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-419"
+        },
+        {
+          "id": "2119881-412",
+          "date": "2026-12-10",
+          "description": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-412"
+        },
+        {
+          "id": "2119881-410",
+          "date": "2026-12-10",
+          "description": "Aprovada a Preferência. Sim: 339; Não: 102; Total: 441.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-410"
+        },
+        {
+          "id": "2119881-405",
+          "date": "2026-12-10",
+          "description": "Aprovado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-405"
+        },
+        {
+          "id": "2119881-401",
+          "date": "2026-12-10",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-401"
+        },
+        {
+          "id": "2124246-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2124246-2"
+        },
+        {
+          "id": "2124242-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2124242-2"
+        },
+        {
+          "id": "2123979-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123979-2"
+        },
+        {
+          "id": "2123976-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123976-2"
+        },
+        {
+          "id": "2123889-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123889-2"
+        },
+        {
+          "id": "2123887-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123887-2"
+        },
+        {
+          "id": "2123815-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123815-2"
+        },
+        {
+          "id": "2123775-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123775-2"
+        },
+        {
+          "id": "2123761-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123761-2"
+        },
+        {
+          "id": "2123754-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123754-2"
+        },
+        {
+          "id": "2123740-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123740-2"
+        },
+        {
+          "id": "2123683-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123683-2"
+        },
+        {
+          "id": "2123673-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123673-2"
+        },
+        {
+          "id": "2123672-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123672-2"
+        },
+        {
+          "id": "2123670-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123670-2"
+        },
+        {
+          "id": "2123669-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123669-2"
+        },
+        {
+          "id": "2123668-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123668-2"
+        },
+        {
+          "id": "2123667-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123667-2"
+        },
+        {
+          "id": "2123666-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123666-2"
+        },
+        {
+          "id": "2123537-2",
+          "date": "2017-02-22",
+          "description": "Aprovado.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123537-2"
+        },
+        {
+          "id": "2123556-4",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123556-4"
+        },
+        {
+          "id": "2123535-4",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123535-4"
+        },
+        {
+          "id": "2123426-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123426-2"
+        },
+        {
+          "id": "2123424-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123424-2"
+        },
+        {
+          "id": "2123423-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123423-2"
+        },
+        {
+          "id": "2123422-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123422-2"
+        },
+        {
+          "id": "2123421-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123421-2"
+        },
+        {
+          "id": "2123420-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123420-2"
+        },
+        {
+          "id": "2123419-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123419-2"
+        },
+        {
+          "id": "2123418-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123418-2"
+        },
+        {
+          "id": "2123417-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123417-2"
+        },
+        {
+          "id": "2123416-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123416-2"
+        },
+        {
+          "id": "2123415-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123415-2"
+        },
+        {
+          "id": "2123414-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123414-2"
+        },
+        {
+          "id": "2123413-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123413-2"
+        },
+        {
+          "id": "2123412-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123412-2"
+        },
+        {
+          "id": "2123410-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123410-2"
+        },
+        {
+          "id": "2123409-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123409-2"
+        },
+        {
+          "id": "2123408-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123408-2"
+        },
+        {
+          "id": "2123407-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123407-2"
+        },
+        {
+          "id": "2123393-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123393-2"
+        },
+        {
+          "id": "2123386-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123386-2"
+        },
+        {
+          "id": "2123385-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123385-2"
+        },
+        {
+          "id": "2123384-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123384-2"
+        },
+        {
+          "id": "2123383-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123383-2"
+        },
+        {
+          "id": "2123382-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123382-2"
+        },
+        {
+          "id": "2123379-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123379-2"
+        },
+        {
+          "id": "2123378-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123378-2"
+        },
+        {
+          "id": "2123377-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123377-2"
+        },
+        {
+          "id": "2123376-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123376-2"
+        },
+        {
+          "id": "2123373-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123373-2"
+        },
+        {
+          "id": "2123372-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123372-2"
+        },
+        {
+          "id": "2123371-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123371-2"
+        },
+        {
+          "id": "2123370-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123370-2"
+        },
+        {
+          "id": "2123365-2",
+          "date": "2017-02-14",
+          "description": "Aprovado com inclusão de representante da Casa Civil.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123365-2"
+        },
+        {
+          "id": "2123361-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123361-2"
+        },
+        {
+          "id": "2123360-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123360-2"
+        },
+        {
+          "id": "2123359-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123359-2"
+        },
+        {
+          "id": "2123358-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123358-2"
+        },
+        {
+          "id": "2123357-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123357-2"
+        },
+        {
+          "id": "2123279-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123279-2"
+        },
+        {
+          "id": "2123278-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123278-2"
+        },
+        {
+          "id": "2123273-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123273-2"
+        },
+        {
+          "id": "2123272-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123272-2"
+        },
+        {
+          "id": "2123269-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123269-2"
+        },
+        {
+          "id": "2123258-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123258-2"
+        },
+        {
+          "id": "2123257-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123257-2"
+        },
+        {
+          "id": "2123256-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123256-2"
+        },
+        {
+          "id": "2123254-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123254-2"
+        },
+        {
+          "id": "2123253-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123253-2"
+        },
+        {
+          "id": "2123252-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123252-2"
+        },
+        {
+          "id": "2123251-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123251-2"
+        },
+        {
+          "id": "2123250-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123250-2"
+        },
+        {
+          "id": "2123249-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123249-2"
+        },
+        {
+          "id": "2123248-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123248-2"
+        },
+        {
+          "id": "2123247-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123247-2"
+        },
+        {
+          "id": "2123246-2",
+          "date": "2017-02-14",
+          "description": "Aprovado",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123246-2"
+        },
+        {
+          "id": "2119881-187",
+          "date": "2017-02-14",
+          "description": "Aprovado requerimento do Sr. Ivan Valente que requer a realização de Audiência Pública para debater a PEC 287/2016.\r\n\r\nConvidados:\r\n\r\nKelly Mafort - MST/SP\r\nAtiliana Brunetto - MST/MT\r\nRosangela Piovizzani - Movimento das Mulheres Camponesas\r\nIridiani Seibert - Movimento das Mulheres Camponeseas\r\nJordana Avila - Escola do MST de Brasília\r\nMarilane Teixeira - Unicamp\r\nEdson Carneiro da Silva - Intersindical\r\nBernadette Menezes - FASUBRA\r\nVitor Tonin - Intersindical\r\nAntonio Carlos Cordeiro - Intersindical\r\nEdilson Montose - Sindicato dos Bancários de SP\r\nAlexandro Caso - Intersindical",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-187"
+        },
+        {
+          "id": "2119881-186",
+          "date": "2017-02-14",
+          "description": "Aprovado requerimento do Sr. Onyx Lorenzoni que solicita que esta Comissão Especial requisite à Secretaria de Previdência do Ministério da Fazenda informações relativas à Reforma Previdenciária.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-186"
+        },
+        {
+          "id": "2123271-2",
+          "date": "2017-02-14",
+          "description": "Aprovado com a inclusão do Sr. Luiz Sérgio Almeida Dias, Presidente da Federação Nacional dos Trabalhadores em Aviação Civil - FENTAC; do Sr. Adriano Castanho, Diretor da Secretaria Extraordinária de Relações Instituicionais do Sindicato Nacional dos Aeronautas - SNA; do Sr. Lucas Benevides Dias, Presidente do Sindicato Nacional dos Servidores do IPEA (Afipea-Sindical); do Sr. Achilles Linhares de Campos Frias, Presidente do Sindicato Nacional dos Procuradores da Fazenda Nacional - SINPROFAZ; do Sr. João Domingos Gomes, Presidente da Confederação dos Servidores Públicos do Brasil - CSPB; do Sr. Daro Marcos Piffer, Presidente do Sindicato Nacional dos Funcionários do Banco Central - SINAL; do Sr. Marcos Antonio Lemos Fabre, Secretário Geral da Federação Nacional dos Servidores do Judiciário nos Estados - FENAJUD; do Sr. Valdir Moysés Simão, ex-Presidente do INSS.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123271-2"
+        },
+        {
+          "id": "2123270-2",
+          "date": "2017-02-14",
+          "description": "Aprovado com a inclusão do Sr. Marcello Terto e Silva, Presidente da Associação Nacional dos Procuradores dos Estados e do DF - ANAPE; do Sr. Antonio Rodrigues da Silva, Presidente da Associação Nacional dos Procuradores e Advogados Públicos Federais - ANPPREV; da Sra. Ruth Jehá Miller, Presidente da Associação Nacional dos Membros das Carreiras da Advocacia-Geral da União - ANAJUR; e do Sr. Luiz Felipe Horowitz Lopes, Presidente da Associação Nacional dos Procuradores do Banco Central do Brasil - APBC.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123270-2"
+        },
+        {
+          "id": "2123243-2",
+          "date": "2017-02-14",
+          "description": "Aprovado com a inclusão da Sra. Luciana Jaccoud, Técnica do IPEA, e Sra. Maria José de Freitas, Técnica do INSS.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123243-2"
+        },
+        {
+          "id": "2123392-2",
+          "date": "2017-02-14",
+          "description": "Aprovado com a inclusão da Associação Nacional das Mulheres Policiais do Brasil - AMPOL; e Associação dos Policiais Militares Portadores de Deficiência do Estado de São Paulo - APMDFESP.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123392-2"
+        },
+        {
+          "id": "2119881-181",
+          "date": "2017-02-14",
+          "description": "Aprovado requerimento do Sr. Major Olimpio que requer a realização de seminário no Estado de São Paulo para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência).",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-181"
+        },
+        {
+          "id": "2123411-2",
+          "date": "2017-02-14",
+          "description": "Aprovado com a inclusão do Sr. Carlos Alberto Vieira de Gouveia, Presidente da Comissão Especial de Direito Previdenciário da OAB/SP e Professor de Direito Previdenciário; e do Sr. Rodolfo Ramer da Silva Aguiar, Presidente da 238ª Subseção de Nossa Senhora do Ó, da OAB/SP, e Professor e Mestre em Direito Previdenciário.",
+          "organ": "PEC28716",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2123411-2"
+        },
+        {
+          "id": "2119881-84",
+          "date": "2016-12-14",
+          "description": "Aprovado o Parecer, apresentaram votos em separado os Deputados Arnaldo Faria de Sá, Júlio Delgado, Antonio Bulhões, Lincoln Portela, Capitão Augusto, Chico Alencar, Rubens Pereira Júnior, Maia Filho, Rocha, Marcos Rogério, Maria do Rosário, Luiz Couto, Valmir Prascidelli, Patrus Ananias, José Mentor, Reginaldo Lopes, Vicentinho, José Guimarães, Gabriel Guimarães, Paulo Teixeira, Moema Gramacho, Erika Kokay e Ana Perugini.",
+          "organ": "CCJC",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-84"
+        }
+      ],
+      "sourceHash": "6b3f8021c41c867890ef219d2030bc03713357d2917cc2cb362d232edbb66038",
+      "summary": null
+    },
+    {
       "id": 1194323,
-      "label": "PL 956/2015",
+      "label": "PL 5989/2026",
       "type": "Projeto de Lei",
       "ementa": "Dispõe sobre a criação de Varas do Trabalho na jurisdição do Tribunal Regional do Trabalho da 4ª Região e dá outras providências.",
       "presentedAt": "2015-03-27T12:55",
@@ -13987,7 +15218,7 @@
     },
     {
       "id": 949156,
-      "label": "PL 479/2015",
+      "label": "PL 6051/2026",
       "type": "Projeto de Lei",
       "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação - LDB), para dispor sobre educação em tempo integral.",
       "presentedAt": "2015-02-26T11:02",
@@ -14063,7 +15294,7 @@
     },
     {
       "id": 866002,
-      "label": "PL 8332/2015",
+      "label": "PL 5987/2026",
       "type": "Projeto de Lei",
       "ementa": "Dispõe sobre a criação de cargos de Juiz do Trabalho Substituto e de cargos de provimento efetivo no Tribunal Regional do Trabalho da 7ª Região e dá outras providências.",
       "presentedAt": "2015-01-26T17:37",
@@ -14140,7 +15371,7 @@
     },
     {
       "id": 606005,
-      "label": "PL 7103/2014",
+      "label": "PL 6052/2026",
       "type": "Projeto de Lei",
       "ementa": "Modifica a Lei nº 12.288,de 20 de julho de 2010 (Estatuto da Igualdade Racial), para incluir o quesito cor ou raça nos prontuários, registros e cadastramentos do Sistema de Informação em Saúde do Sistema Único de Saúde (SUS).",
       "presentedAt": "2014-02-11T17:15",

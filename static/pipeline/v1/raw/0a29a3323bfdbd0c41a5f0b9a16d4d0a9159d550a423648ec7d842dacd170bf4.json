@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-03-25",
+      "dataHoraRegistro": "2026-03-25T10:21:12",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Requerimento.",
+      "efeitosRegistrados": [],
+      "id": "2610950-2",
+      "idEvento": 81404,
+      "idOrgao": 2011,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 294,
+          "dataApresentacao": "2026-03-19T16:13",
+          "ementa": "Requer, nos termos regimentais, a realização de audiência pública, com a presença de representantes da Instituição Fiscal Independente do Senado Federal (IFI), da Consultoria Legislativa da Câmara dos Deputados (Conle) e da Consultoria de Orçamento e Fiscalização Financeira da Câmara dos Deputados (Conof).",
+          "id": 2610950,
+          "numero": 59,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2610950"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 1004,
+          "dataApresentacao": "2026-03-04T19:01",
+          "ementa": "Propõe o Plano Anual de Fiscalização e Controle – PAFC 2026, nos termos do art. 61-A do Regimento Interno e da Resolução nº 25, de 2017.",
+          "id": 2607058,
+          "numero": 2,
+          "siglaTipo": "PRO",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058"
+        }
+      ],
+      "siglaOrgao": "CFFC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": "Apresentação do REQ n. 59/2026 (Requerimento de Audiência Pública), pelo Deputado Jorge Solla (PT/BA -Fdr PT-PCdoB-PV), que \"Requer, nos termos regimentais, a realização de audiência pública, com a presença de representantes da Instituição Fiscal Independente do Senado Federal (IFI), da Consultoria Legislativa da Câmara dos Deputados (Conle) e da Consultoria de Orçamento e Fiscalização Financeira da Câmara dos Deputados (Conof)\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610950-2",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81404",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610950-2",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:14.045Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610950-2"
+}

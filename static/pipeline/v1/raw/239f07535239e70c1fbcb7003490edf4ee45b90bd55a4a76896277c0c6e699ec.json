@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2020,
+      "codTipo": 139,
+      "dataApresentacao": "2026-09-16T16:27",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Dispõe, no âmbito federal, sobre a conversão de multa ambiental em serviços de preservação, de melhoria e de recuperação da qualidade do meio ambiente.",
+      "ementaDetalhada": null,
+      "id": 2646595,
+      "justificativa": null,
+      "keywords": "conversão; Multa ambiental; Serviços ambientais; Preservação ambiental; Recuperação ambiental; Termo de compromisso; Programa de Conversão de Multas Ambientais",
+      "numero": 4794,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 924,
+        "codTipoTramitacao": "196",
+        "dataHora": "2026-12-09T13:55",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "despacho": "Aprovado o requerimento nº 4628/2026, Do Sr. Pedro Uczai, que solicita urgência (art. 155) para o PL 4794/2020.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 12,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178986",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213692"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180869",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:37:02.928Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646595"
+}

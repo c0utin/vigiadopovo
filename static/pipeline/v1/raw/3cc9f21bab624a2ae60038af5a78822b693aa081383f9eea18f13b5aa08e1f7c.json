@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-03-18",
+      "dataHoraRegistro": "2026-03-18T10:43:47",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Requerimento.",
+      "efeitosRegistrados": [],
+      "id": "2608796-2",
+      "idEvento": 81318,
+      "idOrgao": 2011,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 294,
+          "dataApresentacao": "2026-03-13T10:41",
+          "ementa": "Requer a realização de Audiência Pública com vistas a obter um balanço do Sistema Nacional de Auditoria do SUS (SNA SUS).",
+          "id": 2608796,
+          "numero": 51,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2608796"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 1004,
+          "dataApresentacao": "2026-03-04T19:01",
+          "ementa": "Propõe o Plano Anual de Fiscalização e Controle – PAFC 2026, nos termos do art. 61-A do Regimento Interno e da Resolução nº 25, de 2017.",
+          "id": 2607058,
+          "numero": 2,
+          "siglaTipo": "PRO",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058"
+        }
+      ],
+      "siglaOrgao": "CFFC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": "Apresentação do REQ n. 51/2026 (Requerimento de Audiência Pública), pelo Deputado Jorge Solla (PT/BA -Fdr PT-PCdoB-PV), que \"Requer a realização de Audiência Pública com vistas a obter um balanço do Sistema Nacional de Auditoria do SUS (SNA SUS)\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2608796-2",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81318",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2011"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2608796-2",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:14.235Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2608796-2"
+}

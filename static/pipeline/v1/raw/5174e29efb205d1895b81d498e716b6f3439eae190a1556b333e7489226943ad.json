@@ -1,0 +1,847 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2017-02-14",
+      "dataHoraRegistro": "2017-02-14T19:47:47",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado requerimento do Sr. Onyx Lorenzoni que solicita que esta Comissão Especial requisite à Secretaria de Previdência do Ministério da Fazenda informações relativas à Reforma Previdenciária.",
+      "efeitosRegistrados": [],
+      "id": "2119881-186",
+      "idEvento": null,
+      "idOrgao": 537977,
+      "objetosPossiveis": [
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T17:45",
+          "ementa": "Requer a realização de Encontro no Município de Fortaleza, no Estado de Ceará, para discutir a Reforma da Previdência",
+          "id": 2123599,
+          "numero": 80,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123599"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-14T16:31",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123561,
+          "numero": 79,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123561"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-14T16:29",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.  Convidados:  Lucas Benevides Dias - Presidente da AFIPEA",
+          "id": 2123557,
+          "numero": 78,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123557"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T16:24",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.  Convidados:  Kelly Mafort - MST/SP Atiliana Brunetto - MST/MT Rosangela Piovizzani - Movimento das Mulheres Camponesas Iridiani Seibert - Movimento das Mulheres Camponeseas Jordana Avila - Escola do MST de Brasília Marilane Teixeira - Unicamp Edson Carneiro da Silva - Intersindical Bernadette Menezes - FASUBRA Vitor Tonin - Intersindical Antonio Carlos Cordeiro - Intersindical Edilson Montose - Sindicato dos Bancários de SP Alexandro Caso - Intersindical",
+          "id": 2123556,
+          "numero": 77,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123556"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T15:44",
+          "ementa": "Requer seja convidado o Senhor Jayme Martins de Oliveira Neto, Presidente da ASSOCIAÇÃO DOS MAGISTRADOS BRASILEIROS - AMB, com a finalidade de participar de Audiência Pública a realizar-se nesta Comissão Especial.",
+          "id": 2123544,
+          "numero": 76,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123544"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T15:42",
+          "ementa": "Requer, nos termos dos arts. 24, inciso III e 255 do RICD a realização de Audiência Pública para debater a reforma da Previdência.  Convidados:  Federação Nacional dos Trabalhadores em Aviação Civil - FENTAC  Sindicato Nacional dos Aeronautas - SNA",
+          "id": 2123543,
+          "numero": 75,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123543"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T15:29",
+          "ementa": "Requeiro que a Comissão Especial promova seminários regionais para ser debater a reforma da previdência (PEC 287/2016).",
+          "id": 2123538,
+          "numero": 74,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123538"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T15:25",
+          "ementa": "Requerimento de Audiência Pública na Proposta de Emenda à Constituição nº 287/2016 (Reforma Previdenciária)",
+          "id": 2123537,
+          "numero": 73,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123537"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T15:15",
+          "ementa": "Solicita que esta Comissão Especial requisite à Secretaria de Previdência do Ministério da Fazenda informações relativas à Reforma Previdenciária.",
+          "id": 2123535,
+          "numero": 72,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123535"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T14:19",
+          "ementa": "Requeiro a V. Exa., nos termos dos artigos 24, inciso III, e 255 do Regimento Interno da Câmara dos Deputados, que seja realizada Audiência Pública para debater a reforma da Previdência, proposta pela PEC 287/2016 em análise nesta Comissão.  Convidado:  Cláudio Damasceno - Presidente do Sindicato Nacional dos Auditores da Receita Federal do Brasil - Sindifisco Nacional",
+          "id": 2123522,
+          "numero": 71,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123522"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T14:19",
+          "ementa": "Requeiro a V. Exa. nos termos dos artigos 24, inciso III, e 255 do Regimento Interno da Câmara dos Deputados, que seja realizada Audiência Pública para debater a reforma da Previdência, proposta pela PEC 287/2016 em análise nesta Comissão.    Convidado:  Carlos Silva - Presidente do Sindicato Nacional dos Auditores Fiscais do Trabalho - Sinait.",
+          "id": 2123516,
+          "numero": 70,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123516"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T14:19",
+          "ementa": "Requeiro a V. Exa., nos termos dos artigos 24, inciso III, e 255 do Regimento Interno da Câmara dos Deputados, que seja realizada Audiência Pública para debater a reforma da Previdência, proposta pela PEC 287/2016 em análise nesta Comissão.  Convidado:  Antonio Geraldo De Oliveira Seixas - Presidente do Sindicato Nacional dos Analistas-Tributários da Receita Federal do Brasil.",
+          "id": 2123514,
+          "numero": 69,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123514"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T14:19",
+          "ementa": "Requer., nos termos dos artigos 24, inciso III, e 255 do Regimento Interno da Câmara dos Deputados, que seja realizada Audiência Pública para debater a reforma da Previdência, proposta pela PEC 287/2016 em análise nesta Comissão.",
+          "id": 2123512,
+          "numero": 68,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123512"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T14:19",
+          "ementa": "Requeiro a V. Exa., nos termos dos artigos 24, inciso III, e 255 do Regimento Interno da Câmara dos Deputados, que seja realizada Audiência Pública com o presidente da Associação Nacional dos Auditores da Receita Federal do Brasil, Sr. Vilson Romero, para debater a reforma da Previdência, proposta pela PEC 287/2016 em análise nesta Comissão.",
+          "id": 2123507,
+          "numero": 67,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123507"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-14T14:06",
+          "ementa": "Requer a realização de Audiência Pública para discutir e instruir a PEC 287/16 - Reforma da Previdência.",
+          "id": 2123504,
+          "numero": 66,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123504"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:24",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123426,
+          "numero": 65,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123426"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T18:21",
+          "ementa": "Requer a designação de quatro relatorias parciais no âmbito da Comissão Especial destinada a proferir parecer à PEC 287/2016.",
+          "id": 2123425,
+          "numero": 64,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123425"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T18:09",
+          "ementa": "Requer a realização de audiência pública para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência).",
+          "id": 2123424,
+          "numero": 63,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123424"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:08",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123423,
+          "numero": 62,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123423"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:08",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123422,
+          "numero": 61,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123422"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:08",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123421,
+          "numero": 60,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123421"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:08",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123420,
+          "numero": 59,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123420"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:08",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123419,
+          "numero": 58,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123419"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:01",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123418,
+          "numero": 57,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123418"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:01",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123417,
+          "numero": 56,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123417"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T18:01",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016.",
+          "id": 2123416,
+          "numero": 55,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123416"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:38",
+          "ementa": "Solicita seja convidado para participar de Audiência Pública desta Comissão o senhor Vagner Freitas de Moraes, Presidente da Central Única dos Trabalhadores - CUT ou representante, para auxiliar no debate sobre a seguridade social, que estabelece regras de transição e dá outras providências.",
+          "id": 2123414,
+          "numero": 53,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123414"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:34",
+          "ementa": "Solicita seja convidado para participar de Audiência Pública desta Comissão o Professor Eduardo Fagnani, Economista e Doutor em Ciências Econômicas pela Universidade Estadual de Campinas, para auxiliar no debate sobre a seguridade social, que estabelece regras de transição e dá outras providências.",
+          "id": 2123413,
+          "numero": 52,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123413"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:33",
+          "ementa": "Requer a realização de audiência pública para debater a situação atuarial do Regime Geral de Previdência Social.",
+          "id": 2123415,
+          "numero": 54,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123415"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:33",
+          "ementa": "Requer a realização de audiência pública para debater o passivo atuarial dos regimes próprios de previdência da União e dos Estados.",
+          "id": 2123412,
+          "numero": 51,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123412"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:33",
+          "ementa": "Requer a realização de audiência pública para obtenção de esclarecimentos sobre a situação financeira do Sistema de Seguridade Social.",
+          "id": 2123411,
+          "numero": 50,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123411"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:33",
+          "ementa": "Solicita seja convidado para participar de Audiência Pública desta Comissão o Senhor Leonardo Rolim Guimarães, consultor de orçamento da Câmara dos Deputados, nas áreas de previdência, trabalho e assistência social e ex-secretário de políticas de previdência social do Ministério da Previdência Social, para auxiliar no debate sobre a seguridade social, que estabelece regras de transição e dá outras providências.",
+          "id": 2123410,
+          "numero": 49,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123410"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:32",
+          "ementa": "Solicita seja convidada para participar de Audiência Pública desta Comissão a Professora Laura Tavares Ribeiro Soares Doutora em economia com área de concentração em política social pelo Instituto de Economia da Universidade Estadual de Campinas - UNICAMP, para auxiliar no debate sobre a seguridade social, que estabelece regras de transição e dá outras providências",
+          "id": 2123409,
+          "numero": 48,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123409"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:31",
+          "ementa": "Solicita seja convidado para participar de Audiência Pública desta Comissão o senhor  Alberto Ercílio Broch, Presidente da Confederação Nacional dos Trabalhadores na Agricultura - CONTAG ou representante, para auxiliar no debate sobre a seguridade social, que estabelece regras de transição e dá outras providências.",
+          "id": 2123408,
+          "numero": 47,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123408"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T17:30",
+          "ementa": "Solicita seja convidado para participar de Audiência Pública desta Comissão o Senhor Carlos Eduardo Gabas, Ex-Ministro do Trabalho e Previdência Social, para auxiliar no debate sobre a seguridade social, que estabelece regras de transição e dá outras providências.",
+          "id": 2123407,
+          "numero": 46,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123407"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T15:14",
+          "ementa": "Requer a realização de audiências públicas para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência).",
+          "id": 2123393,
+          "numero": 45,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123393"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T15:13",
+          "ementa": "Requer a realização de audiências públicas para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência).",
+          "id": 2123392,
+          "numero": 44,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123392"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T15:05",
+          "ementa": "Requer a realização de seminário no Estado de São Paulo para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência).",
+          "id": 2123391,
+          "numero": 43,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123391"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T11:44",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016",
+          "id": 2123386,
+          "numero": 42,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123386"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T11:44",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016",
+          "id": 2123385,
+          "numero": 41,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123385"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T11:44",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016",
+          "id": 2123384,
+          "numero": 40,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123384"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T11:44",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016",
+          "id": 2123383,
+          "numero": 39,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123383"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-13T11:44",
+          "ementa": "Requer a realização de Audiência Pública para debater a PEC 287/2016",
+          "id": 2123382,
+          "numero": 38,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123382"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T10:13",
+          "ementa": "Requer a realização de Audiência Pública onde será ouvido o Presidente Central Pública, Nilton Paixão",
+          "id": 2123379,
+          "numero": 37,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123379"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T10:13",
+          "ementa": "Requer a realização de Audiência Pública onde será ouvido representante da Ordem dos Advogados do Brasil, Vice-Presidente da Comissão de Seguridade da OAB, na pessoa de Diego Cherulli",
+          "id": 2123378,
+          "numero": 36,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123378"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T10:13",
+          "ementa": "Requer a realização de Audiência Pública onde será ouvido representante do Instituto MOSAP - Movimento dos Servidores Aposentados e Pensionistas, na pessoa de seu Presidente Edson Guilherme Halbert",
+          "id": 2123377,
+          "numero": 35,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123377"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T10:11",
+          "ementa": "Requer a realização de Audiência Pública onde será ouvida a Confederação Brasileira de Aposentados e Pensionistas, na pessoa de seu Presidente Warley Martins Gonzalles",
+          "id": 2123376,
+          "numero": 34,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123376"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T09:56",
+          "ementa": "Requer a realização de Audiência Pública onde será ouvido representante da COBAP - Confederação Brasileira de Aposentados e Pensionistas, Conselheiro Juridico Guilherme Portanova",
+          "id": 2123373,
+          "numero": 33,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123373"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T09:54",
+          "ementa": "Requer a realização de Audiência Pública onde será ouvido o Presidente da Associação Nacional dos Auditores Fiscais da Receita Federal do Brasil ANFIP",
+          "id": 2123372,
+          "numero": 32,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123372"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T09:53",
+          "ementa": "Requer a realização de Audiência Pública onde será ouvido o Presidente da CSPB, João Domingos Gomes dos Santos",
+          "id": 2123371,
+          "numero": 31,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123371"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-13T09:49",
+          "ementa": "Requer a realização de Audiência Pública onde será ouvido Adriano Castanho do Sindicato Nacional dos Aeronautas",
+          "id": 2123370,
+          "numero": 30,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123370"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-10T17:34",
+          "ementa": "Requer a realização de audiências públicas para debater a Proposta de Emenda à Constituição nº 287, de 2016, que dispõe sobre a seguridade social, estabelece regras de transição e dá outras providências (Reforma da Previdência).",
+          "id": 2123365,
+          "numero": 29,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123365"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-10T16:15",
+          "ementa": "Requer a realização de Audiência Pública desta Comissão Especial com a presença do Fábio Giambiagi.",
+          "id": 2123361,
+          "numero": 28,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123361"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-10T16:14",
+          "ementa": "Requer a realização de Audiência Pública desta Comissão Especial com a presença do Senhor José Marcio Camargo",
+          "id": 2123360,
+          "numero": 27,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123360"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-10T16:13",
+          "ementa": "Requer a realização de Audiência Pública desta Comissão Especial com a presença do Senhor Leonardo Rolim.",
+          "id": 2123359,
+          "numero": 26,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123359"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-10T16:11",
+          "ementa": "Requer a realização de Audiência Pública desta Comissão Especial com a presença do Senhor Paulo Tafner.",
+          "id": 2123358,
+          "numero": 25,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123358"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-10T16:07",
+          "ementa": "Requer a realização de Audiência Pública desta Comissão Especial com a presença do Senhor Rogério Nagamine.",
+          "id": 2123357,
+          "numero": 24,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123357"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-10T10:40",
+          "ementa": "Requer a realização de audiência pública com o objetivo de discutir a Proposta de Emenda à Constituição Nº 287/16 - do Poder Executivo - que \"altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2123278,
+          "numero": 22,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123278"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-10T10:39",
+          "ementa": "Requer a realização de audiência pública com o objetivo de discutir a Proposta de Emenda à Constituição Nº 287/16 - do Poder Executivo - que \"altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2123279,
+          "numero": 23,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123279"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-09T18:36",
+          "ementa": "Requer a realização de Seminário para debater a aposentadoria do produtor, o parceiro, o meeiro e o arrendatário rurais, o extrativista, o pescador artesanal e seus respectivos cônjuges ou companheiros e filhos que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, durante a Expoagro AFUBRA 2017.",
+          "id": 2123274,
+          "numero": 21,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123274"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-09T18:36",
+          "ementa": "Requer a realização de Audiência Pública para debater propostas relativas à Reforma da Previdência.",
+          "id": 2123273,
+          "numero": 20,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123273"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-09T18:36",
+          "ementa": "Requer a realização de Audiência Pública para debater propostas relativas à Reforma da Previdência.",
+          "id": 2123272,
+          "numero": 19,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123272"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-09T18:36",
+          "ementa": "Requer a realização de Audiência Pública para debater propostas relativas à Reforma da Previdência.",
+          "id": 2123271,
+          "numero": 18,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123271"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-09T18:36",
+          "ementa": "Requer a realização de Audiência Pública para debater propostas relativas à Reforma da Previdência.",
+          "id": 2123270,
+          "numero": 17,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123270"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-09T18:36",
+          "ementa": "Requer a realização de Audiência Pública para debater propostas relativas à Reforma da Previdência.",
+          "id": 2123269,
+          "numero": 16,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123269"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 147,
+          "dataApresentacao": "2017-02-09T18:36",
+          "ementa": "Requer a disponibilização da PEC 287/16 no portal e-democracia.",
+          "id": 2123268,
+          "numero": 15,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123268"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:14",
+          "ementa": "Requer a realização de Audiência Pública para discutir a PEC 287-A/16, do Poder Executivo, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2123258,
+          "numero": 14,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123258"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:14",
+          "ementa": "Requer a realização de Audiência Pública para discutir a PEC 287-A/16, do Poder Executivo, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2123257,
+          "numero": 13,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123257"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:14",
+          "ementa": "Requer a realização de Audiência Pública para discutir a PEC 287-A/16, do Poder Executivo, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.",
+          "id": 2123256,
+          "numero": 12,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123256"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requer a realização da audiência pública para debater a reforma da previdência e os seus impactos nos trabalhadores e trabalhadoras rurais, na Assembleia Legislativa do Estado da Bahia.",
+          "id": 2123255,
+          "numero": 11,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123255"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requer sejam convidados, a Srª Denise Lobato Gentil, professora de Economia da UFRJ, o Sr. Vilson Antônio Romero, presidente da Associação Nacional dos Auditores Fiscais da Receita Federal do Brasil, o Sr; Marcelo Caetano, Secretário da Previdência do Ministério da Fazenda, com a finalidade de participar de Audiência Pública a realizar-se nesta Comissão Especial,  que irá proferir parecer à Proposta de Emenda à Constituição nº 287, de 2016, do Poder Executivo, que \" Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.\"",
+          "id": 2123254,
+          "numero": 10,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123254"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requer sejam convidados o Sr. Marcelo Galiza, Pesquisador do IPEA, \to Sr. Alberto Ercílio Broch, Presidente da CONTAG, o Sr. Cláudio Bastos, Presidente da FETAG-Ba, o Sr. Adilson Araújo, Presidente da Central dos Trabalhadores e Trabalhadoras do Brasil - CTB, a Sra Jane Lucia Wilhelm Berwanger, Presidente do Instituto  Brasileiro de Direito Previdenciário, o Sr. Peter Poschen, Diretor da OIT-Brasil, a Sra. Selene Barboza Michielin, Secretária de Aposentados e Assuntos Previdenciários da CNTE com a finalidade de participar de Audiência Pública a realizar-se nesta Comissão Especial,  que irá proferir parecer à Proposta de Emenda à Constituição nº 287, de 2016, do Poder Executivo, que \" Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências.\"",
+          "id": 2123253,
+          "numero": 9,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123253"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requer a realização de Audiência Pública para debater a aposentadoria do produtor, o parceiro, o meeiro e o arrendatário rurais, o extrativista, o pescador artesanal e seus respectivos cônjuges ou companheiros e filhos que exerçam suas atividades em regime de economia familiar, sem empregados permanentes.",
+          "id": 2123252,
+          "numero": 8,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123252"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requerem a realização de audiência pública na Comissão Especial PEC 287/16 com as seguintes entidades representativas das mulheres",
+          "id": 2123251,
+          "numero": 7,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123251"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requerem a realização de audiência pública na Comissão Especial PEC 287/16 com os seguintes convidados, técnicos com trabalhos e estudos na área estatística",
+          "id": 2123250,
+          "numero": 6,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123250"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requerem a realização de audiência pública na Comissão Especial PEC 287/16 com as seguintes entidades representativas dos empregadores",
+          "id": 2123249,
+          "numero": 5,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123249"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requerem a realização de audiência pública na Comissão Especial PEC 287/16 com as seguintes entidades representativas dos trabalhadores e trabalhadoras.",
+          "id": 2123248,
+          "numero": 4,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123248"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T17:06",
+          "ementa": "Requerem a realização de audiência pública na Comissão Especial PEC 287/16 com os representantes do Poder Executivo.",
+          "id": 2123247,
+          "numero": 3,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123247"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T16:59",
+          "ementa": "Requerem a realização de audiência pública na Comissão Especial PEC 287/16 com as seguintes entidades representativas dos trabalhadores e trabalhadoras rurais",
+          "id": 2123246,
+          "numero": 2,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123246"
+        },
+        {
+          "ano": 2017,
+          "codTipo": 294,
+          "dataApresentacao": "2017-02-09T16:59",
+          "ementa": "Requerem a realização de audiência pública na Comissão Especial PEC 287/16 com as seguintes instituições de estudos e pesquisas",
+          "id": 2123243,
+          "numero": 1,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123243"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2016,
+          "codTipo": 136,
+          "dataApresentacao": "2016-12-05T13:09",
+          "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+          "id": 2119881,
+          "numero": 287,
+          "siglaTipo": "PEC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+        }
+      ],
+      "siglaOrgao": "PEC28716",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2017-02-14T17:45:32",
+        "descricao": "Apresentação do Requerimento n. 80/2017, pelo Deputado Cabo Sabino (PR-CE), que: \"Requer a realização de Encontro no Município de Fortaleza, no Estado de Ceará, para discutir a Reforma da Previdência\".",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2123599"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-186",
+      "uriEvento": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537977"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-186",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:39:10.422Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-186"
+}

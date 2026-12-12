@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-12T12:07",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui o Sistema Nacional de Acompanhamento de Operações de Financiamento Imobiliário (SNAFI) e estabelece mecanismos de transparência, rastreabilidade e fiscalização das operações de financiamento imobiliário.",
+      "ementaDetalhada": null,
+      "id": 2653185,
+      "justificativa": null,
+      "keywords": "plataforma digital; acompanhamento; Crédito imobiliário; Sistema Financeiro de Habitação (SFH); transparência; rastreabilidade; fiscalização; Financiamento habitacional",
+      "numero": 5838,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 907,
+        "codTipoTramitacao": "604",
+        "dataHora": "2026-12-08T00:00",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 09/12/2026.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 13,
+        "siglaOrgao": "CCP",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653185",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653185/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194628",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653185",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-12T02:36:35.378Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653185"
+}
