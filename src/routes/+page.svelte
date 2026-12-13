@@ -5,7 +5,8 @@
   import { date } from "#lib/format.ts";
   import feed from "./feed.js?raw";
 
-  type Proposal = PageData["periods"][number]["propositions"][number];
+  type Group = PageData["groups"][number];
+  type Proposal = Group["propositions"][number];
 
   // Longer groups show their first proposals; the rest sit behind "Ver todos".
   const SHOWN = 10;
@@ -13,8 +14,8 @@
   let { data: portal }: { data: PageData } = $props();
   const topics = $derived([
     ...new Set(
-      portal.periods
-        .flatMap((period) => period.propositions.map((p) => p.topic))
+      portal.groups
+        .flatMap((group) => group.propositions.map((p) => p.topic))
         .filter((t): t is string => !!t),
     ),
   ]);
@@ -27,7 +28,8 @@
   /></svelte:head
 >
 
-{#snippet proposal(p: Proposal)}
+<!-- A day group already says the date; a month group shows it per row. -->
+{#snippet proposal(p: Proposal, byDay: boolean)}
   <li class="row tap" data-search={p.search} data-topic={p.topic ?? ""}>
     <div class="row-main">
       <a
@@ -41,7 +43,7 @@
           .join(" · ")}
       </p>
     </div>
-    <span class="row-trail">{date(p.date).slice(0, 5)}</span>
+    {#if !byDay}<span class="row-trail">{date(p.date).slice(0, 5)}</span>{/if}
     <span class="chev" aria-hidden="true"></span>
   </li>
 {/snippet}
@@ -58,8 +60,20 @@
     <button type="submit" class="button primary">Ver</button>
   </form>
 
-  <div class="filter-bar" data-filters hidden>
-    <label class="search-field"
+  <!-- Where the days come from: the date of each bill's latest movement. -->
+  <p class="hint list-source">
+    {portal.listed < portal.total
+      ? `As ${portal.listed} propostas com movimento mais recente na Câmara`
+      : `Todas as ${portal.total} propostas coletadas`}, separadas pelo dia do
+    último movimento: apresentação, votação ou tramitação.{portal.listed ===
+    portal.total
+      ? " Depois de 7 dias, por mês."
+      : ""} Dados coletados em {date(portal.collectedAt)}.
+  </p>
+  <!-- Search and the day shortcuts stay at hand while the list scrolls. The
+       search needs feed.js; the shortcuts are plain anchors. -->
+  <div class="finder section-nav">
+    <label class="search-field" data-filters hidden
       ><svg
         viewBox="0 0 24 24"
         fill="none"
@@ -75,15 +89,36 @@
         placeholder="Assunto, número ou autor"
       /></label
     >
-    <div class="chips" role="group" aria-label="Filtrar por tema">
-      <button type="button" data-topic-filter="" aria-pressed="true"
-        >Todos</button
-      >{#each topics as t}<button
-          type="button"
-          data-topic-filter={t}
-          aria-pressed="false">{t}</button
-        >{/each}
-    </div>
+    {#if portal.groups.length > 1}
+      <nav aria-label="Ir para o período">
+        <ol>
+          {#each portal.groups as group}
+            <li data-jump={group.id}>
+              <a href={`#${group.id}`}
+                >{group.short}
+                <span class="jump-count" data-jump-count
+                  >{group.propositions.length}</span
+                ></a
+              >
+            </li>
+          {/each}
+        </ol>
+      </nav>
+    {/if}
+  </div>
+  <div
+    class="chips"
+    role="group"
+    aria-label="Filtrar por tema"
+    data-filters
+    hidden
+  >
+    <button type="button" data-topic-filter="" aria-pressed="true">Todos</button
+    >{#each topics as t}<button
+        type="button"
+        data-topic-filter={t}
+        aria-pressed="false">{t}</button
+      >{/each}
   </div>
   <p class="caveat">Resumos por IA, sem revisão humana. Proposta não é lei.</p>
   <p class="sr-only" data-count aria-live="polite">
@@ -91,25 +126,25 @@
   </p>
 
   <div id="propostas">
-    {#each portal.periods as period}
-      <section class="period" data-period>
-        <h2 class="period-title">
-          {period.title}
-          <span class="period-count" data-period-count
-            >{period.propositions.length}</span
+    {#each portal.groups as group}
+      <section id={group.id} data-group>
+        <h2 class="group-title">
+          {group.title}
+          <span class="group-count" data-group-count
+            >{group.propositions.length}</span
           >
         </h2>
         <ul class="rows">
-          {#each period.propositions.slice(0, SHOWN) as p (p.id)}
-            {@render proposal(p)}
+          {#each group.propositions.slice(0, SHOWN) as p (p.id)}
+            {@render proposal(p, group.byDay)}
           {/each}
         </ul>
-        {#if period.propositions.length > SHOWN}
+        {#if group.propositions.length > SHOWN}
           <details class="more">
-            <summary>Ver todos ({period.propositions.length})</summary>
+            <summary>Ver todos ({group.propositions.length})</summary>
             <ul class="rows">
-              {#each period.propositions.slice(SHOWN) as p (p.id)}
-                {@render proposal(p)}
+              {#each group.propositions.slice(SHOWN) as p (p.id)}
+                {@render proposal(p, group.byDay)}
               {/each}
             </ul>
           </details>
@@ -171,10 +206,13 @@
   .home-title {
     margin: 4px 0 12px;
   }
-  /* Official ementa, not an AI title: lighter and ink-2 so the two differ. */
+  /* Official ementa, not an AI title: lighter and ink-2 so the two differ,
+     and one more line, since ementas open with the law they change. */
   .official {
     font-weight: 500;
     color: var(--ink-2);
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
   }
   .deputy {
     display: flex;
@@ -211,14 +249,43 @@
     margin-block: 10px 16px;
     font-size: 12px;
   }
-  .period-title {
+  .list-source {
+    margin-bottom: 8px;
+  }
+  .jump-count {
+    margin-left: 6px;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+  }
+  .finder {
+    display: grid;
+    /* minmax(0, …) lets a long row of shortcuts scroll instead of widening the page. */
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .chips {
+    margin-bottom: 4px;
+  }
+  /* Anchors and keyboard focus stop below the sticky finder, not under it. */
+  :global(html) {
+    scroll-padding-top: 136px;
+  }
+  /* Nothing to show (no JavaScript and one group, or a search with no match):
+     no empty bar and no empty navigation landmark. */
+  .finder:not(:has(> :not([hidden]))),
+  .finder nav:not(:has(li:not([hidden]))) {
+    display: none;
+  }
+  .group-title {
     display: flex;
     align-items: baseline;
     gap: 8px;
     margin: 24px 0 8px;
     font-size: 17px;
   }
-  .period-count {
+  .group-count {
     font-size: 14px;
     font-weight: 400;
     font-variant-numeric: tabular-nums;

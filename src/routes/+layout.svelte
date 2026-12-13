@@ -50,7 +50,7 @@
 </script>
 
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header wrap">
+<header id="topo" class="site-header wrap">
   <a class="brand" href={resolve("/")} aria-label="Vigia do Povo, início"
     >Vigia do Povo</a
   >
@@ -87,3 +87,19 @@
     ><a href={resolve("llms.txt")}>Dados para IA (llms.txt)</a>
   </div>
 </footer>
+<!-- A plain anchor, so it works on the pages that ship no JavaScript. -->
+<a
+  class="to-top"
+  href="#topo"
+  aria-label="Voltar ao topo"
+  title="Voltar ao topo"
+  ><svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg
+  ></a
+>

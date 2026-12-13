@@ -1186,6 +1186,44 @@ summary {
   white-space: nowrap;
   border: 0;
 }
+/* "Voltar ao topo": above the tab bar on phones, in the corner on desktop.
+   Where scroll-driven animations exist it shows only after some scrolling;
+   elsewhere it simply stays visible. */
+.to-top {
+  position: fixed;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: calc(76px + env(safe-area-inset-bottom));
+  z-index: 15;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--ink) 18%, transparent);
+}
+.to-top svg {
+  width: 22px;
+  height: 22px;
+}
+@supports (animation-timeline: scroll()) {
+  .to-top {
+    /* Hidden for the first 200px of scrolling, then fully shown. */
+    animation: to-top step-end both;
+    animation-timeline: scroll(root);
+    animation-range: 0 200px;
+  }
+  @keyframes to-top {
+    from {
+      visibility: hidden;
+    }
+    to {
+      visibility: visible;
+    }
+  }
+}
 .skip-link {
   position: absolute;
   top: -60px;
@@ -1254,6 +1292,10 @@ summary {
   }
   .site-header nav svg {
     display: none;
+  }
+  .to-top {
+    bottom: 24px;
+    right: 24px;
   }
   .site-footer {
     grid-template-columns: auto 1fr;

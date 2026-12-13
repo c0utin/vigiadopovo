@@ -2,12 +2,12 @@
 // stays listed; with it, search and topic chips filter the rows.
 (() => {
   const $ = (selector) => document.querySelector(selector);
-  const filters = $("[data-filters]");
   const input = $("#busca");
   const rows = [...document.querySelectorAll("[data-search]")];
   const chips = [...document.querySelectorAll("[data-topic-filter]")];
   const count = $("[data-count]");
-  const periods = [...document.querySelectorAll("[data-period]")];
+  const groups = [...document.querySelectorAll("[data-group]")];
+  const jumps = document.querySelectorAll("[data-jump]");
   const mores = [...document.querySelectorAll(".more")];
   const empty = $("[data-empty]");
   const clean = (value) =>
@@ -34,17 +34,25 @@
     }
     // A match may sit behind "Ver todos", so filtering opens those lists.
     for (const more of mores) more.open = filtering;
-    for (const period of periods) {
-      const visible = period.querySelectorAll("[data-search]:not([hidden])");
-      period.hidden = !visible.length;
-      period.querySelector("[data-period-count]").textContent = visible.length;
+    for (const group of groups) {
+      const visible = group.querySelectorAll("[data-search]:not([hidden])");
+      group.hidden = !visible.length;
+      group.querySelector("[data-group-count]").textContent = visible.length;
+    }
+    // Shortcuts follow their group: same count, and gone once it has no match.
+    for (const jump of jumps) {
+      const group = document.getElementById(jump.dataset.jump);
+      jump.hidden = group.hidden;
+      jump.querySelector("[data-jump-count]").textContent =
+        group.querySelector("[data-group-count]").textContent;
     }
     for (const chip of chips)
       chip.setAttribute("aria-pressed", chip.dataset.topicFilter === topic);
     count.textContent = `${shown} ${shown === 1 ? "proposta" : "propostas"}`;
     empty.hidden = shown > 0;
   };
-  filters.hidden = false;
+  for (const part of document.querySelectorAll("[data-filters]"))
+    part.hidden = false;
   input.addEventListener("input", update);
   for (const chip of chips)
     chip.addEventListener("click", () => {
