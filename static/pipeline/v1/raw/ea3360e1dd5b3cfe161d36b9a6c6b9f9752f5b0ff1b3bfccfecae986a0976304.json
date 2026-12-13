@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-02T12:54",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+      "ementaDetalhada": null,
+      "id": 2661182,
+      "justificativa": null,
+      "keywords": "Medida de segurança; Atividade física; Academia de ginástica; exigência; Atestado médico; Questionário; Aptidão física; prevenção; Emergência médica",
+      "numero": 6059,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 924,
+        "codTipoTramitacao": "196",
+        "dataHora": "2026-12-11T10:00",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "despacho": "Aprovado o requerimento nº 4597/2026, Dos Srs. Doutor Luizinho e Rodrigo Gambale, que solicita urgência (art. 155) para o PL 6059/2026.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 9,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208346",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-13T01:20:57.935Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182"
+}

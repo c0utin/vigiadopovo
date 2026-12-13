@@ -1,5 +1,41 @@
 [
   {
+    "id": 2664830,
+    "sourceHash": "1de7980e4208da28ed04d882443717b85dddc6ff21b0aa50112b4a62d233a944",
+    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664830"
+  },
+  {
+    "id": 2664816,
+    "sourceHash": "d7249e9628973cb4d2b62527c4ffd237b5f6e5f9d42124a3991a1acaf719ae84",
+    "ementa": "Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664816"
+  },
+  {
+    "id": 2664815,
+    "sourceHash": "8172b9c9dc76b7a745f52220182736c49c9a45417a5d96cd5f4e028cc08822dc",
+    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664815"
+  },
+  {
+    "id": 2664812,
+    "sourceHash": "630665b136bb24ed8ff8ec69cb20a802fa46eeaf36da60d2e59ab6ea291b3220",
+    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664812"
+  },
+  {
+    "id": 2664810,
+    "sourceHash": "ee26ef96c0515d1794af953b3c648fb47734e390d5a24d0961d7d84b37287fe6",
+    "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a licença para acompanhamento e assistência de filho ou dependente em tratamento de saúde e assegurar a validade do atestado de acompanhamento para fins trabalhistas.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664810"
+  },
+  {
+    "id": 2664809,
+    "sourceHash": "a775add1a5a3cfc77f947a09648bb8029eb27df7e327cc5af4eb8afe2905bed3",
+    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena no crime de apologia de crime ou criminoso praticado na internet, mediante contratação de anúncio ou impulsionamento.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664809"
+  },
+  {
     "id": 2664406,
     "sourceHash": "9237701d682159d7eafd6acebe9a9b6da7d54367d39332d7a3d92dc845643bc2",
     "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro.",
@@ -106,6 +142,12 @@
     "sourceHash": "d9ce4137fa0064891959b8d5b737742ed4767eddd440b92cddb84113fc08a6c2",
     "ementa": "Altera a Lei nº 10.880/2004 para assegurar transporte escolar acessível.",
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663038"
+  },
+  {
+    "id": 2662639,
+    "sourceHash": "6bec0be1f606673e32d994ebffb99d0aa3cbb04203d07312e26fcc885bb6a5d7",
+    "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639"
   },
   {
     "id": 2662627,
@@ -1002,6 +1044,12 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617269"
   },
   {
+    "id": 2607058,
+    "sourceHash": "114f9e2a5b76647516bf2640f5fb9793740b40f35fc52777b3818586953a178c",
+    "ementa": "Propõe o Plano Anual de Fiscalização e Controle – PAFC 2026, nos termos do art. 61-A do Regimento Interno e da Resolução nº 25, de 2017.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058"
+  },
+  {
     "id": 2602370,
     "sourceHash": "58b03f29295afb14adaf33d86303b530cd191db8349d3ac0b71b19da60354bb6",
     "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei  nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa) para dispor sobre a responsabilização por interdição abusiva",
@@ -1176,6 +1224,12 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2238560"
   },
   {
+    "id": 2119881,
+    "sourceHash": "6b3f8021c41c867890ef219d2030bc03713357d2917cc2cb362d232edbb66038",
+    "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+  },
+  {
     "id": 1194323,
     "sourceHash": "04aea1d70cbe046b88f9e55ccf4b4a0a8d6c23796d0f8cdb879a0df5b2454ecd",
     "ementa": "Dispõe sobre a criação de Varas do Trabalho na jurisdição do Tribunal Regional do Trabalho da 4ª Região e dá outras providências.",
@@ -1200,57 +1254,21 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/606005"
   },
   {
-    "id": 2664830,
-    "sourceHash": "1de7980e4208da28ed04d882443717b85dddc6ff21b0aa50112b4a62d233a944",
-    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664830"
+    "id": 2662557,
+    "sourceHash": "10bd09a36a3ea4eb295f636b7778bb02b5fe2a56ff28624b76b9dda14383249f",
+    "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557"
   },
   {
-    "id": 2664816,
-    "sourceHash": "d7249e9628973cb4d2b62527c4ffd237b5f6e5f9d42124a3991a1acaf719ae84",
-    "ementa": "Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664816"
+    "id": 2661182,
+    "sourceHash": "bebcc0e50fb9a7378b9356f930ac7daa880c963b30bb7e7620f488626a2e3211",
+    "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182"
   },
   {
-    "id": 2664815,
-    "sourceHash": "8172b9c9dc76b7a745f52220182736c49c9a45417a5d96cd5f4e028cc08822dc",
-    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664815"
-  },
-  {
-    "id": 2664812,
-    "sourceHash": "630665b136bb24ed8ff8ec69cb20a802fa46eeaf36da60d2e59ab6ea291b3220",
-    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664812"
-  },
-  {
-    "id": 2664810,
-    "sourceHash": "ee26ef96c0515d1794af953b3c648fb47734e390d5a24d0961d7d84b37287fe6",
-    "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a licença para acompanhamento e assistência de filho ou dependente em tratamento de saúde e assegurar a validade do atestado de acompanhamento para fins trabalhistas.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664810"
-  },
-  {
-    "id": 2664809,
-    "sourceHash": "a775add1a5a3cfc77f947a09648bb8029eb27df7e327cc5af4eb8afe2905bed3",
-    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena no crime de apologia de crime ou criminoso praticado na internet, mediante contratação de anúncio ou impulsionamento.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664809"
-  },
-  {
-    "id": 2119881,
-    "sourceHash": "6b3f8021c41c867890ef219d2030bc03713357d2917cc2cb362d232edbb66038",
-    "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
-  },
-  {
-    "id": 2607058,
-    "sourceHash": "114f9e2a5b76647516bf2640f5fb9793740b40f35fc52777b3818586953a178c",
-    "ementa": "Propõe o Plano Anual de Fiscalização e Controle – PAFC 2026, nos termos do art. 61-A do Regimento Interno e da Resolução nº 25, de 2017.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607058"
-  },
-  {
-    "id": 2662639,
-    "sourceHash": "6bec0be1f606673e32d994ebffb99d0aa3cbb04203d07312e26fcc885bb6a5d7",
-    "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639"
+    "id": 2631193,
+    "sourceHash": "811b60d5824a859fd272ef3a92320e4183020ed6185c94e38cc3f7398ceddd7f",
+    "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193"
   }
 ]

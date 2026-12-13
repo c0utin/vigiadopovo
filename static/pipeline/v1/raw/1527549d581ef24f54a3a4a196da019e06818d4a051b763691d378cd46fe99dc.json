@@ -1,0 +1,77 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-11",
+      "dataHoraRegistro": "2026-12-11T14:02:42",
+      "dataHoraUltimaAberturaVotacao": "2026-12-11T14:02:22",
+      "descUltimaAberturaVotacao": "Votação da Redação Final.",
+      "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Bruno Ganem (PODE/SP).",
+      "efeitosRegistrados": [],
+      "id": "2631193-22",
+      "idEvento": 85725,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-11T10:00",
+          "ementa": "Parecer proferido em Plenário pelo Relator Dep. Bruno Ganem (PODE/SP) pela: • Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela aprovação do texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, nos termos do Projeto de Decreto Legislativo adotado. • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Tratado. • Comissão da Amazônia e dos Povos Originários e Tradicionais, que conclui pela aprovação do Tratado. • Comissão de Indústria, Comércio e Serviços, que conclui pela aprovação do Tratado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Tratado e do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional.",
+          "id": 2664787,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664787"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-09T20:03",
+          "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024",
+          "id": 2664084,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664084"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-11-24T18:50",
+          "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência da Mensagem nº 513, de 2026.",
+          "id": 2659341,
+          "numero": 4527,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659341"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 411,
+          "dataApresentacao": "2026-06-10T10:11",
+          "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024",
+          "id": 2631193,
+          "numero": 513,
+          "siglaTipo": "MSC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-11T13:56:29",
+        "descricao": "Parecer proferido em Plenário pelo Relator Dep. Bruno Ganem (PODE/SP) pela:\r\n• Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela aprovação do texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, nos termos do Projeto de Decreto Legislativo adotado.\r\n• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Tratado.\r\n• Comissão da Amazônia e dos Povos Originários e Tradicionais, que conclui pela aprovação do Tratado.\r\n• Comissão de Indústria, Comércio e Serviços, que conclui pela aprovação do Tratado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Tratado e do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664787"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-22",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-22",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-13T01:15:53.597Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-22"
+}

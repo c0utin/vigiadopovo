@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T14:03:56",
+        "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2662728-10",
+        "proposicaoObjeto": "REQ 4636/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662728-10",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662728"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T14:03:02",
+        "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2661296-10",
+        "proposicaoObjeto": "REQ 4597/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661296-10",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661296"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T14:02:42",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Bruno Ganem (PODE/SP).",
+        "id": "2631193-22",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-22",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T14:02:13",
+        "descricao": "Aprovado o Projeto de Decreto Legislativo nº 1.367, de 2026, adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional.",
+        "id": "2631193-20",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-20",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T13:46:35",
+        "descricao": "Aprovada a Redação Final.",
+        "id": "2119881-465",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-465",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": null,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T13:45:55",
+        "descricao": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
+        "id": "2119881-463",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-463",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": null,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T13:14:26",
+        "descricao": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
+        "id": "2119881-459",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": null,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T13:04:09",
+        "descricao": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
+        "id": "2119881-457",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-457",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-12&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-12&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=2&itens=8",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-12&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=8",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-12&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=113&itens=8",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-13T01:15:53.084Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-12&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}
