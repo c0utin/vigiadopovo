@@ -182,7 +182,7 @@
     flex: none;
     font-size: 13px;
     font-weight: 600;
-    color: var(--green);
+    color: var(--ink);
   }
   .deputy .select {
     flex: 1 1 0;
@@ -206,14 +206,14 @@
     font-size: 13px;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: var(--green-2);
+    color: var(--ink-2);
   }
   .period-count {
     min-width: 26px;
     padding: 1px 8px;
     border-radius: 99px;
-    background: var(--lime);
-    color: var(--on-lime);
+    background: var(--accent-soft);
+    color: var(--accent);
     font-size: 13px;
     text-align: center;
     letter-spacing: 0;

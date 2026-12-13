@@ -543,7 +543,7 @@
 <style>
   .load-panel {
     padding: 18px;
-    background: var(--surface-alt);
+    background: var(--surface-2);
     border: 1px solid var(--line);
     border-radius: var(--radius);
     line-height: 1.6;
@@ -572,7 +572,7 @@
     font-size: 15px;
     font-weight: 600;
     line-height: 1.35;
-    color: var(--green);
+    color: var(--ink);
   }
   .voting-head {
     display: grid;

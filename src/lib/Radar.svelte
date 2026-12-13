@@ -87,18 +87,18 @@
     stroke-dasharray: 4 4;
   }
   .shape {
-    fill: var(--lime);
+    fill: var(--accent-soft);
     fill-opacity: 0.7;
-    stroke: var(--green);
+    stroke: var(--accent);
     stroke-width: 2;
     stroke-linejoin: round;
   }
   .dot {
-    fill: var(--green);
+    fill: var(--accent);
   }
   text {
     font-size: 12px;
-    fill: var(--text);
+    fill: var(--ink);
   }
   .axis {
     font-weight: 700;

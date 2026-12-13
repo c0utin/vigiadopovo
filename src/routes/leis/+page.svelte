@@ -1073,9 +1073,9 @@
     flex: none;
     min-width: 5ch;
     text-align: right;
-    font-weight: 800;
+    font-weight: 700;
     font-variant-numeric: tabular-nums;
-    color: var(--green);
+    color: var(--ink);
   }
   .uf {
     flex: none;
@@ -1103,14 +1103,14 @@
     stroke: var(--line);
   }
   .caixa.destaque rect {
-    fill: var(--soft);
-    stroke: var(--green-2);
+    fill: var(--accent-soft);
+    stroke: var(--accent);
   }
   .caixa text {
     text-anchor: middle;
     font-size: 14px;
     font-weight: 700;
-    fill: var(--green);
+    fill: var(--ink);
   }
   .caixa text.sub {
     font-size: 12px;
@@ -1119,11 +1119,11 @@
   }
   .linha {
     fill: none;
-    stroke: var(--green-2);
+    stroke: var(--muted);
     stroke-width: 1.6;
   }
   .seta {
-    fill: var(--green-2);
+    fill: var(--muted);
   }
   .linha.tracejada {
     stroke-dasharray: 4 4;
@@ -1140,7 +1140,7 @@
   }
   .rotulo-seta {
     font-size: 12px;
-    font-weight: 800;
+    font-weight: 700;
     fill: var(--ink-2);
     paint-order: stroke;
     stroke: var(--bg);
@@ -1178,12 +1178,12 @@
     color: var(--ink);
     background: color-mix(
       in srgb,
-      var(--green-2) calc(var(--v) * 0.85%),
+      var(--accent) calc(var(--v) * 0.85%),
       var(--surface)
     );
   }
   .matriz td.forte {
-    color: var(--on-green);
+    color: var(--on-accent);
   }
   .sr-only {
     position: absolute;
@@ -1248,7 +1248,7 @@
     font-size: 13px;
   }
   tbody th {
-    color: var(--green);
+    color: var(--ink);
   }
   @media (max-width: 560px) {
     .tabela table,

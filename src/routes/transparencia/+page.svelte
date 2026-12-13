@@ -414,9 +414,9 @@
   }
   .step {
     font-size: 18px;
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.3;
-    color: var(--accent-text);
+    color: var(--accent);
   }
   .rows > li + li {
     border-top: 1px solid var(--divider);
@@ -471,15 +471,15 @@
   }
   .transformation {
     padding: 12px 14px;
-    background: var(--surface-alt);
-    border-left: 2px solid var(--accent-strong);
+    background: var(--surface-2);
+    border-left: 2px solid var(--accent);
   }
   .inspect {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
     font-weight: 700;
-    color: var(--green);
+    color: var(--accent);
   }
   .accordion .button {
     margin-top: 8px;

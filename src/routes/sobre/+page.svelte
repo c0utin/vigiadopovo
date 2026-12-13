@@ -225,7 +225,7 @@
     display: block;
     padding: 12px 14px;
     border: 1px solid var(--line);
-    border-radius: 12px;
+    border-radius: var(--radius);
     background: var(--surface);
     text-decoration: none;
   }

@@ -337,9 +337,9 @@
   .pos {
     flex: none;
     width: 40px;
-    font-weight: 800;
+    font-weight: 700;
     font-variant-numeric: tabular-nums;
-    color: var(--green);
+    color: var(--ink);
   }
   /* The snapshot fits one line on a 390px phone. */
   .page-head .snapshot {
@@ -360,16 +360,16 @@
     gap: 4px;
     margin-bottom: 8px;
     padding: 12px;
-    border-radius: 12px;
-    background: var(--green);
-    color: var(--on-green);
+    border-radius: var(--radius);
+    background: var(--accent-soft);
+    color: var(--ink);
     font-size: 14px;
   }
   .formula code {
     margin-bottom: 6px;
     font-size: 15px;
     font-weight: 700;
-    color: var(--lime);
+    color: var(--accent);
   }
   .accordion > .disclosure > :not(summary) {
     max-width: 70ch;

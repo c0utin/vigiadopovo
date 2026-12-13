@@ -252,7 +252,7 @@
     margin: 0;
     font-size: 15px;
     font-weight: 700;
-    color: var(--green);
+    color: var(--ink);
   }
   .links {
     display: flex;

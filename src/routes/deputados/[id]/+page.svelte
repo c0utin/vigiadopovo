@@ -793,8 +793,8 @@
     height: auto;
     aspect-ratio: 3 / 4;
     object-fit: cover;
-    border-radius: 12px;
-    background: var(--surface-alt);
+    border-radius: var(--radius);
+    background: var(--surface-2);
   }
   .meta {
     margin: 0;
@@ -813,7 +813,7 @@
     min-height: 44px;
     font-size: 15px;
     font-weight: 700;
-    color: var(--green);
+    color: var(--accent);
   }
 
   /* Links whose tap area is 44px tall while the line keeps its height: the
@@ -823,7 +823,7 @@
     padding-block: 12px;
     margin-block: -12px;
     font-weight: 700;
-    color: var(--green);
+    color: var(--accent);
   }
   .vote {
     color: var(--tone-fg);
@@ -919,14 +919,14 @@
     background: var(--median-bar);
   }
   .compare .me .bar > span {
-    background: var(--green);
+    background: var(--accent);
   }
   .range-box {
     display: grid;
     gap: 6px;
     margin-block: 14px 10px;
     padding: 12px;
-    border-radius: 12px;
+    border-radius: var(--radius);
     background: var(--bg);
   }
   .range-text {
