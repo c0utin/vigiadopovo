@@ -79,7 +79,12 @@
     {data.deputies.length} deputados em exercício
   </p>
 
-  <ul class="rows">
+  <div class="rows-head" aria-hidden="true">
+    <span></span><span>Deputado</span><span>Partido</span><span class="num"
+      >Pontos</span
+    ><span class="num">Posição</span>
+  </div>
+  <ul class="rows table">
     {#each data.deputies as d}<li
         class="row tap"
         data-deputy
@@ -112,13 +117,16 @@
               : ""}
           </p>
         </div>
-        {#if d.points !== null}<span class="row-trail"
-            ><strong
-              >{d.points.toLocaleString("pt-BR", {
-                maximumFractionDigits: 2,
-              })}</strong
-            >
-            pts · {d.rank}º</span
+        {#if d.points !== null}<span class="row-trail cells"
+            ><span class="num"
+              ><strong
+                >{d.points.toLocaleString("pt-BR", {
+                  maximumFractionDigits: 2,
+                })}</strong
+              > pts</span
+            ><span class="num"
+              ><span class="cell-sep">{" · "}</span>{d.rank}º</span
+            ></span
           >{/if}
         <span class="chev" aria-hidden="true"></span>
       </li>{/each}
@@ -155,6 +163,10 @@
 {@html `<script>${script}<\/script>`}
 
 <style>
+  /* Columns on wide screens: photo, name, party, points, position, chevron. */
+  .deputies-page {
+    --cols: 44px minmax(0, 1fr) 10rem 6rem 4.5rem 12px;
+  }
   .count {
     margin: 8px 0 0;
     font-size: 14px;

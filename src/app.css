@@ -877,6 +877,14 @@ summary {
   -webkit-line-clamp: 1;
 }
 
+/* Lists that read as tables on wide screens, from the same markup: .rows-head
+   labels the columns, and each row's parts become cells of one grid (--cols,
+   set per list). Text that must become its own cell sits in its own element;
+   .cell-sep is the phone-only glue between cells (", faixa ", " · "). */
+.rows-head {
+  display: none;
+}
+
 /* Distribution bar: one segment per part, sized by --n, toned by data-tone. */
 .split {
   display: flex;
@@ -1312,7 +1320,49 @@ summary {
   .section-nav {
     margin-inline: 0;
     padding-inline: 0;
-    border-bottom: 0;
+  }
+  .rows-head,
+  .rows.table > .row {
+    display: grid;
+    grid-template-columns: var(--cols);
+    gap: 0 16px;
+    align-items: center;
+  }
+  .rows-head {
+    padding: 0 14px 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .rows.table .row-main,
+  .rows.table .row-meta,
+  .rows.table .cells {
+    display: contents;
+  }
+  /* Hidden from sight only: screen readers still hear "PSD-RJ, faixa 1º". */
+  .rows.table .cell-sep {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+  .rows.table .row-trail strong {
+    display: inline;
+  }
+  /* Rows without points (former deputies) let their description fill the
+     empty columns instead of squeezing into one. */
+  .rows.table > .row:not(:has(.row-trail)) .row-meta {
+    /* -webkit-box keeps the one-line clamp of the former deputies' rows. */
+    display: -webkit-box;
+    grid-column: 3 / -2;
+  }
+  /* The chevron or external icon always closes the row, even when a cell
+     (such as points before the ranking exists) is missing. */
+  .rows.table .chev,
+  .rows.table .external {
+    grid-column: -2;
   }
 }
 @media (prefers-reduced-motion: reduce) {

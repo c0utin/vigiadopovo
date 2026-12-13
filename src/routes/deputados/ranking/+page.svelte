@@ -53,10 +53,12 @@
         href={`${resolve(`deputados/${r.id}/`)}#qualidade`}>{r.name}</a
       >
       <p class="row-meta clamp-2">
-        {partyState(r.party, r.state)}, faixa {range(r.rankRange)}
+        <span>{partyState(r.party, r.state)}</span><span
+          ><span class="cell-sep">{", faixa "}</span>{range(r.rankRange)}</span
+        >
       </p>
     </div>
-    <span class="row-trail"><strong>{number(r.points)}</strong> pts</span>
+    <span class="row-trail num"><strong>{number(r.points)}</strong> pts</span>
     <span class="chev" aria-hidden="true"></span>
   </li>
 {/snippet}
@@ -101,13 +103,22 @@
     >
     <p class="hint" data-empty hidden>Nenhum deputado encontrado.</p>
 
-    <ol class="rows" aria-label="Classificação dos deputados">
+    <div class="rows-head" aria-hidden="true">
+      <span>Posição</span><span>Deputado</span><span>Partido</span><span
+        >Faixa</span
+      ><span class="num">Pontos</span>
+    </div>
+    <ol class="rows table" aria-label="Classificação dos deputados">
       {#each data.rows.slice(0, 20) as r}{@render row(r)}{/each}
     </ol>
     {#if data.rows.length > 20}
       <details class="more">
         <summary>Ver todos ({data.rows.length})</summary>
-        <ol class="rows" start="21" aria-label="Classificação dos deputados">
+        <ol
+          class="rows table"
+          start="21"
+          aria-label="Classificação dos deputados"
+        >
           {#each data.rows.slice(20) as r}{@render row(r)}{/each}
         </ol>
       </details>
@@ -342,6 +353,10 @@
 {#if q}{@html `<script>${searchScript}<\/script>`}{/if}
 
 <style>
+  /* Columns on wide screens: position, name, party, range, points, chevron. */
+  .ranking-page {
+    --cols: 4.5rem minmax(0, 1fr) 10rem 6rem 6rem 12px;
+  }
   .pos {
     flex: none;
     width: 40px;

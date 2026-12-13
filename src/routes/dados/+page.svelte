@@ -419,7 +419,10 @@
               {/each}
             </ul>
           </div>
-          <ul class="rows">
+          <div class="rows-head" aria-hidden="true">
+            <span>Deputado</span><span>Partido</span><span>Voto</span>
+          </div>
+          <ul class="rows table">
             {#each group.rows as { ballot }}
               {@const linked = profiles.has(ballot.deputyId)}
               <li class="row" class:tap={linked}>
@@ -541,6 +544,10 @@
 </main>
 
 <style>
+  /* Columns on wide screens: name, party, vote, chevron. */
+  .data-page {
+    --cols: minmax(0, 1fr) 10rem 9rem 12px;
+  }
   .load-panel {
     padding: 18px;
     background: var(--surface-2);
@@ -577,9 +584,7 @@
   .voting-head {
     display: grid;
     gap: 6px;
-  }
-  .voting-head + .rows {
-    margin-top: 8px;
+    margin-bottom: 8px;
   }
   .pagination {
     display: flex;
