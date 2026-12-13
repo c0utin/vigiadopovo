@@ -21,6 +21,10 @@
   let uf = $state("");
   let position = $state<string | null>(null);
   let page = $state(1);
+  // Sorting within each voting: "" keeps the official order.
+  let sortKey = $state<"" | "nome" | "partido" | "voto">("");
+  let sortDir = $state(1);
+  const sortLabels = { nome: "Deputado", partido: "Partido", voto: "Voto" };
   const pageSize = 20;
   const missing = "__missing__";
   // Shape check only: the pipeline validates the full schema when it writes the file.
@@ -141,8 +145,9 @@
     votings.filter((v) => !votingId || v.id === votingId),
   );
   const rows = $derived(
-    selectedVotings.flatMap((voting) =>
+    selectedVotings.flatMap((voting, index) =>
       voting.ballots.map((ballot) => ({
+        index,
         voting,
         ballot,
         searchText: normalize(`${ballot.name} ${ballot.deputyId}`),
@@ -167,12 +172,33 @@
         (position === null || ballot.vote === position),
     ),
   );
+  const sortValue = {
+    nome: (b: (typeof rows)[number]["ballot"]) => b.name,
+    partido: (b: (typeof rows)[number]["ballot"]) =>
+      partyState(b.party, b.state, ""),
+    voto: (b: (typeof rows)[number]["ballot"]) => b.vote,
+  };
+  const byText = new Intl.Collator("pt-BR").compare;
+  // Votings keep their order; only the ballots inside each one are sorted.
+  const sortedRows = $derived.by(() => {
+    if (!sortKey) return filteredRows;
+    const value = sortValue[sortKey];
+    return filteredRows.toSorted(
+      (a, b) =>
+        a.index - b.index || sortDir * byText(value(a.ballot), value(b.ballot)),
+    );
+  });
+  function sortBy(key: typeof sortKey, flip = true) {
+    sortDir = flip && key === sortKey ? -sortDir : 1;
+    sortKey = key;
+    page = 1;
+  }
   const pageCount = $derived(
     Math.max(1, Math.ceil(filteredRows.length / pageSize)),
   );
   const currentPage = $derived(Math.min(page, pageCount));
   const visibleRows = $derived(
-    filteredRows.slice((currentPage - 1) * pageSize, currentPage * pageSize),
+    sortedRows.slice((currentPage - 1) * pageSize, currentPage * pageSize),
   );
   const firstShown = $derived(
     filteredRows.length ? (currentPage - 1) * pageSize + 1 : 0,
@@ -389,6 +415,19 @@
       {#if filteredRows.length}Mostrando {firstShown}–{lastShown} de {filteredRows.length}{:else}Nenhum
         voto{/if}
     </p>
+    {#if filteredRows.length}<label class="sort-by"
+        >Ordenar por <select
+          class="select"
+          value={sortKey}
+          onchange={(event) =>
+            sortBy(event.currentTarget.value as typeof sortKey, false)}
+          ><option value="">Ordem oficial</option><option value="nome"
+            >Deputado</option
+          ><option value="partido">Partido</option><option value="voto"
+            >Voto</option
+          ></select
+        ></label
+      >{/if}
 
     {#if visibleRows.length}
       {#each groups as group (group.voting.id)}
@@ -419,8 +458,19 @@
               {/each}
             </ul>
           </div>
-          <div class="rows-head" aria-hidden="true">
-            <span>Deputado</span><span>Partido</span><span>Voto</span>
+          <div class="rows-head">
+            {#each Object.entries(sortLabels) as [key, label]}
+              {@const on = sortKey === key}
+              <button
+                type="button"
+                aria-pressed={on}
+                data-dir={on ? (sortDir > 0 ? "asc" : "desc") : ""}
+                aria-label={on
+                  ? `${label}, ${sortDir > 0 ? "crescente" : "decrescente"}`
+                  : undefined}
+                onclick={() => sortBy(key as typeof sortKey)}>{label}</button
+              >
+            {/each}
           </div>
           <ul class="rows table">
             {#each group.rows as { ballot }}

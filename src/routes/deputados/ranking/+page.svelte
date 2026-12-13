@@ -3,6 +3,8 @@
   import type { PageData } from "./$types";
   import { date, partyState } from "#lib/format.ts";
   import DeputiesTabs from "#lib/DeputiesTabs.svelte";
+  import sortRows from "#lib/sort-rows.js?raw";
+  import script from "./ranking.js?raw";
 
   let { data }: { data: PageData } = $props();
   const q = $derived(data.quality);
@@ -15,26 +17,6 @@
     value.toLocaleString("pt-BR", { maximumFractionDigits: 2 });
   const range = (r: [number, number]) =>
     r[0] === r[1] ? `${r[0]}º` : `${r[0]}º–${r[1]}º`;
-  // Progressive enhancement: without JavaScript every deputy stays listed.
-  const searchScript = `(() => {
-  const clean = (value) => value.normalize("NFD").replace(/\\p{M}/gu, "").toLowerCase().trim();
-  const search = document.querySelector("[data-search]");
-  const input = document.querySelector("#busca");
-  const more = document.querySelector("details.more");
-  const rows = [...document.querySelectorAll("[data-name]")];
-  const empty = document.querySelector("[data-empty]");
-  search.hidden = false;
-  input.addEventListener("input", () => {
-    const query = clean(input.value);
-    let shown = 0;
-    for (const row of rows) {
-      row.hidden = !clean(row.dataset.name).includes(query);
-      if (!row.hidden) shown++;
-    }
-    if (query && more) more.open = true;
-    empty.hidden = shown > 0;
-  });
-})();`;
 </script>
 
 <svelte:head
@@ -103,10 +85,28 @@
     >
     <p class="hint" data-empty hidden>Nenhum deputado encontrado.</p>
 
-    <div class="rows-head" aria-hidden="true">
-      <span>Posição</span><span>Deputado</span><span>Partido</span><span
-        >Faixa</span
-      ><span class="num">Pontos</span>
+    <label class="sort-by" hidden
+      >Ordenar por <select class="select" data-sort-select autocomplete="off"
+        ><option value="posicao">Posição</option><option value="nome"
+          >Nome</option
+        ><option value="partido">Partido</option><option value="faixa"
+          >Faixa</option
+        ><option value="pontos">Mais pontos</option></select
+      ></label
+    >
+    <!-- Column buttons sort the list; without JavaScript they stay disabled. -->
+    <div class="rows-head">
+      <button type="button" data-sort="posicao" disabled>Posição</button><button
+        type="button"
+        data-sort="nome"
+        disabled>Deputado</button
+      ><button type="button" data-sort="partido" disabled>Partido</button
+      ><button type="button" data-sort="faixa" disabled>Faixa</button><button
+        type="button"
+        class="num"
+        data-sort="pontos"
+        disabled>Pontos</button
+      >
     </div>
     <ol class="rows table" aria-label="Classificação dos deputados">
       {#each data.rows.slice(0, 20) as r}{@render row(r)}{/each}
@@ -350,7 +350,7 @@
     </div>
   {/if}
 </main>
-{#if q}{@html `<script>${searchScript}<\/script>`}{/if}
+{#if q}{@html `<script>${sortRows}${script}<\/script>`}{/if}
 
 <style>
   /* Columns on wide screens: position, name, party, range, points, chevron. */

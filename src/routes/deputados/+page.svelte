@@ -4,6 +4,7 @@
   import { date, partyState } from "#lib/format.ts";
   import AskAI from "#lib/AskAI.svelte";
   import DeputiesTabs from "#lib/DeputiesTabs.svelte";
+  import sortRows from "#lib/sort-rows.js?raw";
   import script from "./deputados.js?raw";
 
   let { data }: { data: PageData } = $props();
@@ -75,14 +76,33 @@
       >
     </div>
   </div>
-  <p class="count" data-count aria-live="polite">
-    {data.deputies.length} deputados em exercício
-  </p>
+  <div class="list-bar">
+    <p class="count" data-count aria-live="polite">
+      {data.deputies.length} deputados em exercício
+    </p>
+    <label class="sort-by" hidden
+      >Ordenar por <select class="select" data-sort-select autocomplete="off"
+        ><option value="nome">Nome</option><option value="partido"
+          >Partido</option
+        ><option value="pontos">Mais pontos</option><option value="posicao"
+          >Posição</option
+        ></select
+      ></label
+    >
+  </div>
 
-  <div class="rows-head" aria-hidden="true">
-    <span></span><span>Deputado</span><span>Partido</span><span class="num"
-      >Pontos</span
-    ><span class="num">Posição</span>
+  <!-- Column buttons sort the list; without JavaScript they stay disabled. -->
+  <div class="rows-head">
+    <span></span><button type="button" data-sort="nome" disabled
+      >Deputado</button
+    ><button type="button" data-sort="partido" disabled>Partido</button><button
+      type="button"
+      class="num"
+      data-sort="pontos"
+      disabled>Pontos</button
+    ><button type="button" class="num" data-sort="posicao" disabled
+      >Posição</button
+    >
   </div>
   <ul class="rows table">
     {#each data.deputies as d}<li
@@ -160,15 +180,27 @@
     what="todos os deputados desde 1826"
   />
 </main>
-{@html `<script>${script}<\/script>`}
+{@html `<script>${sortRows}${script}<\/script>`}
 
 <style>
   /* Columns on wide screens: photo, name, party, points, position, chevron. */
   .deputies-page {
     --cols: 44px minmax(0, 1fr) 10rem 6rem 4.5rem 12px;
   }
+  /* The count and, on phones, "Ordenar por" share one line. */
+  .list-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 12px;
+    margin-top: 8px;
+  }
+  .list-bar .sort-by {
+    margin: 0;
+  }
   .count {
-    margin: 8px 0 0;
+    margin: 0;
     font-size: 14px;
     font-weight: 700;
     color: var(--ink);
