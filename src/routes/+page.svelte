@@ -194,6 +194,15 @@
     min-width: 56px;
     padding-inline: 10px;
   }
+  /* Below 360px the question takes its own line so the select stays readable. */
+  @media (max-width: 359px) {
+    .deputy {
+      flex-wrap: wrap;
+    }
+    .deputy label {
+      flex-basis: 100%;
+    }
+  }
   .caveat {
     margin-block: 10px 16px;
     font-size: 12px;

@@ -2,6 +2,7 @@
   import { asset, resolve } from "$app/paths";
   import type { PageData } from "./$types";
   import { date } from "#lib/format.ts";
+  import DeputiesTabs from "#lib/DeputiesTabs.svelte";
 
   let { data }: { data: PageData } = $props();
   const q = $derived(data.quality);
@@ -62,6 +63,7 @@
 
 <main id="conteudo" class="wrap page ranking-page">
   <header class="page-head">
+    {#if q}<DeputiesTabs current="ranking" />{/if}
     <h1>Quem mais aprova leis?</h1>
     {#if q}
       {#if data.collectedAt}<p class="snapshot">

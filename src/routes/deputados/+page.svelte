@@ -3,6 +3,7 @@
   import type { PageData } from "./$types";
   import { date } from "#lib/format.ts";
   import AskAI from "#lib/AskAI.svelte";
+  import DeputiesTabs from "#lib/DeputiesTabs.svelte";
   import script from "./deputados.js?raw";
 
   let { data }: { data: PageData } = $props();
@@ -17,6 +18,7 @@
 
 <main id="conteudo" class="wrap page deputies-page">
   <header class="page-head">
+    {#if data.ranking}<DeputiesTabs current="lista" />{/if}
     <h1>Deputados</h1>
     {#if data.collectedAt}<p class="snapshot">
         Atualizado em {date(data.collectedAt)}

@@ -175,41 +175,11 @@ code {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 21px;
-  letter-spacing: -0.02em;
+  font-size: 20px;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
   color: var(--ink);
-}
-.brand-light {
-  font-weight: 400;
-}
-.brand-dot {
-  color: var(--accent);
-}
-.brand-icon {
-  display: inline-grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  margin-right: 8px;
-  border-radius: 9px;
-  background: var(--accent);
-  color: var(--accent-soft);
-  font-size: 18px;
-  letter-spacing: 0;
-}
-.independent {
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--accent);
-  padding: 4px 10px;
-  border-radius: 99px;
-  background: var(--accent-soft);
-}
-.desktop-note {
-  display: none;
 }
 .site-header nav {
   position: fixed;
@@ -221,8 +191,8 @@ code {
   background: var(--tabbar);
   backdrop-filter: blur(8px);
   border-top: 1px solid var(--line);
-  padding: 6px max(4px, env(safe-area-inset-right))
-    calc(6px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-left));
+  padding: 0 max(4px, env(safe-area-inset-right))
+    calc(4px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-left));
 }
 .site-header nav a {
   display: flex;
@@ -230,27 +200,21 @@ code {
   justify-content: center;
   align-items: center;
   gap: 3px;
-  min-height: 56px;
+  min-height: 60px;
   text-decoration: none;
-  font-size: 11.5px;
-  letter-spacing: -0.01em;
+  font-size: 12px;
   font-weight: 600;
   color: var(--muted);
-  border-radius: var(--radius-control);
 }
+/* The current page: accent label with a line on the edge of the bar. */
 .site-header nav a[aria-current="page"] {
   color: var(--accent);
   font-weight: 700;
-}
-.site-header nav a[aria-current="page"] svg {
-  background: var(--accent-soft);
-  color: var(--accent);
+  box-shadow: inset 0 2px 0 var(--accent);
 }
 .site-header nav svg {
-  width: 48px;
-  height: 28px;
-  padding: 3px 12px;
-  border-radius: 99px;
+  width: 24px;
+  height: 24px;
 }
 .site-header nav a:focus-visible {
   outline-offset: -3px;
@@ -643,6 +607,31 @@ summary {
 .page-sections > section {
   scroll-margin-top: 72px;
   margin-top: 12px;
+}
+
+/* Tabs inside one section of the main navigation (DeputiesTabs.svelte). */
+.subnav {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.subnav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  justify-content: center;
+  padding-inline: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--muted);
+}
+.subnav a[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 700;
+  box-shadow: inset 0 -2px 0 var(--accent);
 }
 
 /* Item cards: one anatomy for propositions, bills and votes. */
@@ -1226,8 +1215,9 @@ summary {
     min-height: 72px;
     gap: 24px;
   }
-  .brand {
-    font-size: 24px;
+  .site-header,
+  .site-footer {
+    max-width: 720px;
   }
   .site-header nav {
     position: static;
@@ -1240,22 +1230,14 @@ summary {
   }
   .site-header nav a {
     min-height: 44px;
-    padding: 0 14px;
-    flex-direction: row;
-    gap: 8px;
+    padding: 0 10px;
     font-size: 15px;
   }
   .site-header nav a[aria-current="page"] {
-    background: var(--accent-soft);
-    color: var(--accent);
-  }
-  .site-header nav a[aria-current="page"] svg {
-    background: none;
+    box-shadow: inset 0 -2px 0 var(--accent);
   }
   .site-header nav svg {
-    width: 20px;
-    height: 20px;
-    padding: 0;
+    display: none;
   }
   .site-footer {
     grid-template-columns: auto 1fr;
@@ -1273,11 +1255,6 @@ summary {
     margin-inline: 0;
     padding-inline: 0;
     border-bottom: 0;
-  }
-}
-@media (min-width: 1200px) {
-  .desktop-note {
-    display: inline;
   }
 }
 @media (prefers-reduced-motion: reduce) {
