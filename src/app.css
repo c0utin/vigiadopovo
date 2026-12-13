@@ -14,7 +14,8 @@
   Each color is light-dark(light, dark), so one token serves both themes.
 */
 :root {
-  /* Main color. To go back to the green, use var(--verde). */
+  /* Main color. To go back to the green, use var(--verde), and change the
+     fill of static/favicon.svg too: a static SVG cannot read this token. */
   --petroleo: light-dark(#1b5868, #86c5d6);
   --verde: light-dark(#173e34, #80c6a6);
   --accent: var(--petroleo);
@@ -175,11 +176,30 @@ code {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 20px;
+  font-size: 21px;
+  letter-spacing: -0.02em;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
   color: var(--ink);
+}
+.brand-light {
+  font-weight: 400;
+}
+.brand-dot {
+  color: var(--accent);
+}
+.brand-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-right: 8px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: var(--accent-soft);
+  font-size: 18px;
+  letter-spacing: 0;
 }
 .site-header nav {
   position: fixed;
@@ -1280,6 +1300,9 @@ summary {
   .site-header,
   .site-footer {
     max-width: 720px;
+  }
+  .brand {
+    font-size: 24px;
   }
   .site-header nav {
     position: static;

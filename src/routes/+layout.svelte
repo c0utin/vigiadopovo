@@ -52,7 +52,9 @@
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header id="topo" class="site-header wrap">
   <a class="brand" href={resolve("/")} aria-label="Vigia do Povo, início"
-    >Vigia do Povo</a
+    ><span class="brand-icon" aria-hidden="true">◉</span>vigia<span
+      class="brand-light">do</span
+    >povo<span class="brand-dot">.</span></a
   >
   <nav aria-label="Navegação principal">
     {#each navigation as item}
@@ -77,7 +79,11 @@
 {@render children()}
 <footer class="wrap site-footer">
   <div>
-    <a class="brand" href={resolve("/")}>Vigia do Povo</a>
+    <a class="brand" href={resolve("/")} aria-label="Vigia do Povo, início"
+      >vigia<span class="brand-light">do</span>povo<span class="brand-dot"
+        >.</span
+      ></a
+    >
     <p>Iniciativa independente, sem vínculo com governo ou partidos.</p>
   </div>
   <div class="footer-links">
