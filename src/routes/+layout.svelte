@@ -1,6 +1,5 @@
 <script>
   import { asset, resolve } from "$app/paths";
-  import "@fontsource-variable/atkinson-hyperlegible-next";
   import "../app.css";
   import { page } from "$app/state";
   let { children } = $props();
