@@ -1,20 +1,14 @@
 import portal from "#lib/portal.ts";
-import { normalize } from "#lib/format.ts";
+import { listGroup, normalize } from "#lib/format.ts";
 import { deputies } from "#lib/server/deputies.ts";
-
-// Rows for the homepage and the full list (/propostas/), newest first.
-const PERIODS = [
-  { title: "Últimos 7 dias", maxDays: 7 },
-  { title: "Últimos 30 dias", maxDays: 30 },
-  { title: "Mais antigas", maxDays: Infinity },
-];
 
 const MAX_SEARCHED_AUTHORS = 10;
 
+// Rows for the homepage and the full list (/propostas/), newest first.
 // Ship only row and search fields, never full voting histories or source captures.
 // `limit` keeps the newest rows only, so the homepage stays within its budget.
 export function listProposals(limit = Infinity) {
-  // Periods are relative to the collection day in Brasília, not to the visit:
+  // Groups are relative to the collection day in Brasília, not to the visit:
   // the site is a static snapshot.
   const reference = Date.parse(
     new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(
@@ -33,11 +27,10 @@ export function listProposals(limit = Infinity) {
         .filter((event): event is { date: string } => Boolean(event.date))
         .map((event) => event.date.slice(0, 10));
       const latest = events.reduce((a, b) => (b > a ? b : a));
-      const age = (reference - Date.parse(latest)) / 86_400_000;
       // Without an AI summary the official ementa is the title.
       const title = p.summary?.title ?? p.ementa;
       return {
-        period: PERIODS.findIndex((period) => age <= period.maxDays),
+        group: listGroup(reference, latest),
         row: {
           id: p.id,
           label: p.label,
@@ -61,6 +54,15 @@ export function listProposals(limit = Infinity) {
     })
     .toSorted((a, b) => b.row.date.localeCompare(a.row.date));
   const listed = propositions.slice(0, limit);
+  // Rows are sorted by date, so each group is one run of equal ids.
+  const groups: (ReturnType<typeof listGroup> & {
+    propositions: (typeof listed)[number]["row"][];
+  })[] = [];
+  for (const { group, row } of listed) {
+    const last = groups.at(-1);
+    if (last?.id === group.id) last.propositions.push(row);
+    else groups.push({ ...group, propositions: [row] });
+  }
   return {
     collectedAt: portal.collectedAt,
     // "Quem é o meu deputado?": a plain GET form to /deputados/?uf=.
@@ -73,9 +75,6 @@ export function listProposals(limit = Infinity) {
     ].sort(),
     total: propositions.length,
     listed: listed.length,
-    periods: PERIODS.map((period, index) => ({
-      title: period.title,
-      propositions: listed.filter((p) => p.period === index).map((p) => p.row),
-    })).filter((period) => period.propositions.length),
+    groups,
   };
 }

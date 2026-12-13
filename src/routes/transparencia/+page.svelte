@@ -182,7 +182,7 @@
         <a
           class="button secondary block"
           href={asset(file(provenance.manifestUrl))}
-          download>Baixar manifesto da coleta ↗</a
+          download>Baixar manifesto da coleta</a
         >
         <p class="hash">
           SHA-256 do manifesto: <code>{provenance.manifestHash}</code>
@@ -221,8 +221,7 @@
         </div>
         <ul class="proofs">
           <li>
-            <a href={`${github}/attestations`}
-              >Atestações assinadas no GitHub ↗</a
+            <a href={`${github}/attestations`}>Atestações assinadas no GitHub</a
             >
           </li>
           {#if data.timestamp}<li>
@@ -232,12 +231,12 @@
                     `/pipeline/timestamps/${provenance.manifestHash}.json.ots`,
                   ),
                 )}
-                download>Prova OpenTimestamps do manifesto (.ots) ↗</a
+                download>Prova OpenTimestamps do manifesto (.ots)</a
               >
             </li>{/if}
           <li>
             <a href={`${github}/blob/main/VERIFY.md`}
-              >Passo a passo da verificação ↗</a
+              >Passo a passo da verificação</a
             >
           </li>
         </ul>
@@ -395,7 +394,7 @@
           class="row-title"
           href="https://dadosabertos.camara.leg.br/"
           target="_blank"
-          rel="noreferrer">API oficial da Câmara ↗</a
+          rel="noreferrer">API oficial da Câmara</a
         >
       </div>
     </li>
@@ -414,9 +413,9 @@
   }
   .step {
     font-size: 18px;
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.3;
-    color: var(--accent-text);
+    color: var(--accent);
   }
   .rows > li + li {
     border-top: 1px solid var(--divider);
@@ -471,15 +470,15 @@
   }
   .transformation {
     padding: 12px 14px;
-    background: var(--surface-alt);
-    border-left: 2px solid var(--accent-strong);
+    background: var(--surface-2);
+    border-left: 2px solid var(--accent);
   }
   .inspect {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
     font-weight: 700;
-    color: var(--green);
+    color: var(--accent);
   }
   .accordion .button {
     margin-top: 8px;

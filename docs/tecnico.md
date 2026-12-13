@@ -215,9 +215,9 @@ Localmente, `pnpm build && pnpm exec wrangler dev` serve o site e as fotos, e as
 
 ## Desempenho
 
-Páginas pré-renderizadas e CSS local; sem biblioteca de UI, imagens de terceiros (as fotos oficiais são servidas pelo próprio site), fontes remotas, API no carregamento ou dependência de serviço externo durante a navegação. As páginas de proposta, `/sobre` e `/transparencia` não usam JavaScript para leitura ou abertura de detalhes. A página inicial recebe só os campos de cards e busca, não o snapshot completo; o índice de busca é normalizado uma vez. Sem JavaScript, a lista completa e os links continuam legíveis.
+Páginas pré-renderizadas e CSS local; sem biblioteca de UI, imagens de terceiros (as fotos oficiais são servidas pelo próprio site), fontes remotas (a Atkinson Hyperlegible Next, licença OFL, é servida pelo próprio site), API no carregamento ou dependência de serviço externo durante a navegação. As páginas de proposta, `/sobre` e `/transparencia` não usam JavaScript para leitura ou abertura de detalhes. A página inicial recebe só os campos de cards e busca, não o snapshot completo; o índice de busca é normalizado uma vez. Sem JavaScript, a lista completa e os links continuam legíveis.
 
-O explorador `/dados/` baixa os votos só após ação explícita, mantém o conjunto imutável com `$state.raw` (sem proxies em cada voto), indexa a busca e renderiza no máximo 20 registros por página. Os cartões de votos viram tabela no desktop, e os controles têm fonte de 16 px e alvos de 44 px. Prefetch por hover ou toque está desativado para evitar transferências especulativas.
+O explorador `/dados/` baixa os votos só após ação explícita, mantém o conjunto imutável com `$state.raw` (sem proxies em cada voto), indexa a busca e renderiza no máximo 20 registros por página. Em telas largas, as listas de votos, de deputados e do ranking viram tabelas só com CSS, e os controles têm fonte de 16 px e alvos de 44 px. Prefetch por hover ou toque está desativado para evitar transferências especulativas.
 
 Scripts do navegador e loaders de pré-renderização ficam em JavaScript simples, sem Effect, para caber nos orçamentos: o script inline da página inicial tem até 2 KiB gzip, e os loaders (como `src/lib/server/deputies.ts`) só leem arquivos de forma síncrona.
 

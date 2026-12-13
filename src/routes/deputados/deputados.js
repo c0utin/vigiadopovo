@@ -19,7 +19,6 @@
   const PAGE = 40;
   let cards = [...document.querySelectorAll("[data-deputy]")];
   let archive = null;
-  const byName = new Intl.Collator("pt-BR").compare;
   let limit = PAGE;
   const clean = (value) =>
     value
@@ -27,6 +26,10 @@
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase()
       .trim();
+  // Search covers the name and the civil name; the page ships only the
+  // civil name, since the name is the row title.
+  for (const c of cards)
+    c.dataset.search = `${clean(c.querySelector(".row-title").textContent)} ${c.dataset.civil ?? ""}`;
   // Old records come in capitals: show them as names, keeping particles in
   // lowercase. Only the displayed text changes; search uses deputy.name.
   const PARTICLES = new Set(["de", "da", "do", "dos", "das", "e"]);
@@ -95,8 +98,9 @@
           .join(" · "),
       ),
     );
-    // The link leaves the site, so the row shows ↗ instead of a chevron.
-    const outside = element("span", "external", "↗");
+    // The link leaves the site, so the row shows the external-link icon
+    // (.external in app.css) instead of a chevron.
+    const outside = element("span", "external");
     outside.setAttribute("aria-hidden", "true");
     item.append(photo, main, outside);
     return item;
@@ -122,8 +126,7 @@
     const former = archive.deputies
       .filter((d) => !current.has(String(d.id)))
       .map(card);
-    const title = (c) => c.querySelector(".row-title").textContent;
-    cards = [...cards, ...former].sort((a, b) => byName(title(a), title(b)));
+    cards = order([...cards, ...former]);
     list.append(...cards);
     return true;
   }
@@ -215,6 +218,24 @@
     limit += PAGE;
     update();
   });
+  // Columns and "Ordenar por" (sortRows, src/lib/sort-rows.js, is inlined
+  // before this script). Points and rank come from the row's own text; rows
+  // without them (former deputies) go last.
+  const text = (c, selector) => c.querySelector(selector)?.textContent;
+  const order = sortRows(
+    {
+      nome: [(c) => text(c, ".row-title"), 1],
+      partido: [(c) => c.dataset.party || null, 1],
+      pontos: [(c) => sortNumber(text(c, ".row-trail strong")), -1],
+      posicao: [(c) => sortNumber(text(c, ".row-trail .num:last-child")), 1],
+    },
+    () => {
+      cards = order(cards);
+      list.append(...cards);
+      reset();
+    },
+  );
+
   // The homepage's "Quem é o meu deputado?" form links here with ?uf=.
   const params = new URLSearchParams(location.search);
   const uf = params.get("uf");

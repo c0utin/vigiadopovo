@@ -35,7 +35,7 @@
   <li class="row tap">
     <div class="row-main">
       <p class="row-meta">
-        {date(vote.date)} · {vote.organ} · registro oficial ↗
+        {date(vote.date)} · {vote.organ} · registro oficial
       </p>
       <a
         class="row-title clamp-2"
@@ -44,6 +44,7 @@
         rel="noreferrer">{vote.description}</a
       >
     </div>
+    <span class="external" aria-hidden="true"></span>
   </li>
 {/snippet}
 
@@ -54,7 +55,7 @@
   /></svelte:head
 >
 <main id="conteudo" class="wrap page proposal">
-  <a class="back-link" href={`${resolve("/")}#propostas`}>← Propostas</a>
+  <a class="back-link" href={`${resolve("/")}#propostas`}>Propostas</a>
 
   <header class="proposal-head">
     <p class="eyebrow">
@@ -94,13 +95,13 @@
     </ul>
     <div class="links">
       <a class="button primary" href={p.url} target="_blank" rel="noreferrer"
-        >Ver na Câmara ↗</a
+        >Ver na Câmara</a
       >
       {#if p.documentUrl}<a
           class="card-link"
           href={p.documentUrl}
           target="_blank"
-          rel="noreferrer">Texto completo ↗</a
+          rel="noreferrer">Texto completo</a
         >{/if}
     </div>
   </header>
@@ -130,7 +131,7 @@
       {#if data.ballotCount}<a
           class="card-link"
           href={`${resolve("dados/")}?proposicao=${p.id}`}
-          >Ver como cada deputado votou ({data.ballotCount}) →</a
+          >Ver como cada deputado votou ({data.ballotCount})</a
         >{/if}
     </section>
   {:else}
@@ -204,7 +205,7 @@
       </dl>
       <p class="footer-links">
         <a href={p.apiUrl} target="_blank" rel="noreferrer"
-          >Dados na API da Câmara ↗</a
+          >Dados na API da Câmara</a
         >
         <a href={resolve("sobre/")}>Como os resumos são feitos</a>
         <a href={resolve("transparencia/")}>Transparência dos dados</a>
@@ -252,7 +253,7 @@
     margin: 0;
     font-size: 15px;
     font-weight: 700;
-    color: var(--green);
+    color: var(--ink);
   }
   .links {
     display: flex;

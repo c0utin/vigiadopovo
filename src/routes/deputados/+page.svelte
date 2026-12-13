@@ -1,8 +1,10 @@
 <script lang="ts">
   import { asset, resolve } from "$app/paths";
   import type { PageData } from "./$types";
-  import { date } from "#lib/format.ts";
+  import { date, partyState } from "#lib/format.ts";
   import AskAI from "#lib/AskAI.svelte";
+  import DeputiesTabs from "#lib/DeputiesTabs.svelte";
+  import sortRows from "#lib/sort-rows.js?raw";
   import script from "./deputados.js?raw";
 
   let { data }: { data: PageData } = $props();
@@ -17,6 +19,7 @@
 
 <main id="conteudo" class="wrap page deputies-page">
   <header class="page-head">
+    {#if data.ranking}<DeputiesTabs current="lista" />{/if}
     <h1>Deputados</h1>
     {#if data.collectedAt}<p class="snapshot">
         Atualizado em {date(data.collectedAt)}
@@ -34,9 +37,15 @@
     hidden
   >
     <label class="search-field"
-      ><span aria-hidden="true">⌕</span><span class="sr-only"
-        >Buscar deputado pelo nome</span
-      ><input
+      ><svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+        ><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg
+      ><span class="sr-only">Buscar deputado pelo nome</span><input
         id="busca-deputado"
         type="search"
         autocomplete="off"
@@ -67,15 +76,39 @@
       >
     </div>
   </div>
-  <p class="count" data-count aria-live="polite">
-    {data.deputies.length} deputados em exercício
-  </p>
+  <div class="list-bar">
+    <p class="count" data-count aria-live="polite">
+      {data.deputies.length} deputados em exercício
+    </p>
+    <label class="sort-by" hidden
+      >Ordenar por <select class="select" data-sort-select autocomplete="off"
+        ><option value="nome">Nome</option><option value="partido"
+          >Partido</option
+        ><option value="pontos">Mais pontos</option><option value="posicao"
+          >Posição</option
+        ></select
+      ></label
+    >
+  </div>
 
-  <ul class="rows">
+  <!-- Column buttons sort the list; without JavaScript they stay disabled. -->
+  <div class="rows-head">
+    <span></span><button type="button" data-sort="nome" disabled
+      >Deputado</button
+    ><button type="button" data-sort="partido" disabled>Partido</button><button
+      type="button"
+      class="num"
+      data-sort="pontos"
+      disabled>Pontos</button
+    ><button type="button" class="num" data-sort="posicao" disabled
+      >Posição</button
+    >
+  </div>
+  <ul class="rows table">
     {#each data.deputies as d}<li
         class="row tap"
         data-deputy
-        data-search={d.search}
+        data-civil={d.civil}
         data-party={d.party ?? ""}
         data-state={d.state ?? ""}
         data-legislatures={d.legislatures.join(" ")}
@@ -98,19 +131,22 @@
             >{d.name}</a
           >
           <p class="row-meta">
-            {d.party ?? "Sem partido"} · {d.state ?? "—"}{d.condition &&
+            {partyState(d.party, d.state)}{d.condition &&
             d.condition !== "Titular"
-              ? ` · ${d.condition}`
+              ? `, ${d.condition.toLowerCase()}`
               : ""}
           </p>
         </div>
-        {#if d.points !== null}<span class="row-trail"
-            ><strong
-              >{d.points.toLocaleString("pt-BR", {
-                maximumFractionDigits: 2,
-              })}</strong
-            >
-            pts · {d.rank}º</span
+        {#if d.points !== null}<span class="row-trail cells"
+            ><span class="num"
+              ><strong
+                >{d.points.toLocaleString("pt-BR", {
+                  maximumFractionDigits: 2,
+                })}</strong
+              > pts</span
+            ><span class="num"
+              ><span class="cell-sep">{" · "}</span>{d.rank}º</span
+            ></span
           >{/if}
         <span class="chev" aria-hidden="true"></span>
       </li>{/each}
@@ -128,14 +164,14 @@
         Fotos oficiais: Câmara dos Deputados. Dados:
         <a
           href={asset("deputados.json" as Parameters<typeof asset>[0])}
-          download>deputados.json ↗</a
+          download>deputados.json</a
         >{#if data.everyone}
           · mandatos desde 1826:
           <a
             href={asset(
               "deputados-mandatos.json" as Parameters<typeof asset>[0],
             )}
-            download>deputados-mandatos.json ↗</a
+            download>deputados-mandatos.json</a
           >{/if}
       </p>
     </details>{/if}
@@ -144,11 +180,27 @@
     what="todos os deputados desde 1826"
   />
 </main>
-{@html `<script>${script}<\/script>`}
+{@html `<script>${sortRows}${script}<\/script>`}
 
 <style>
+  /* Columns on wide screens: photo, name, party, points, position, chevron. */
+  .deputies-page {
+    --cols: 44px minmax(0, 1fr) 10rem 6rem 4.5rem 12px;
+  }
+  /* The count and, on phones, "Ordenar por" share one line. */
+  .list-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 12px;
+    margin-top: 8px;
+  }
+  .list-bar .sort-by {
+    margin: 0;
+  }
   .count {
-    margin: 8px 0 0;
+    margin: 0;
     font-size: 14px;
     font-weight: 700;
     color: var(--ink);
@@ -167,13 +219,6 @@
     display: grid;
     place-items: center;
     font-size: 18px;
-    color: var(--muted);
-  }
-  .rows :global(.external) {
-    flex: none;
-    margin-right: 4px;
-    font-size: 18px;
-    line-height: 1;
     color: var(--muted);
   }
   .block {

@@ -1,7 +1,10 @@
 <script lang="ts">
   import { asset, resolve } from "$app/paths";
   import type { PageData } from "./$types";
-  import { date } from "#lib/format.ts";
+  import { date, partyState } from "#lib/format.ts";
+  import DeputiesTabs from "#lib/DeputiesTabs.svelte";
+  import sortRows from "#lib/sort-rows.js?raw";
+  import script from "./ranking.js?raw";
 
   let { data }: { data: PageData } = $props();
   const q = $derived(data.quality);
@@ -14,26 +17,6 @@
     value.toLocaleString("pt-BR", { maximumFractionDigits: 2 });
   const range = (r: [number, number]) =>
     r[0] === r[1] ? `${r[0]}º` : `${r[0]}º–${r[1]}º`;
-  // Progressive enhancement: without JavaScript every deputy stays listed.
-  const searchScript = `(() => {
-  const clean = (value) => value.normalize("NFD").replace(/\\p{M}/gu, "").toLowerCase().trim();
-  const search = document.querySelector("[data-search]");
-  const input = document.querySelector("#busca");
-  const more = document.querySelector("details.more");
-  const rows = [...document.querySelectorAll("[data-name]")];
-  const empty = document.querySelector("[data-empty]");
-  search.hidden = false;
-  input.addEventListener("input", () => {
-    const query = clean(input.value);
-    let shown = 0;
-    for (const row of rows) {
-      row.hidden = !clean(row.dataset.name).includes(query);
-      if (!row.hidden) shown++;
-    }
-    if (query && more) more.open = true;
-    empty.hidden = shown > 0;
-  });
-})();`;
 </script>
 
 <svelte:head
@@ -52,16 +35,19 @@
         href={`${resolve(`deputados/${r.id}/`)}#qualidade`}>{r.name}</a
       >
       <p class="row-meta clamp-2">
-        {r.party ?? "sem partido"} · {r.state} · faixa {range(r.rankRange)}
+        <span>{partyState(r.party, r.state)}</span><span
+          ><span class="cell-sep">{", faixa "}</span>{range(r.rankRange)}</span
+        >
       </p>
     </div>
-    <span class="row-trail"><strong>{number(r.points)}</strong> pts</span>
+    <span class="row-trail num"><strong>{number(r.points)}</strong> pts</span>
     <span class="chev" aria-hidden="true"></span>
   </li>
 {/snippet}
 
 <main id="conteudo" class="wrap page ranking-page">
   <header class="page-head">
+    {#if q}<DeputiesTabs current="ranking" />{/if}
     <h1>Quem mais aprova leis?</h1>
     {#if q}
       {#if data.collectedAt}<p class="snapshot">
@@ -82,9 +68,15 @@
 
   {#if q}
     <label class="search-field" data-search hidden
-      ><span aria-hidden="true">⌕</span><span class="sr-only"
-        >Buscar deputado</span
-      ><input
+      ><svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+        ><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg
+      ><span class="sr-only">Buscar deputado</span><input
         id="busca"
         type="search"
         autocomplete="off"
@@ -93,13 +85,40 @@
     >
     <p class="hint" data-empty hidden>Nenhum deputado encontrado.</p>
 
-    <ol class="rows" aria-label="Classificação dos deputados">
+    <label class="sort-by" hidden
+      >Ordenar por <select class="select" data-sort-select autocomplete="off"
+        ><option value="posicao">Posição</option><option value="nome"
+          >Nome</option
+        ><option value="partido">Partido</option><option value="faixa"
+          >Faixa</option
+        ><option value="pontos">Mais pontos</option></select
+      ></label
+    >
+    <!-- Column buttons sort the list; without JavaScript they stay disabled. -->
+    <div class="rows-head">
+      <button type="button" data-sort="posicao" disabled>Posição</button><button
+        type="button"
+        data-sort="nome"
+        disabled>Deputado</button
+      ><button type="button" data-sort="partido" disabled>Partido</button
+      ><button type="button" data-sort="faixa" disabled>Faixa</button><button
+        type="button"
+        class="num"
+        data-sort="pontos"
+        disabled>Pontos</button
+      >
+    </div>
+    <ol class="rows table" aria-label="Classificação dos deputados">
       {#each data.rows.slice(0, 20) as r}{@render row(r)}{/each}
     </ol>
     {#if data.rows.length > 20}
       <details class="more">
         <summary>Ver todos ({data.rows.length})</summary>
-        <ol class="rows" start="21" aria-label="Classificação dos deputados">
+        <ol
+          class="rows table"
+          start="21"
+          aria-label="Classificação dos deputados"
+        >
           {#each data.rows.slice(20) as r}{@render row(r)}{/each}
         </ol>
       </details>
@@ -331,15 +350,19 @@
     </div>
   {/if}
 </main>
-{#if q}{@html `<script>${searchScript}<\/script>`}{/if}
+{#if q}{@html `<script>${sortRows}${script}<\/script>`}{/if}
 
 <style>
+  /* Columns on wide screens: position, name, party, range, points, chevron. */
+  .ranking-page {
+    --cols: 4.5rem minmax(0, 1fr) 10rem 6rem 6rem 12px;
+  }
   .pos {
     flex: none;
     width: 40px;
-    font-weight: 800;
+    font-weight: 700;
     font-variant-numeric: tabular-nums;
-    color: var(--green);
+    color: var(--ink);
   }
   /* The snapshot fits one line on a 390px phone. */
   .page-head .snapshot {
@@ -360,16 +383,16 @@
     gap: 4px;
     margin-bottom: 8px;
     padding: 12px;
-    border-radius: 12px;
-    background: var(--green);
-    color: var(--on-green);
+    border-radius: var(--radius);
+    background: var(--accent-soft);
+    color: var(--ink);
     font-size: 14px;
   }
   .formula code {
     margin-bottom: 6px;
     font-size: 15px;
     font-weight: 700;
-    color: var(--lime);
+    color: var(--accent);
   }
   .accordion > .disclosure > :not(summary) {
     max-width: 70ch;
