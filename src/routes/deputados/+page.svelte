@@ -108,7 +108,7 @@
     {#each data.deputies as d}<li
         class="row tap"
         data-deputy
-        data-search={d.search}
+        data-civil={d.civil}
         data-party={d.party ?? ""}
         data-state={d.state ?? ""}
         data-legislatures={d.legislatures.join(" ")}

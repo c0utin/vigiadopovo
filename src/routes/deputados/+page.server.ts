@@ -38,7 +38,9 @@ export function load() {
           photo: d.photo,
           points: d.score?.points ?? null,
           rank: d.score?.rank ?? null,
-          search: normalize(`${d.name} ${d.civilName ?? ""}`),
+          // The name is already the row title; deputados.js joins the two,
+          // which keeps the list within its HTML budget.
+          civil: d.civilName ? normalize(d.civilName) : undefined,
           legislatures: served.map((m) => m.legislature),
           // "|57:PL|56:PSL|": parties per mandate, for the party filter.
           parties: `|${served.flatMap((m) => m.parties.map((p) => `${m.legislature}:${p}`)).join("|")}|`,

@@ -26,6 +26,10 @@
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase()
       .trim();
+  // Search covers the name and the civil name; the page ships only the
+  // civil name, since the name is the row title.
+  for (const c of cards)
+    c.dataset.search = `${clean(c.querySelector(".row-title").textContent)} ${c.dataset.civil ?? ""}`;
   // Old records come in capitals: show them as names, keeping particles in
   // lowercase. Only the displayed text changes; search uses deputy.name.
   const PARTICLES = new Set(["de", "da", "do", "dos", "das", "e"]);
