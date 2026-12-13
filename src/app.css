@@ -15,7 +15,8 @@
 */
 :root {
   /* Main color. To go back to the green, use var(--verde), and change the
-     fill of static/favicon.svg too: a static SVG cannot read this token. */
+     fill of static/favicon.svg too: a static SVG cannot read this token.
+     The color-mix() fallbacks below also follow it. */
   --petroleo: light-dark(#1b5868, #86c5d6);
   --verde: light-dark(#173e34, #80c6a6);
   --accent: var(--petroleo);
@@ -81,6 +82,19 @@
   color: var(--ink);
   background: var(--bg);
   -webkit-text-size-adjust: 100%;
+}
+/* Browsers without color-mix() (iOS before 16.2) get the same mixes,
+   computed ahead of time for the petrol accent: recompute them when the
+   accent changes. */
+@supports not (color: color-mix(in srgb, red, red)) {
+  :root {
+    --accent-soft: light-dark(#e4ebed, #293439);
+    --accent-hover: light-dark(#1b4e5c, #98ccda);
+    --band: light-dark(#a4bcc3, #46626b);
+    --tap-highlight: light-dark(#1b586833, #86c5d633);
+    --tabbar: light-dark(#fffffff2, #1c2024f2);
+    --sticky: light-dark(#f6f7f8eb, #131619eb);
+  }
 }
 * {
   box-sizing: border-box;
