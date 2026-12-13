@@ -1,7 +1,7 @@
 <script lang="ts">
   import { asset, resolve } from "$app/paths";
   import type { PageData } from "./$types";
-  import { date } from "#lib/format.ts";
+  import { date, partyState } from "#lib/format.ts";
   import DeputiesTabs from "#lib/DeputiesTabs.svelte";
 
   let { data }: { data: PageData } = $props();
@@ -53,7 +53,7 @@
         href={`${resolve(`deputados/${r.id}/`)}#qualidade`}>{r.name}</a
       >
       <p class="row-meta clamp-2">
-        {r.party ?? "sem partido"} · {r.state} · faixa {range(r.rankRange)}
+        {partyState(r.party, r.state)}, faixa {range(r.rankRange)}
       </p>
     </div>
     <span class="row-trail"><strong>{number(r.points)}</strong> pts</span>
@@ -84,9 +84,15 @@
 
   {#if q}
     <label class="search-field" data-search hidden
-      ><span aria-hidden="true">⌕</span><span class="sr-only"
-        >Buscar deputado</span
-      ><input
+      ><svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+        ><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg
+      ><span class="sr-only">Buscar deputado</span><input
         id="busca"
         type="search"
         autocomplete="off"

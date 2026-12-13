@@ -65,7 +65,7 @@
           inventados.
         </p>
         <a class="button secondary" href={asset("dados.json")} download
-          >Baixar a coleta em JSON ↗</a
+          >Baixar a coleta em JSON</a
         >
       </details>
 
@@ -129,7 +129,7 @@
               href="https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html"
               target="_blank"
               rel="noreferrer"
-              ><strong>Lei de Acesso à Informação · Lei 12.527/2011 ↗</strong
+              ><strong>Lei de Acesso à Informação · Lei 12.527/2011</strong
               ><span
                 >Arts. 3º, 5º, 7º e 8º: publicidade, linguagem compreensível,
                 integridade, atualização e acesso em formatos abertos. O art. 31
@@ -142,7 +142,7 @@
               href="https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html"
               target="_blank"
               rel="noreferrer"
-              ><strong>Direitos autorais · Lei 9.610/1998 ↗</strong><span
+              ><strong>Direitos autorais · Lei 9.610/1998</strong><span
                 >Art. 8º, IV: textos de leis e demais atos oficiais não são
                 objeto de proteção autoral. Isso não autoriza copiar
                 indiscriminadamente fotografias, marcas e outros conteúdos de
@@ -155,7 +155,7 @@
               href="https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html"
               target="_blank"
               rel="noreferrer"
-              ><strong>LGPD · Lei 13.709/2018 ↗</strong><span
+              ><strong>LGPD · Lei 13.709/2018</strong><span
                 >Art. 6º e art. 7º, §§ 3º, 4º e 6º: finalidade, necessidade,
                 boa-fé e direitos dos titulares continuam relevantes para dados
                 públicos.</span

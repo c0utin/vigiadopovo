@@ -1,7 +1,7 @@
 <script lang="ts">
   import { asset, resolve } from "$app/paths";
   import type { PageData } from "./$types";
-  import { date } from "#lib/format.ts";
+  import { date, partyState } from "#lib/format.ts";
   import AskAI from "#lib/AskAI.svelte";
   import DeputiesTabs from "#lib/DeputiesTabs.svelte";
   import script from "./deputados.js?raw";
@@ -36,9 +36,15 @@
     hidden
   >
     <label class="search-field"
-      ><span aria-hidden="true">⌕</span><span class="sr-only"
-        >Buscar deputado pelo nome</span
-      ><input
+      ><svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+        ><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg
+      ><span class="sr-only">Buscar deputado pelo nome</span><input
         id="busca-deputado"
         type="search"
         autocomplete="off"
@@ -100,9 +106,9 @@
             >{d.name}</a
           >
           <p class="row-meta">
-            {d.party ?? "Sem partido"} · {d.state ?? "—"}{d.condition &&
+            {partyState(d.party, d.state)}{d.condition &&
             d.condition !== "Titular"
-              ? ` · ${d.condition}`
+              ? `, ${d.condition.toLowerCase()}`
               : ""}
           </p>
         </div>
@@ -130,14 +136,14 @@
         Fotos oficiais: Câmara dos Deputados. Dados:
         <a
           href={asset("deputados.json" as Parameters<typeof asset>[0])}
-          download>deputados.json ↗</a
+          download>deputados.json</a
         >{#if data.everyone}
           · mandatos desde 1826:
           <a
             href={asset(
               "deputados-mandatos.json" as Parameters<typeof asset>[0],
             )}
-            download>deputados-mandatos.json ↗</a
+            download>deputados-mandatos.json</a
           >{/if}
       </p>
     </details>{/if}
@@ -169,13 +175,6 @@
     display: grid;
     place-items: center;
     font-size: 18px;
-    color: var(--muted);
-  }
-  .rows :global(.external) {
-    flex: none;
-    margin-right: 4px;
-    font-size: 18px;
-    line-height: 1;
     color: var(--muted);
   }
   .block {

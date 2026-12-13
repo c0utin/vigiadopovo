@@ -182,7 +182,7 @@
         <a
           class="button secondary block"
           href={asset(file(provenance.manifestUrl))}
-          download>Baixar manifesto da coleta ↗</a
+          download>Baixar manifesto da coleta</a
         >
         <p class="hash">
           SHA-256 do manifesto: <code>{provenance.manifestHash}</code>
@@ -221,8 +221,7 @@
         </div>
         <ul class="proofs">
           <li>
-            <a href={`${github}/attestations`}
-              >Atestações assinadas no GitHub ↗</a
+            <a href={`${github}/attestations`}>Atestações assinadas no GitHub</a
             >
           </li>
           {#if data.timestamp}<li>
@@ -232,12 +231,12 @@
                     `/pipeline/timestamps/${provenance.manifestHash}.json.ots`,
                   ),
                 )}
-                download>Prova OpenTimestamps do manifesto (.ots) ↗</a
+                download>Prova OpenTimestamps do manifesto (.ots)</a
               >
             </li>{/if}
           <li>
             <a href={`${github}/blob/main/VERIFY.md`}
-              >Passo a passo da verificação ↗</a
+              >Passo a passo da verificação</a
             >
           </li>
         </ul>
@@ -395,7 +394,7 @@
           class="row-title"
           href="https://dadosabertos.camara.leg.br/"
           target="_blank"
-          rel="noreferrer">API oficial da Câmara ↗</a
+          rel="noreferrer">API oficial da Câmara</a
         >
       </div>
     </li>

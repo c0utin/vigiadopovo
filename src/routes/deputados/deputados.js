@@ -95,8 +95,9 @@
           .join(" · "),
       ),
     );
-    // The link leaves the site, so the row shows ↗ instead of a chevron.
-    const outside = element("span", "external", "↗");
+    // The link leaves the site, so the row shows the external-link icon
+    // (.external in app.css) instead of a chevron.
+    const outside = element("span", "external");
     outside.setAttribute("aria-hidden", "true");
     item.append(photo, main, outside);
     return item;

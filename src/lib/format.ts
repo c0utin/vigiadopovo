@@ -8,6 +8,17 @@ export function date(value: string) {
   return `${day}/${month}/${year}`;
 }
 
+// "PSD-RJ", the way the press and the Câmara write a deputy's party and state.
+// Without a party, `none` is shown with the state ("Sem partido (SP)").
+export function partyState(
+  party: string | null | undefined,
+  state: string | null | undefined,
+  none = "Sem partido",
+) {
+  if (!party) return none && state ? `${none} (${state})` : none || state || "";
+  return state ? `${party}-${state}` : party;
+}
+
 export function normalize(value: string) {
   return value
     .normalize("NFD")

@@ -260,12 +260,10 @@ code {
 }
 .eyebrow {
   display: inline-block;
-  margin-bottom: 8px;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-2);
+  margin-bottom: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
 }
 .snapshot,
 .hint {
@@ -308,6 +306,37 @@ code {
   font-weight: 700;
   text-decoration: none;
   color: var(--accent);
+}
+.back-link::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-bottom: 2px solid currentColor;
+  border-left: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+/* Links that leave the site get one icon; internal links are relative. A
+   title that covers its row uses ::after as the tap area, so the row shows
+   the icon in a trailing .external span instead. */
+.external {
+  flex: none;
+  margin-right: 4px;
+  font-size: 18px;
+  line-height: 1;
+  color: var(--muted);
+}
+a[href^="http"]:not(.row.tap a.row-title)::after,
+.external::after {
+  content: "";
+  content: "" / " (site externo)";
+  display: inline-block;
+  width: 0.75em;
+  height: 0.75em;
+  margin-left: 0.3em;
+  vertical-align: -0.05em;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M9 2h5v5M14 2 7 9M12 10v4H2V4h4%27/%3E%3C/svg%3E")
+    center / contain no-repeat;
 }
 
 /* ---------- Cards ---------- */
@@ -357,10 +386,8 @@ a.stat:hover {
   color: inherit;
 }
 .stat-label {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
   color: var(--muted);
 }
 .stat-value {
@@ -915,22 +942,10 @@ summary {
 
 /* A caveat in one quiet line; the full explanation goes in a disclosure. */
 .caveat {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
   margin: 0;
   font-size: 13px;
   line-height: 1.4;
   color: var(--muted);
-}
-.caveat::before {
-  content: "";
-  flex: none;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--warn-fg);
-  transform: translateY(-1px);
 }
 
 /* Filters: the search field, then one line of compact selects. */
@@ -1027,9 +1042,10 @@ summary {
   padding-inline: 14px;
   gap: 10px;
 }
-.search-field > span:first-child {
-  font-size: 24px;
-  line-height: 1;
+.search-field > svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
   color: var(--muted);
 }
 .search-field input {

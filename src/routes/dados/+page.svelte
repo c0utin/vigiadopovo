@@ -3,7 +3,7 @@
   import { onMount } from "svelte";
   import { page as urlPage } from "$app/state";
   import type { LegislativeDataset } from "#lib/legislative.ts";
-  import { normalize } from "#lib/format.ts";
+  import { normalize, partyState } from "#lib/format.ts";
   import type { PageData } from "./$types";
 
   let { data }: { data: PageData } = $props();
@@ -402,7 +402,7 @@
             </p>
             <p class="row-meta">
               {dateLabel(group.voting.date)} · {group.voting.organ} ·
-              <a href={group.voting.url}>Registro oficial ↗</a>
+              <a href={group.voting.url}>Registro oficial</a>
             </p>
             <div class="split" aria-hidden="true">
               {#each group.shares as [vote, count]}<span
@@ -434,7 +434,7 @@
                     <p class="row-title clamp-1">{ballot.name}</p>
                   {/if}
                   <p class="row-meta">
-                    {ballot.party ?? "—"} · {ballot.state ?? "—"}
+                    {partyState(ballot.party, ballot.state, "")}
                   </p>
                 </div>
                 <span class="row-trail" data-tone={voteTone(ballot.vote)}

@@ -83,7 +83,7 @@
   <div class="footer-links">
     <a href={resolve("transparencia/")}>Transparência dos dados</a><a
       href={asset("dados.json")}
-      download>Baixar dados abertos ↗</a
+      download>Baixar dados abertos</a
     ><a href={resolve("llms.txt")}>Dados para IA (llms.txt)</a>
   </div>
 </footer>

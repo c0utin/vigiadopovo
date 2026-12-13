@@ -60,9 +60,15 @@
 
   <div class="filter-bar" data-filters hidden>
     <label class="search-field"
-      ><span aria-hidden="true">⌕</span><span class="sr-only"
-        >Buscar propostas</span
-      ><input
+      ><svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+        ><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg
+      ><span class="sr-only">Buscar propostas</span><input
         id="busca"
         type="search"
         autocomplete="off"
@@ -113,7 +119,7 @@
   </div>
   {#if portal.listed < portal.total}
     <a class="card-link" href={resolve("propostas/")}
-      >Ver todas as {portal.total} propostas →</a
+      >Ver todas as {portal.total} propostas</a
     >
   {/if}
   <div class="empty-state" data-empty hidden>
@@ -147,9 +153,7 @@
           </li>
         </ol>
       </div>
-      <a class="card-link" href={resolve("sobre/")}
-        >Fontes, método e limites →</a
-      >
+      <a class="card-link" href={resolve("sobre/")}>Fontes, método e limites</a>
     </details>
     <details class="disclosure">
       <summary>Usar com IA</summary>
@@ -209,23 +213,16 @@
   }
   .period-title {
     display: flex;
-    align-items: center;
+    align-items: baseline;
     gap: 8px;
-    margin: 20px 0 8px;
-    font-size: 13px;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--ink-2);
+    margin: 24px 0 8px;
+    font-size: 17px;
   }
   .period-count {
-    min-width: 26px;
-    padding: 1px 8px;
-    border-radius: 99px;
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-size: 13px;
-    text-align: center;
-    letter-spacing: 0;
+    font-size: 14px;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
   }
   .snapshot {
     margin-top: 16px;

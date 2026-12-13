@@ -2,7 +2,7 @@
   import { asset, resolve } from "$app/paths";
   import type { PageData } from "./$types";
   import Radar from "#lib/Radar.svelte";
-  import { date } from "#lib/format.ts";
+  import { date, partyState } from "#lib/format.ts";
   import AskAI from "#lib/AskAI.svelte";
   import RankRange from "#lib/RankRange.svelte";
 
@@ -274,7 +274,7 @@
     <div class="row-main">
       <div class="bill-top">
         <a class="row-link" href={camara(b.id)} target="_blank" rel="noreferrer"
-          >{b.label} ↗</a
+          >{b.label}</a
         >
         {#if b.quality?.share}<span class="bill-pts"
             >+{points(b.quality.share)} pts</span
@@ -288,7 +288,7 @@
               class="hit"
               href={camara(b.quality.copyOf.id)}
               target="_blank"
-              rel="noreferrer">{b.quality.copyOf.label} ↗</a
+              rel="noreferrer">{b.quality.copyOf.label}</a
             >, apresentado antes; o crédito fica com ele.</span
           >
         </p>{/if}
@@ -298,7 +298,7 @@
               class="hit"
               href={camara(b.via.id)}
               target="_blank"
-              rel="noreferrer">{b.via.label} ↗</a
+              rel="noreferrer">{b.via.label}</a
             >{b.via.cited && b.via.cited !== b.via.label
               ? ` (citado como ${b.via.cited})`
               : ""}. Situação dele: {b.via.situation ?? "não informada"}.</span
@@ -306,7 +306,7 @@
         </p>{/if}
       {#if data.explained.includes(b.id)}<a
           class="item-link"
-          href={resolve(`proposta/${b.id}/`)}>Em linguagem simples →</a
+          href={resolve(`proposta/${b.id}/`)}>Em linguagem simples</a
         >{/if}
     </div>
   </li>
@@ -330,6 +330,7 @@
         rel="noreferrer">{v.description}</a
       >
     </div>
+    <span class="external" aria-hidden="true"></span>
   </li>
 {/snippet}
 
@@ -350,7 +351,7 @@
   <li class="row">
     <div class="row-main">
       <a class="row-link" href={camara(l.id)} target="_blank" rel="noreferrer"
-        >{l.label} ↗</a
+        >{l.label}</a
       >
       <p class="row-meta">{l.role} · {l.result}</p>
       <p class="row-text clamp-2">Peso {l.weight}. <code>{l.math}</code></p>
@@ -368,7 +369,7 @@
 >
 
 <main id="conteudo" class="wrap page profile">
-  <a class="back-link" href={resolve("deputados/")}>← Deputados</a>
+  <a class="back-link" href={resolve("deputados/")}>Deputados</a>
 
   <header aria-labelledby="deputado-nome">
     <div class="who">
@@ -383,11 +384,14 @@
       <div>
         <h1 id="deputado-nome">{d.name}</h1>
         <p class="meta">
-          {d.party ?? "Sem partido"} · {d.state ??
-            "—"}{#if d.status}{" · "}<span data-tone="info"
-              ><span class="dot"></span>
-              {d.status === "Exercício" ? "Em exercício" : d.status}</span
-            >{/if}{#if d.condition && d.condition !== "Titular"}{" · "}{d.condition}{/if}
+          {partyState(
+            d.party,
+            d.state,
+          )}{#if d.condition && d.condition !== "Titular"},
+            {d.condition.toLowerCase()}{/if}
+          {#if d.status}<span class="chip" data-tone="info"
+              >{d.status === "Exercício" ? "Em exercício" : d.status}</span
+            >{/if}
         </p>
       </div>
     </div>
@@ -408,7 +412,7 @@
       </li>
     </ul>
     <a class="official" href={d.profileUrl} target="_blank" rel="noreferrer"
-      >Perfil oficial na Câmara ↗</a
+      >Perfil oficial na Câmara</a
     >
   </header>
 
@@ -536,8 +540,7 @@
             </p>
           </div>
         </details>
-        <a class="card-link" href={resolve("deputados/ranking/")}
-          >Ver ranking →</a
+        <a class="card-link" href={resolve("deputados/ranking/")}>Ver ranking</a
         >
       </section>{/if}
 
@@ -759,7 +762,7 @@
               </li>{/each}
             <li class="row">
               <div class="row-main">
-                <a class="row-link" href={d.apiUrl}>Cadastro na API ↗</a>
+                <a class="row-link" href={d.apiUrl}>Cadastro na API</a>
               </div>
             </li>
           </ul>
@@ -767,7 +770,7 @@
             <a href={resolve("transparencia/")}>Transparência dos dados</a>
             <a
               href={asset("deputados.json" as Parameters<typeof asset>[0])}
-              download>Baixar todos os perfis ↗</a
+              download>Baixar todos os perfis</a
             >
           </p>
         </details>
@@ -801,8 +804,9 @@
     font-size: 15px;
     color: var(--muted);
   }
-  .meta .dot {
-    vertical-align: middle;
+  .meta .chip {
+    margin-left: 6px;
+    vertical-align: 1px;
   }
   .kpis {
     margin-top: 16px;
