@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2025,
+      "codTipo": 554,
+      "dataApresentacao": "2025-11-27T20:14",
+      "descricaoTipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+      "ementa": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e o Governo da República Francesa, assinado em Brasília, em 28 de março de 2024.",
+      "ementaDetalhada": "",
+      "id": 2589379,
+      "justificativa": null,
+      "keywords": "Aprovação, ato internacional, Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e o Governo da República Francesa (2024), Brasil, França, cooperação internacional, Informação confidencial.",
+      "numero": 1029,
+      "siglaTipo": "PDL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 1293,
+        "codTipoTramitacao": "1243",
+        "dataHora": "2026-12-14T18:00",
+        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+        "descricaoTramitacao": "Encaminhamento (Plenário)",
+        "despacho": "A matéria vai ao Senado Federal (PDL 1.029-B/2025).",
+        "regime": "Urgência (Art. 151, I \"j\", RICD)",
+        "sequencia": 30,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178887",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589379",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589379/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3054706",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589379",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-15T06:53:52.736Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589379"
+}

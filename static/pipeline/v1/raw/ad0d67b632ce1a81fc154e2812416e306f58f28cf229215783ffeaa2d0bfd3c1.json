@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Afonso Motta",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178835"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660450/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-15T06:48:06.390Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660450/autores"
+}

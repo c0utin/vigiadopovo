@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-07T15:46",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+      "ementaDetalhada": null,
+      "id": 2662557,
+      "justificativa": null,
+      "keywords": "alteração; Código Penal (1940); Aumento da pena; Motociclista; Capacete de segurança; ocultação; Face; Balaclava; identificação; Roubo",
+      "numero": 6147,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 924,
+        "codTipoTramitacao": "196",
+        "dataHora": "2026-12-11T10:00",
+        "descricaoSituacao": "Pronta para Pauta",
+        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+        "despacho": "Aprovado o requerimento nº 4636/2026, Do Sr. Augusto Coutinho e outros, que solicita urgência (art. 155) para o PL 6147/2026.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 9,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211125",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-15T06:47:25.605Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557"
+}

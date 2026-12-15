@@ -1,0 +1,53 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T14:02:42",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Bruno Ganem (PODE/SP).",
+        "id": "2631193-22",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-22",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T14:02:13",
+        "descricao": "Aprovado o Projeto de Decreto Legislativo nº 1.367, de 2026, adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional.",
+        "id": "2631193-20",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-20",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T19:54:29",
+        "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2659341-7",
+        "proposicaoObjeto": "REQ 4527/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2659341-7",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659341"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-15T06:50:43.827Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193/votacoes"
+}

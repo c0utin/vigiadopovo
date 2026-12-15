@@ -186,6 +186,12 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662601"
   },
   {
+    "id": 2662557,
+    "sourceHash": "10bd09a36a3ea4eb295f636b7778bb02b5fe2a56ff28624b76b9dda14383249f",
+    "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557"
+  },
+  {
     "id": 2662401,
     "sourceHash": "ba456c3a1768223e0959905a6928e2a90096b80148d97163cfa675f853707b8e",
     "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
@@ -286,6 +292,12 @@
     "sourceHash": "13c05f028c0b4b077f59f05f9fecf757372931d6f3dc615bd6395775acd60aae",
     "ementa": "Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação.",
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637"
+  },
+  {
+    "id": 2661182,
+    "sourceHash": "bebcc0e50fb9a7378b9356f930ac7daa880c963b30bb7e7620f488626a2e3211",
+    "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182"
   },
   {
     "id": 2660958,
@@ -1026,6 +1038,12 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637478"
   },
   {
+    "id": 2631193,
+    "sourceHash": "811b60d5824a859fd272ef3a92320e4183020ed6185c94e38cc3f7398ceddd7f",
+    "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193"
+  },
+  {
     "id": 2629310,
     "sourceHash": "b4876dea4103a7de20b1f9ce6a2ac3d701afb2a17ecbee532df51d7a4b32f1ef",
     "ementa": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios de 2009 (HKC), para fins de adesão brasileira ao referido instrumento.",
@@ -1254,21 +1272,63 @@
     "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/606005"
   },
   {
-    "id": 2662557,
-    "sourceHash": "10bd09a36a3ea4eb295f636b7778bb02b5fe2a56ff28624b76b9dda14383249f",
-    "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557"
+    "id": 2665156,
+    "sourceHash": "132c0e5674701f07392fdf23bb000c85275fe7c2c1f4cb14ce08472e7668a3bd",
+    "ementa": "Altera a Lei nº 6.496, de 7 de dezembro de 1977, e a Lei nº 5.194, de 24 de dezembro de 1966, para adequar a destinação da parcela da arrecadação da Anotação de Responsabilidade Técnica (ART) destinada à Mútua à condição associativa voluntária do profissional responsável e estabelecer regras de distribuição da receita correspondente.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665156"
   },
   {
-    "id": 2661182,
-    "sourceHash": "bebcc0e50fb9a7378b9356f930ac7daa880c963b30bb7e7620f488626a2e3211",
-    "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182"
+    "id": 2665154,
+    "sourceHash": "0a3f553780815e2c9420e86a0e244bec9c7a9677a6a115f474b179ea01be88b4",
+    "ementa": "Altera as Leis nº 13.675, de 11 de junho de 2018, e nº 13.756, de 12 de dezembro de 2018, para assegurar assistência à saúde aos profissionais de segurança pública e a seus dependentes legais, mediante plano de saúde ou serviço próprio equivalente, com cofinanciamento da União.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665154"
   },
   {
-    "id": 2631193,
-    "sourceHash": "811b60d5824a859fd272ef3a92320e4183020ed6185c94e38cc3f7398ceddd7f",
-    "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024",
-    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193"
+    "id": 2665152,
+    "sourceHash": "ab06d0a06374b19b2f02e389ad785c6b472f2a2bad421955ad08fcb709ce0ae1",
+    "ementa": "Altera a Lei nº 9.431, de 6 de janeiro de 1997, que “dispõe sobre a obrigatoriedade da manutenção de programa de controle de infecções hospitalares pelos hospitais do País”, para tornar obrigatória a manutenção de programa de prevenção de erros de medicação nesses estabelecimentos.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665152"
+  },
+  {
+    "id": 2665144,
+    "sourceHash": "c37aa2c68f30eda22ef882ca983ce5b1dfe9321d4ba22435dbd6e4e93efc887b",
+    "ementa": "Inscreve o nome de Herbert José de Souza, o Betinho, no Livro dos Heróis e Heroínas da Pátria.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665144"
+  },
+  {
+    "id": 2665140,
+    "sourceHash": "9d4bf5dc90ebf8766e1e32353a2a6e15f1d4c96cb3101f13f5b3d8eb74d97085",
+    "ementa": "Declara o Município de Condado, no Estado de Pernambuco, como Capital Nacional do Folguedo Cavalo-Marinho.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665140"
+  },
+  {
+    "id": 2665133,
+    "sourceHash": "b15c2c5c2d82a939e81d76e00ba29e4bf2bc2f3fb722709e0733e65d96c34384",
+    "ementa": "Institui a Política Nacional Escola das Adolescências para apoiar e promover o desenvolvimento integral dos estudantes e trajetórias escolares bem-sucedidas nos anos finais do ensino fundamental da educação básica.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665133"
+  },
+  {
+    "id": 2615671,
+    "sourceHash": "d5db85192e13bd6dde3a5cab63820069dbbaa4e0ba57f43ec89b71992190d6ba",
+    "ementa": "Aprova o texto do Acordo entre a República Federativa do Brasil e a República Islâmica da Mauritânia sobre Troca e Proteção Mútua de Informações Classificadas, assinado no Rio de Janeiro, em 1º de abril de 2025.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615671"
+  },
+  {
+    "id": 2612008,
+    "sourceHash": "457c33cfad868b96dc599edc9cac0e59a9fbdc50fcacdbc60d144d53fe5f2baa",
+    "ementa": "Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República da Finlândia sobre Troca e Proteção Mútua de Informações Classificadas, assinado em Brasília, em 24 de julho de 2024, e sua Emenda por Troca de Notas, realizada entre novembro de 2024 e abril de 2025.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612008"
+  },
+  {
+    "id": 2589379,
+    "sourceHash": "938cab44169a9bb25d54a09740d54fbd6049e136c17ec1845d079d8d08ebd8e4",
+    "ementa": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e o Governo da República Francesa, assinado em Brasília, em 28 de março de 2024.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589379"
+  },
+  {
+    "id": 2476576,
+    "sourceHash": "7c704062e33cea4dfb5ee8d29cefce231c17d64380199556db7f08e959485bcc",
+    "ementa": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para prever causa de aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas.",
+    "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476576"
   }
 ]

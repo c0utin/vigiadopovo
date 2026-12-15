@@ -1,0 +1,86 @@
+{
+  "body": {
+    "dados": [
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-14T19:22",
+        "ementa": "Altera a Lei nº 6.496, de 7 de dezembro de 1977, e a Lei nº 5.194, de 24 de dezembro de 1966, para adequar a destinação da parcela da arrecadação da Anotação de Responsabilidade Técnica (ART) destinada à Mútua à condição associativa voluntária do profissional responsável e estabelecer regras de distribuição da receita correspondente.",
+        "id": 2665156,
+        "numero": 6272,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665156"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-14T18:49",
+        "ementa": "Altera as Leis nº 13.675, de 11 de junho de 2018, e nº 13.756, de 12 de dezembro de 2018, para assegurar assistência à saúde aos profissionais de segurança pública e a seus dependentes legais, mediante plano de saúde ou serviço próprio equivalente, com cofinanciamento da União.",
+        "id": 2665154,
+        "numero": 6271,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665154"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-14T18:37",
+        "ementa": "Altera a Lei nº 9.431, de 6 de janeiro de 1997, que “dispõe sobre a obrigatoriedade da manutenção de programa de controle de infecções hospitalares pelos hospitais do País”, para tornar obrigatória a manutenção de programa de prevenção de erros de medicação nesses estabelecimentos.",
+        "id": 2665152,
+        "numero": 238,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665152"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-14T18:30",
+        "ementa": "Inscreve o nome de Herbert José de Souza, o Betinho, no Livro dos Heróis e Heroínas da Pátria.",
+        "id": 2665144,
+        "numero": 2288,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665144"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-14T18:30",
+        "ementa": "Declara o Município de Condado, no Estado de Pernambuco, como Capital Nacional do Folguedo Cavalo-Marinho.",
+        "id": 2665140,
+        "numero": 2899,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665140"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-14T18:25",
+        "ementa": "Institui a Política Nacional Escola das Adolescências para apoiar e promover o desenvolvimento integral dos estudantes e trajetórias escolares bem-sucedidas nos anos finais do ensino fundamental da educação básica.",
+        "id": 2665133,
+        "numero": 3762,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665133"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=2&itens=6",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=1&itens=6",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=959&itens=6",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-15T06:46:42.284Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id"
+}

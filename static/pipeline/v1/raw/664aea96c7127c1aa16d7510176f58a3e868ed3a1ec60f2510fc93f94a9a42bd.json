@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2024,
+      "codTipo": 139,
+      "dataApresentacao": "2024-12-05T17:10",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para prever causa de aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas.",
+      "ementaDetalhada": "",
+      "id": 2476576,
+      "justificativa": null,
+      "keywords": "Alteração, Código Eleitoral (1965), aumento da pena, crime eleitoral, associação criminosa, organização criminosa.",
+      "numero": 4724,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 1293,
+        "codTipoTramitacao": "1243",
+        "dataHora": "2026-12-14T18:00",
+        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+        "descricaoTramitacao": "Encaminhamento (Plenário)",
+        "despacho": "A Matéria vai ao Senado Federal (PL 4.724-B/2024).",
+        "regime": "Prioridade (Art. 151, II, RICD)",
+        "sequencia": 49,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204460",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216095"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476576",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476576/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2835327",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476576",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-15T06:53:53.951Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476576"
+}
