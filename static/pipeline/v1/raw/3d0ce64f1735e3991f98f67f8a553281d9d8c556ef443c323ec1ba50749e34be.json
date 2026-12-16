@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T23:03:21",
+        "descricao": "Realizar o encaminhamento do PL-6569/2025 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2598581-29",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2598581-29",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T23:03:21",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2661204-14",
+        "proposicaoObjeto": "REQ 4591/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661204-14",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661204"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T23:02:24",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Prof. Reginaldo Veras (PV-DF).",
+        "id": "2360367-88",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-88",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T23:01:44",
+        "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.374, de 2023, adotada pelo relator da Comissão de Educação.",
+        "id": "2360367-85",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-85",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:34:26",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Duarte Jr. (AVANTE/MA).",
+        "id": "2647400-37",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-37",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:33:04",
+        "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.538, de 2026, adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.",
+        "id": "2647400-34",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-34",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:08:50",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Luiz Gastão (PSD/CE).",
+        "id": "2224115-98",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-98",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": null,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:07:49",
+        "descricao": "Mantido o texto.",
+        "id": "2224115-96",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-96",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=2&itens=8",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=8",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=132&itens=8",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:23:57.337Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}

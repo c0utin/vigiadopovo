@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-15T20:04",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Estabelece normas gerais de proteção à maternidade no ingresso e na carreira das integrantes das polícias militares, dos corpos de bombeiros militares, das polícias civis, das polícias penais estaduais e distrital e das guardas municipais, para assegurar que a gestação, o parto e a licença-maternidade não causem prejuízo ao ingresso, à antiguidade, à classificação e à promoção.",
+      "ementaDetalhada": null,
+      "id": 2665854,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6321,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-15T20:04",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6321/2026 (Projeto de Lei), pelo Deputado Cabo Gilberto Silva (PL/PB), que \"Estabelece normas gerais de proteção à maternidade no ingresso e na carreira das integrantes das polícias militares, dos corpos de bombeiros militares, das polícias civis, das polícias penais estaduais e distrital e das guardas municipais, para assegurar que a gestação, o parto e a licença-maternidade não causem prejuízo ao ingresso, à antiguidade, à classificação e à promoção\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665854",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665854/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217123",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665854?formato=json",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:29:42.938Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665854"
+}

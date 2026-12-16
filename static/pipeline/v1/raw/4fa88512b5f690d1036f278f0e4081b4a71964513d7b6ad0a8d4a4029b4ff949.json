@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Aureo Ribeiro",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:29:49.493Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400/autores"
+}

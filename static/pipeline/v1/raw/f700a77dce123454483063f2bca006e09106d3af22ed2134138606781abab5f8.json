@@ -1,0 +1,118 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T23:02:24",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Prof. Reginaldo Veras (PV-DF).",
+        "id": "2360367-88",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-88",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T23:01:44",
+        "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.374, de 2023, adotada pelo relator da Comissão de Educação.",
+        "id": "2360367-85",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-85",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2025-07-02",
+        "dataHoraRegistro": "2025-07-02T12:42:06",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2360367-49",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CFT",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-49",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/76596",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 0,
+        "data": "2025-07-02",
+        "dataHoraRegistro": "2025-07-02T12:26:56",
+        "descricao": "Rejeitado o Requerimento de votação nominal do Requerimento de Retirada de Pauta.",
+        "id": "2360367-42",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CFT",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-42",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/76596",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2023-12-21",
+        "dataHoraRegistro": "2023-12-21T20:03:04",
+        "descricao": "Realizar o encaminhamento do PL-2374/2023 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2360367-34",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "SECAP(SGM)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-34",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/100001",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2023-12-21",
+        "dataHoraRegistro": "2023-12-21T18:55:45",
+        "descricao": "Realizar o encaminhamento do PL-2374/2023 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2360367-31",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "SECAP(SGM)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-31",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/100001",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2023-12-21",
+        "dataHoraRegistro": "2023-12-21T18:55:43",
+        "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 396; não: 7; abstenção: 1; total: 404.",
+        "id": "2413230-8",
+        "proposicaoObjeto": "REQ 4284/2023",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2413230-8",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/71780",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2413230"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2023-12-13",
+        "dataHoraRegistro": "2023-12-13T12:23:32",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2360367-23",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CE",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-23",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/71547",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2009",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:29:47.549Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367/votacoes"
+}

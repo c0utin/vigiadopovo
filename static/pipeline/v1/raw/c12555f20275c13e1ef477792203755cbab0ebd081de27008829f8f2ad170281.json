@@ -1,0 +1,30 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Marreca Filho",
+        "ordemAssinatura": 2,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204566"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Rubens Bueno",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73466"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2224115/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:29:50.668Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2224115/autores"
+}

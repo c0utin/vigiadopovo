@@ -1,0 +1,97 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-15T22:34:26",
+      "dataHoraUltimaAberturaVotacao": "2026-12-15T22:33:29",
+      "descUltimaAberturaVotacao": "Votação da Redação Final.",
+      "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Duarte Jr. (AVANTE/MA).",
+      "efeitosRegistrados": [],
+      "id": "2647400-37",
+      "idEvento": 85757,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-12-15T22:12",
+          "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+          "id": 2665917,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665917"
+        },
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-15T11:00",
+          "ementa": "Parecer proferido em Plenário pelo Relator Dep. Duarte Jr. (AVANTE/MA) pela: • Comissão de Trabalho, que conclui pela aprovação do Projeto de Lei nº 5.538, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência. • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 5.538, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência. • Comissão de Defesa dos Direitos das Pessoas com Deficiência, que conclui pela aprovação do Projeto de Lei nº 5.538, de 2026, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária do Projeto de Lei nº 5.538, de 2026, e do Substitutivo adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira ou orçamentária. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.538, de 2026, desde que na forma do Substitutivo adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.",
+          "id": 2665916,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665916"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-14T15:43",
+          "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+          "id": 2664999,
+          "numero": 2,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664999"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-03T14:41",
+          "ementa": "tera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+          "id": 2662003,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662003"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-10-13T16:27",
+          "ementa": "Requer urgência do art. 155 para apreciação imediata do PL 5.538/2026.",
+          "id": 2647475,
+          "numero": 4289,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647475"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 139,
+          "dataApresentacao": "2026-10-09T16:33",
+          "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+          "id": 2647400,
+          "numero": 5538,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-15T22:12:13",
+        "descricao": "Parecer proferido em Plenário pelo Relator Dep. Duarte Jr. (AVANTE/MA) pela:\r\n• Comissão de Trabalho, que conclui pela aprovação do Projeto de Lei nº 5.538, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.\r\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 5.538, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.\r\n• Comissão de Defesa dos Direitos das Pessoas com Deficiência, que conclui pela aprovação do Projeto de Lei nº 5.538, de 2026, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária do Projeto de Lei nº 5.538, de 2026, e do Substitutivo adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira ou orçamentária.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.538, de 2026, desde que na forma do Substitutivo adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665916"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-37",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-37",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:23:58.404Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-37"
+}

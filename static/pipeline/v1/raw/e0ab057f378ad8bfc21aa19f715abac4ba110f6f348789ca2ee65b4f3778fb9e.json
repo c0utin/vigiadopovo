@@ -1,0 +1,27 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-11",
+        "dataHoraRegistro": "2026-12-11T14:03:56",
+        "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2662728-10",
+        "proposicaoObjeto": "REQ 4636/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662728-10",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662728"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:24:40.240Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557/votacoes"
+}

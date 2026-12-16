@@ -1,0 +1,87 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2025-07-02",
+      "dataHoraRegistro": "2025-07-02T12:42:06",
+      "dataHoraUltimaAberturaVotacao": "2025-07-02T13:30:13",
+      "descUltimaAberturaVotacao": "Votação do Requerimento de Retirada de Pauta, de autoria do Deputado Rodrigo da Zaeli.",
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2360367-49",
+      "idEvento": 76596,
+      "idOrgao": 2010,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2025-07-02T09:10",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2530097,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2530097"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2025-07-02T09:10",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2374/2023-Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2530168,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2530168"
+        },
+        {
+          "ano": 0,
+          "codTipo": 876,
+          "dataApresentacao": "2025-07-02T09:01",
+          "ementa": "Requerimento de Inversão da Pauta - PL 2374/2023",
+          "id": 2530048,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2530048"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-06-25T18:18",
+          "ementa": "Parecer da Relatora, Dep. Ana Pimentel (PT-MG), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária do PL 2374/2023 e das Emendas Adotadas pela Comissão de Educação; e, no mérito, pela aprovação do PL 2374/2023 e  das Emendas Adotada pela CE.",
+          "id": 2528505,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2528505"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2023,
+          "codTipo": 139,
+          "dataApresentacao": "2023-05-05T09:26",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2360367,
+          "numero": 2374,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367"
+        }
+      ],
+      "siglaOrgao": "CFT",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2025-06-26T09:26:40",
+        "descricao": "Parecer da Relatora, Dep. Ana Pimentel (PT-MG), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária do PL 2374/2023 e das Emendas Adotadas pela Comissão de Educação; e, no mérito, pela aprovação do PL 2374/2023 e  das Emendas Adotada pela CE.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2528505"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-49",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/76596",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-49",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:29:47.764Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-49"
+}

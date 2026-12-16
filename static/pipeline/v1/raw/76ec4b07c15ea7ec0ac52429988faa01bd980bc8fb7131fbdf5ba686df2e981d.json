@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-14T18:37",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 9.431, de 6 de janeiro de 1997, que “dispõe sobre a obrigatoriedade da manutenção de programa de controle de infecções hospitalares pelos hospitais do País”, para tornar obrigatória a manutenção de programa de prevenção de erros de medicação nesses estabelecimentos.",
+      "ementaDetalhada": null,
+      "id": 2665152,
+      "justificativa": null,
+      "keywords": "alteração; Lei ordinária federal; Hospital; Infecção hospitalar; obrigatoriedade; prevenção; erro; Medicação; Comissão",
+      "numero": 238,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-14T18:37",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 238/2026 (Projeto de Lei), pelo Senado Federal, que \"Altera a Lei nº 9.431, de 6 de janeiro de 1997, que “dispõe sobre a obrigatoriedade da manutenção de programa de controle de infecções hospitalares pelos hospitais do País”, para tornar obrigatória a manutenção de programa de prevenção de erros de medicação nesses estabelecimentos\".",
+        "regime": ".",
+        "sequencia": 2,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665152",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665152/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216033",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665152",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:24:01.098Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665152"
+}

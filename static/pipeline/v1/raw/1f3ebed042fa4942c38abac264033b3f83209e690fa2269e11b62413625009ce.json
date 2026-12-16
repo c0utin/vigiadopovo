@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 57,
+        "relevancia": 0,
+        "tema": "Defesa e Segurança"
+      },
+      {
+        "codTema": 55,
+        "relevancia": 0,
+        "tema": "Relações Internacionais e Comércio Exterior"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612008/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:27:39.376Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612008/temas"
+}

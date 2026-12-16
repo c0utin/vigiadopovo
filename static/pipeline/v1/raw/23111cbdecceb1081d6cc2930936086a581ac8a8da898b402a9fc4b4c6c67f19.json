@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-14T18:30",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Inscreve o nome de Herbert José de Souza, o Betinho, no Livro dos Heróis e Heroínas da Pátria.",
+      "ementaDetalhada": null,
+      "id": 2665144,
+      "justificativa": null,
+      "keywords": "inscrição; Nome; Direitos humanos; Livro dos Heróis e Heroínas da Pátria; Pessoa homenageada; Homenagem póstuma; Título honorífico",
+      "numero": 2288,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-14T18:30",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 2288/2026 (Projeto de Lei), pelo Senado Federal, que \"Inscreve o nome de Herbert José de Souza, o Betinho, no Livro dos Heróis e Heroínas da Pátria\".",
+        "regime": ".",
+        "sequencia": 2,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665144",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665144/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216026",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665144",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:24:01.913Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665144"
+}

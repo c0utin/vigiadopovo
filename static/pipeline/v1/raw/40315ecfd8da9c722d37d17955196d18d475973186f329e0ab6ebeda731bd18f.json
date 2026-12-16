@@ -1,0 +1,53 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T23:03:21",
+        "descricao": "Realizar o encaminhamento do PL-6569/2025 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2598581-29",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2598581-29",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T23:03:21",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2661204-14",
+        "proposicaoObjeto": "REQ 4591/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661204-14",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661204"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-06-17",
+        "dataHoraRegistro": "2026-06-17T14:40:49",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2598581-21",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CPASF",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2598581-21",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82486",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539387",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2598581/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T04:29:46.548Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2598581/votacoes"
+}
