@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-13T18:28",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui o Prêmio Nacional da Educação Brasileira (PNEB).",
+      "ementaDetalhada": null,
+      "id": 2655116,
+      "justificativa": null,
+      "keywords": "criação; Prêmio; melhoria; Educação básica; Educação infantil; Aprendizagem; Alfabetização; ente federado; Instituição de ensino; Estudante; Rede pública de ensino; Plano Nacional de Educação (PNE)",
+      "numero": 3768,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": null,
+        "codTipoTramitacao": "110",
+        "dataHora": "2026-12-16T11:10",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Distribuição",
+        "despacho": "Às Comissões deEducação;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Prioridade (Art. 151, II, RICD).",
+        "regime": "Prioridade (Art. 151, II, RICD)",
+        "sequencia": 7,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655116",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655116/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3198137",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655116",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:33:06.592Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655116"
+}

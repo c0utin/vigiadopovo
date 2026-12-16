@@ -1,0 +1,107 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-16T13:55:18",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2613341-28",
+      "idEvento": 83379,
+      "idOrgao": 5503,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 876,
+          "dataApresentacao": "2026-12-15T13:07",
+          "ementa": "Requerimento de Inversão da Pauta - PL 1589/2026",
+          "id": 2665464,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665464"
+        },
+        {
+          "ano": 0,
+          "codTipo": 329,
+          "dataApresentacao": "2026-09-01T15:45",
+          "ementa": "Requerimento de Adiamento da Discussão - PL 1589/2026",
+          "id": 2645484,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645484"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1040,
+          "dataApresentacao": "2026-09-01T15:45",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão - PL 1589/2026-Requerimento de Adiamento da Discussão - PL 1589/2026",
+          "id": 2645486,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645486"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-07-01T08:42",
+          "ementa": "Voto do Relator pela aprovação do Projeto de Lei nº 1.589, de 2026, com Substitutivo.",
+          "id": 2635892,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635892"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-06-30T16:54",
+          "ementa": "Parecer do Relator, Dep. Junio Amaral (PL-MG), pela aprovação, com substitutivo.",
+          "id": 2635891,
+          "numero": 2,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635891"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-06-08T14:07",
+          "ementa": "Parecer do Relator, Dep. Junio Amaral (PL-MG), pela aprovação.",
+          "id": 2630384,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630384"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 139,
+          "dataApresentacao": "2026-04-02T15:59",
+          "ementa": "Acrescenta art. 25-A à Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer prazo máximo para realização de perícia e disciplinar a restituição de arma de fogo regularmente registrada apreendida em investigação na qual haja alegação formal de legítima defesa.",
+          "id": 2613341,
+          "numero": 1589,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341"
+        }
+      ],
+      "siglaOrgao": "CSPCCO",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-07-01T08:42:14",
+        "descricao": "Parecer do Relator, Dep. Junio Amaral (PL-MG), pela aprovação, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635891"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2613341-28",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2613341-28",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:30:09.081Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2613341-28"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-15T21:43",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui o Programa Quintais Produtivos para Mulheres Rurais.",
+      "ementaDetalhada": null,
+      "id": 2665915,
+      "justificativa": null,
+      "keywords": "criação; Programa Quintais Produtivos para Mulheres Rurais; Mulher; Trabalho rural; Agricultura familiar; Inclusão produtiva",
+      "numero": 6324,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-15T21:43",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6324/2026 (Projeto de Lei), pela Deputada Silvye Alves (UNIÃO/GO), que \"Institui o Programa Quintais Produtivos para Mulheres Rurais\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665915",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665915/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217252",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665915",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:30:09.611Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665915"
+}

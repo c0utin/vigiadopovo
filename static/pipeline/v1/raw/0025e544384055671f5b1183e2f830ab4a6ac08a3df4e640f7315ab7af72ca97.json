@@ -1,0 +1,107 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-11-24",
+      "dataHoraRegistro": "2026-11-24T15:18:44",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovada a Redação Final.",
+      "efeitosRegistrados": [],
+      "id": "2476576-40",
+      "idEvento": 83357,
+      "idOrgao": 2003,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 197,
+          "dataApresentacao": "2026-11-19T11:50",
+          "ementa": "Redação Final ao PL 4724/2024",
+          "id": 2655498,
+          "numero": 1,
+          "siglaTipo": "RDF",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655498"
+        },
+        {
+          "ano": 0,
+          "codTipo": 187,
+          "dataApresentacao": "2025-07-03T12:15",
+          "ementa": "Parecer da Comissão  (CCJC) ao PL 4724/2024",
+          "id": 2531733,
+          "numero": 1,
+          "siglaTipo": "PAR",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2531733"
+        },
+        {
+          "ano": 0,
+          "codTipo": 701,
+          "dataApresentacao": "2025-07-03T12:15",
+          "ementa": "Substitutivo adotado pela Comissão ao PL 4724/2024",
+          "id": 2531737,
+          "numero": 1,
+          "siglaTipo": "SBT-A",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2531737"
+        },
+        {
+          "ano": 0,
+          "codTipo": 876,
+          "dataApresentacao": "2025-07-01T13:30",
+          "ementa": "Requerimento de Inversão da Pauta - PL 4724/2024",
+          "id": 2529683,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2529683"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2025-05-14T14:33",
+          "ementa": "",
+          "id": 2508762,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2508762"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-05-14T11:57",
+          "ementa": "Parecer do Relator, Dep. Carlos Jordy (PL-RJ), pela constitucionalidade, juridicidade, técnica legislativa e, no mérito, pela aprovação, com substitutivo.",
+          "id": 2508621,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2508621"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2024,
+          "codTipo": 139,
+          "dataApresentacao": "2024-12-05T17:10",
+          "ementa": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para prever causa de aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas.",
+          "id": 2476576,
+          "numero": 4724,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476576"
+        }
+      ],
+      "siglaOrgao": "CCJC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2025-05-14T14:33:34",
+        "descricao": "Parecer do Relator, Dep. Carlos Jordy (PL-RJ), pela constitucionalidade, juridicidade, técnica legislativa e, no mérito, pela aprovação, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2508621"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476576-40",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83357",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476576-40",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:34:41.266Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476576-40"
+}

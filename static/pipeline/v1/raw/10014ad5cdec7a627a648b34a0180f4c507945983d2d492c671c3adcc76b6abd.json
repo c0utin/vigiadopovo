@@ -1,0 +1,46 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-14",
+      "dataHoraRegistro": "2026-12-14T19:48:15",
+      "dataHoraUltimaAberturaVotacao": "2026-12-14T19:48:05",
+      "descUltimaAberturaVotacao": "Votação da Redação Final.",
+      "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+      "efeitosRegistrados": [],
+      "id": "2589379-29",
+      "idEvento": 85735,
+      "idOrgao": 180,
+      "objetosPossiveis": [],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 554,
+          "dataApresentacao": "2025-11-27T20:14",
+          "ementa": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e o Governo da República Francesa, assinado em Brasília, em 28 de março de 2024.",
+          "id": 2589379,
+          "numero": 1029,
+          "siglaTipo": "PDL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589379"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": null,
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589379-29",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589379-29",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:34:23.407Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589379-29"
+}

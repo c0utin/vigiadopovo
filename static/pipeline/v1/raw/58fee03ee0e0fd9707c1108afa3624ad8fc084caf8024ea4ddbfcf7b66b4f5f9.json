@@ -1,0 +1,87 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-02-25",
+      "dataHoraRegistro": "2026-02-25T12:17:32",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "1598853-36",
+      "idEvento": 80956,
+      "idOrgao": 2014,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 876,
+          "dataApresentacao": "2026-02-25T09:15",
+          "ementa": "Requerimento de Inversão da Pauta - PL 2560/2015",
+          "id": 2604476,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604476"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2025-12-05T12:05",
+          "ementa": "Dispõe sobre agendamento de horário para o apenado ser atendido na rede pública ou privada de saúde.",
+          "id": 2593200,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2593200"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2025-12-05T12:05",
+          "ementa": "Parecer da Relatora, Dep. Adriana Ventura (NOVO-SP), pela aprovação deste, do PL 5241/2020 e do PL 2155/2021, apensados, e da emenda n. 1/2025, apresentada na Comissão de Saúde, na forma do substitutivo.",
+          "id": 2593199,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2593199"
+        },
+        {
+          "ano": 2025,
+          "codTipo": 130,
+          "dataApresentacao": "2025-03-26T21:12",
+          "ementa": "Dispõe sobre agendamento de horário para o apenado ser atendido na rede pública ou privada de saúde.",
+          "id": 2490448,
+          "numero": 1,
+          "siglaTipo": "EMC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2490448"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2015,
+          "codTipo": 139,
+          "dataApresentacao": "2015-08-06T16:14",
+          "ementa": "Dispõe sobre agendamento de horário para o apenado ser atendido na rede pública ou privada de saúde.",
+          "id": 1598853,
+          "numero": 2560,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853"
+        }
+      ],
+      "siglaOrgao": "CSAUDE",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2025-12-05T13:12:23",
+        "descricao": "Parecer da Relatora, Dep. Adriana Ventura (NOVO-SP), pela aprovação deste, do PL 5241/2020 e do PL 2155/2021, apensados, e da emenda n. 1/2025, apresentada na Comissão de Saúde, na forma do substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2593199"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1598853-36",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/80956",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2014"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1598853-36",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:36:46.957Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1598853-36"
+}

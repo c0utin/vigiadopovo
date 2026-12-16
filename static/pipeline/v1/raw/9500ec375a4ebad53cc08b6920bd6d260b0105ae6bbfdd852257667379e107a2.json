@@ -1,0 +1,46 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-14",
+      "dataHoraRegistro": "2026-12-14T19:48:55",
+      "dataHoraUltimaAberturaVotacao": "2026-12-14T19:51:07",
+      "descUltimaAberturaVotacao": "Votação em turno único.",
+      "descricao": "Aprovado o Projeto de Decreto Legislativo nº 157, de 2026.",
+      "efeitosRegistrados": [],
+      "id": "2612008-25",
+      "idEvento": 85735,
+      "idOrgao": 180,
+      "objetosPossiveis": [],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 554,
+          "dataApresentacao": "2026-03-25T18:42",
+          "ementa": "Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República da Finlândia sobre Troca e Proteção Mútua de Informações Classificadas, assinado em Brasília, em 24 de julho de 2024, e sua Emenda por Troca de Notas, realizada entre novembro de 2024 e abril de 2025.",
+          "id": 2612008,
+          "numero": 157,
+          "siglaTipo": "PDL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612008"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": null,
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2612008-25",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2612008-25",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:34:13.552Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2612008-25"
+}

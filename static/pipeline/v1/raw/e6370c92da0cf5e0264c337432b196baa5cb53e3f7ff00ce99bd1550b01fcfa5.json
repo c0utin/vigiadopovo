@@ -1,0 +1,19 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 72,
+        "relevancia": 0,
+        "tema": "Homenagens e Datas Comemorativas"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654412/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:32:50.629Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654412/temas"
+}

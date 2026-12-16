@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-04-02T15:59",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Acrescenta art. 25-A à Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer prazo máximo para realização de perícia e disciplinar a restituição de arma de fogo regularmente registrada apreendida em investigação na qual haja alegação formal de legítima defesa.",
+      "ementaDetalhada": "",
+      "id": 2613341,
+      "justificativa": null,
+      "keywords": "Alteração, Estatuto do Desarmamento (2003), prazo máximo, Perícia criminal, restituição, arma de fogo, apreensão, investigação criminal, flagrante delito, legítima defesa, diretrizes.",
+      "numero": 1589,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 910,
+        "codTipoTramitacao": "336",
+        "dataHora": "2026-12-15T14:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Aprovação do Parecer",
+        "despacho": "Aprovado o Parecer.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 28,
+        "siglaOrgao": "CSPCCO",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204520",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3108520",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:36:48.458Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341"
+}

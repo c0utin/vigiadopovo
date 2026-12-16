@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-16T13:55:42",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2589639-25",
+      "idEvento": 83379,
+      "idOrgao": 5503,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-11-23T20:52",
+          "ementa": "Parecer do Relator, Dep. Capitão Alden (PL-BA), pela aprovação.",
+          "id": 2659129,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659129"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 139,
+          "dataApresentacao": "2025-12-01T15:49",
+          "ementa": "Dispõe sobre a concessão de porte de arma de fogo, aos profissionais da área de segurança digital e segurança da informação, e dá outras providências.",
+          "id": 2589639,
+          "numero": 6049,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589639"
+        }
+      ],
+      "siglaOrgao": "CSPCCO",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-11-24T11:48:54",
+        "descricao": "Parecer do Relator, Dep. Capitão Alden (PL-BA), pela aprovação.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659129"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589639-25",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589639-25",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:30:08.290Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589639-25"
+}

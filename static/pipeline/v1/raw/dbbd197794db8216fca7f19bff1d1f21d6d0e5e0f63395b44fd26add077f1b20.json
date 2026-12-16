@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-15T18:36",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para dispor sobre o acolhimento humanizado, presencial e qualificado à pessoa idosa nos serviços de saúde.",
+      "ementaDetalhada": null,
+      "id": 2665775,
+      "justificativa": null,
+      "keywords": "alteração; Estatuto da Pessoa Idosa (2003); Idoso; Lei Orgânica da Saúde (1990); Atendimento humanizado; Acolhimento (saúde); Atendimento presencial; Serviços de saúde; Atendimento preferencial; Prioridade especial; Autosserviço; Terminal eletrônico de autoatendimento; Direitos do idoso; Assistência social; Violência contra o idoso; penalidade",
+      "numero": 6314,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-15T18:36",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6314/2026 (Projeto de Lei), pelo Deputado Moaceny Félix (MDB/CE), que \"Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para dispor sobre o acolhimento humanizado, presencial e qualificado à pessoa idosa nos serviços de saúde\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665775",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665775/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217021",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665775",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:30:14.020Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665775"
+}

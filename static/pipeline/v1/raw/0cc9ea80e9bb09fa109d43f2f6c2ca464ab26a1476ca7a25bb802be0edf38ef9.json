@@ -1,0 +1,67 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-06-17",
+      "dataHoraRegistro": "2026-06-17T14:40:49",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2598581-21",
+      "idEvento": 82486,
+      "idOrgao": 539387,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 876,
+          "dataApresentacao": "2026-06-17T13:00",
+          "ementa": "Requerimento de Inversão da Pauta - PL 6569/2025",
+          "id": 2633179,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633179"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-05-08T10:41",
+          "ementa": "Parecer da Relatora, Dep. Laura Carneiro (PSD-RJ), pela aprovação.",
+          "id": 2623354,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623354"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 139,
+          "dataApresentacao": "2025-12-18T15:31",
+          "ementa": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
+          "id": 2598581,
+          "numero": 6569,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2598581"
+        }
+      ],
+      "siglaOrgao": "CPASF",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-05-11T12:47:50",
+        "descricao": "Parecer da Relatora, Dep. Laura Carneiro (PSD-RJ), pela aprovação.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623354"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2598581-21",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82486",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539387"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2598581-21",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:34:22.414Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2598581-21"
+}

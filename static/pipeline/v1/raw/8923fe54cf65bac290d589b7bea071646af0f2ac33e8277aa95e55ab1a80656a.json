@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2025,
+      "codTipo": 139,
+      "dataApresentacao": "2025-11-17T15:54",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera os arts. 1º, 5º e 7º da Lei nº 11.473, de 10 de maio de 2007, para incluir as Guardas ou Policias Municipais entre as instituições com possibilidade de compor a Força Nacional de Segurança Pública.",
+      "ementaDetalhada": "",
+      "id": 2585360,
+      "justificativa": null,
+      "keywords": "Alteração, Lei Federal, inclusão, Guarda Municipal, Força Nacional de Segurança Pública (FNSP), Cooperação federativa, diretrizes.",
+      "numero": 5877,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 910,
+        "codTipoTramitacao": "336",
+        "dataHora": "2026-12-15T14:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Aprovação do Parecer",
+        "despacho": "Aprovado o Parecer.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 42,
+        "siglaOrgao": "CSPCCO",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178871",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2018",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3047868",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:36:47.371Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2025,
+      "codTipo": 139,
+      "dataApresentacao": "2025-11-25T20:46",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Dispõe sobre a concessão de porte de arma de fogo aos zootecnistas e dá outras providências.",
+      "ementaDetalhada": "",
+      "id": 2587814,
+      "justificativa": null,
+      "keywords": "Critério, porte de arma, Zootecnista, inscrição, Conselho de fiscalização profissional.",
+      "numero": 5975,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 910,
+        "codTipoTramitacao": "336",
+        "dataHora": "2026-12-15T14:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Aprovação do Parecer",
+        "despacho": "Aprovado o Parecer.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 23,
+        "siglaOrgao": "CSPCCO",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204387",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3052175",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:36:45.548Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814"
+}

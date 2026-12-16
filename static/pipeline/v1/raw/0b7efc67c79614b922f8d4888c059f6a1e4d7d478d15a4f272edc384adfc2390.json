@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-16T13:10",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei n. 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados.",
+      "ementaDetalhada": null,
+      "id": 2666639,
+      "justificativa": null,
+      "keywords": "alteração; lei federal; reajuste; Remuneração; Servidor público",
+      "numero": 6339,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": 926,
+        "codTipoTramitacao": "506",
+        "dataHora": "2026-12-16T15:56",
+        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+        "descricaoTramitacao": "Recebimento - Redação Final",
+        "despacho": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Rafael Prudente (MDB/DF).",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 25,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220532",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218231"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218080",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:36:40.299Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639"
+}

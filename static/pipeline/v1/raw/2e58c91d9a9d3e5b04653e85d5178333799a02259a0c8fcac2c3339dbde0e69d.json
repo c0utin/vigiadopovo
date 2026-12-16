@@ -1,0 +1,177 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2024-08-13",
+      "dataHoraRegistro": "2024-08-13T16:18:21",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2224115-51",
+      "idEvento": 73875,
+      "idOrgao": 539388,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2024-06-27T10:53",
+          "ementa": "",
+          "id": 2443671,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2443671"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2024-06-26T18:45",
+          "ementa": "Parecer do Relator, Dep. Luiz Gastão (PSD-CE), pela aprovação, com substitutivo.",
+          "id": 2443670,
+          "numero": 3,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2443670"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2024-04-09T14:25",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5389/2019",
+          "id": 2425108,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2425108"
+        },
+        {
+          "ano": 0,
+          "codTipo": 876,
+          "dataApresentacao": "2024-04-09T14:00",
+          "ementa": "Requerimento de Inversão da Pauta - PL 5389/2019",
+          "id": 2425102,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2425102"
+        },
+        {
+          "ano": 0,
+          "codTipo": 257,
+          "dataApresentacao": "2024-04-02T11:54",
+          "ementa": "",
+          "id": 2424340,
+          "numero": 1,
+          "siglaTipo": "EMR",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2424340"
+        },
+        {
+          "ano": 0,
+          "codTipo": 257,
+          "dataApresentacao": "2024-04-02T11:54",
+          "ementa": "",
+          "id": 2424341,
+          "numero": 2,
+          "siglaTipo": "EMR",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2424341"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2024-04-02T11:48",
+          "ementa": "Parecer do Relator, Dep. Luiz Gastão (PSD-CE), pela aprovação, com emendas.",
+          "id": 2424339,
+          "numero": 2,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2424339"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2024-03-19T14:38",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5389/2019",
+          "id": 2421837,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2421837"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2023-11-28T15:07",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5389/2019",
+          "id": 2407290,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2407290"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2023-11-28T14:47",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5389/2019",
+          "id": 2407223,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2407223"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2023-11-28T14:47",
+          "ementa": "Requerimento de Votação Nominal-Requerimento de Retirada de Matéria da Pauta - PL 5389/2019",
+          "id": 2407225,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2407225"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2023-11-28T14:00",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5389/2019",
+          "id": 2407099,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2407099"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2023-11-22T16:10",
+          "ementa": "Parecer do Relator, Dep. Luiz Gastão (PSD-CE), pela aprovação.",
+          "id": 2405880,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2405880"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2019,
+          "codTipo": 139,
+          "dataApresentacao": "2019-10-08T10:21",
+          "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+          "id": 2224115,
+          "numero": 5389,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2224115"
+        }
+      ],
+      "siglaOrgao": "CASP",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2024-06-27T10:54:16",
+        "descricao": "Parecer do Relator, Dep. Luiz Gastão (PSD-CE), pela aprovação, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2443670"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-51",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/73875",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539388"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-51",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:35:59.321Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-51"
+}

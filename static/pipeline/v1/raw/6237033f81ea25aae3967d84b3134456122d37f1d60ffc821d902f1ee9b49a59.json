@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Juscelino Filho",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178886"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665900/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:30:10.624Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665900/autores"
+}

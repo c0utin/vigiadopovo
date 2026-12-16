@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 67,
+        "relevancia": 0,
+        "tema": "Direito e Defesa do Consumidor"
+      },
+      {
+        "codTema": 66,
+        "relevancia": 1,
+        "tema": "Indústria, Comércio e Serviços"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664830/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:30:21.870Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664830/temas"
+}

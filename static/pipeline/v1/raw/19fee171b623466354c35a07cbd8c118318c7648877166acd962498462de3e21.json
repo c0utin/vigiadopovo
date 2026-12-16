@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:52",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2623375-25",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2623375-25",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:42",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2589639-25",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589639-25",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:38",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2587814-24",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2587814-24",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:32",
+        "descricao": "Aprovado o Parecer.",
+        "id": "1598853-53",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1598853-53",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:26",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2585360-46",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2585360-46",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:18",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2613341-28",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2613341-28",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:11",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2583713-27",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2583713-27",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:07",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2604351-21",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2604351-21",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=2&itens=8",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=8",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=132&itens=8",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:30:07.971Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-16&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}

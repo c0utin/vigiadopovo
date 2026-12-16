@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-27T16:22",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui a Década Nacional das Populações Negra e Indígena.",
+      "ementaDetalhada": null,
+      "id": 2660486,
+      "justificativa": null,
+      "keywords": "criação; Década; População negra; População indígena; enfrentamento; Racismo; Discriminação racial; valorização; História afro-brasileira; Cultura indígena; Igualdade de oportunidade",
+      "numero": 6003,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": null,
+        "codTipoTramitacao": "110",
+        "dataHora": "2026-12-16T11:26",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Distribuição",
+        "despacho": "Às Comissões deda Amazônia e dos Povos Originários e Tradicionais;Direitos Humanos, Minorias e Igualdade Racial;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 7,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206783",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:31:45.110Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486"
+}

@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 1,
+        "nome": "Mesa Diretora da Câmara dos Deputados",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "COMISSÃO DIRETORA",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:36:40.458Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/autores"
+}

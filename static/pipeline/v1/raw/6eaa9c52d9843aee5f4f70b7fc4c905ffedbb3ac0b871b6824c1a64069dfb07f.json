@@ -1,0 +1,257 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-15T23:01:44",
+      "dataHoraUltimaAberturaVotacao": "2026-12-15T23:01:27",
+      "descUltimaAberturaVotacao": "Votação em turno único.",
+      "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.374, de 2023, adotada pelo relator da Comissão de Educação.",
+      "efeitosRegistrados": [],
+      "id": "2360367-85",
+      "idEvento": 85757,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 509,
+          "dataApresentacao": "2026-12-15T22:54",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2665928,
+          "numero": 1,
+          "siglaTipo": "SSP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665928"
+        },
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-12-15T22:40",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2665923,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665923"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1001,
+          "dataApresentacao": "2026-12-15T20:40",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2665887,
+          "numero": 2,
+          "siglaTipo": "PRLE",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665887"
+        },
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-15T11:00",
+          "ementa": "Parecer proferido em Plenário pelo Relator Dep. Prof. Reginaldo Veras (PV/DF) pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.374, de 2023, e das emendas aprovadas pela Comissão de Educação, na forma do Substitutivo adotado.",
+          "id": 2665922,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665922"
+        },
+        {
+          "ano": 0,
+          "codTipo": 442,
+          "dataApresentacao": "2026-12-15T11:00",
+          "ementa": "Parecer à Emenda de Plenário proferido pelo Relator Dep. Prof. Reginaldo Veras (PV/DF) pela:\n• Comissão de Educação, que conclui pela aprovação da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada.\n• Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas públicas; e, no mérito, pela aprovação da Emenda nº 1, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Educação.",
+          "id": 2665927,
+          "numero": 1,
+          "siglaTipo": "PEP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665927"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1001,
+          "dataApresentacao": "2026-12-09T20:18",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2664089,
+          "numero": 1,
+          "siglaTipo": "PRLE",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664089"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-09T18:43",
+          "ementa": "Emenda de Plenário",
+          "id": 2664046,
+          "numero": 1,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664046"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-09T15:59",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2663878,
+          "numero": 10,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663878"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-09T15:59",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2374/2023-Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2663879,
+          "numero": 11,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663879"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-08T19:13",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2663157,
+          "numero": 8,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663157"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-08T19:13",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2374/2023-Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2663158,
+          "numero": 9,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663158"
+        },
+        {
+          "ano": 0,
+          "codTipo": 890,
+          "dataApresentacao": "2026-12-08T19:13",
+          "ementa": "Requerimento Procedimental Genérico - PL 2374/2023",
+          "id": 2663152,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663152"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-11-24T21:59",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2659679,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659679"
+        },
+        {
+          "ano": 2023,
+          "codTipo": 304,
+          "dataApresentacao": "2023-12-21T19:46",
+          "ementa": "Requer a apensação para tramitação conjunta do Projeto de Lei nº 2.122/2023 de minha autoria, ao Projeto de Lei nº 2.374/2023.",
+          "id": 2416427,
+          "numero": 4451,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416427"
+        },
+        {
+          "ano": 0,
+          "codTipo": 329,
+          "dataApresentacao": "2023-12-21T18:33",
+          "ementa": "Requerimento de Adiamento da Discussão - PL 2374/2023",
+          "id": 2416375,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416375"
+        },
+        {
+          "ano": 0,
+          "codTipo": 336,
+          "dataApresentacao": "2023-12-21T18:33",
+          "ementa": "Requerimento de Adiamento da Votação - PL 2374/2023",
+          "id": 2416376,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416376"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2023-12-21T18:33",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2416377,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416377"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2023-12-21T18:33",
+          "ementa": "Requerimento de Votação Nominal-Requerimento de Adiamento da Votação - PL 2374/2023",
+          "id": 2416378,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416378"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2023-12-21T18:33",
+          "ementa": "Requerimento de Votação Nominal-Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2416379,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416379"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2023-12-21T18:33",
+          "ementa": "Requerimento de Votação Nominal-Requerimento de Adiamento da Discussão - PL 2374/2023",
+          "id": 2416380,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416380"
+        },
+        {
+          "ano": 2023,
+          "codTipo": 392,
+          "dataApresentacao": "2023-12-13T17:55",
+          "ementa": "Requer urgência na apreciação do Projeto de Lei nº 2374 de 2023, que altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2413230,
+          "numero": 4284,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2413230"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2023,
+          "codTipo": 139,
+          "dataApresentacao": "2023-05-05T09:26",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2360367,
+          "numero": 2374,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-15T22:53:46",
+        "descricao": "Parecer à Emenda de Plenário proferido pelo Relator Dep. Prof. Reginaldo Veras (PV/DF) pela:\r\n• Comissão de Educação, que conclui pela aprovação da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas públicas; e, no mérito, pela aprovação da Emenda nº 1, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Educação.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Educação.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665927"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-85",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-85",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-16T19:35:27.045Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-85"
+}
