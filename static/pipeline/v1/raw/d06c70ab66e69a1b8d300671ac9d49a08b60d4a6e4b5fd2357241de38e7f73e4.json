@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-17T12:41",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 14.476, de 14 de dezembro de 2022, para aperfeiçoar a gestão dos recursos e das operações do Novo Fungetur, e a Lei nº 11.771, de 17 de setembro de 2008, para fortalecer o desenvolvimento de segmentos da cadeia produtiva do turismo.",
+      "ementaDetalhada": null,
+      "id": 2667211,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6387,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-17T12:41",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6387/2026 (Projeto de Lei), pelo Comissão de Turismo, que \"Altera a Lei nº 14.476, de 14 de dezembro de 2022, para aperfeiçoar a gestão dos recursos e das operações do Novo Fungetur, e a Lei nº 11.771, de 17 de setembro de 2008, para fortalecer o desenvolvimento de segmentos da cadeia produtiva do turismo\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667211",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667211/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219031",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667211",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:57:26.816Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667211"
+}

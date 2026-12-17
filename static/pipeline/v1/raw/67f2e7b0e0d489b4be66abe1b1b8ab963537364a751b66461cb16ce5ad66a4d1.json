@@ -1,0 +1,67 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-16T13:55:32",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "1598853-53",
+      "idEvento": 83379,
+      "idOrgao": 5503,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-11-12T15:33",
+          "ementa": "Dispõe sobre agendamento de horário para o apenado ser atendido na rede pública ou privada de saúde.",
+          "id": 2653292,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653292"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-11-12T15:26",
+          "ementa": "Parecer do Relator, Dep. Osmar Terra (PL-RS), pela aprovação do PL 2560/15, do Substitutivo da Comissão de Saúde, da Emenda 1/25 da Comissão de Saúde, do PL 5241/20 e do PL 2155/21, apensados, com substitutivo.",
+          "id": 2653291,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653291"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2015,
+          "codTipo": 139,
+          "dataApresentacao": "2015-08-06T16:14",
+          "ementa": "Dispõe sobre agendamento de horário para o apenado ser atendido na rede pública ou privada de saúde.",
+          "id": 1598853,
+          "numero": 2560,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853"
+        }
+      ],
+      "siglaOrgao": "CSPCCO",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-11-12T15:33:57",
+        "descricao": "Parecer do Relator, Dep. Osmar Terra (PL-RS), pela aprovação do PL 2560/15, do Substitutivo da Comissão de Saúde, da Emenda 1/25 da Comissão de Saúde, do PL 5241/20 e do PL 2155/21, apensados, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653291"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1598853-53",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1598853-53",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:57:15.880Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1598853-53"
+}

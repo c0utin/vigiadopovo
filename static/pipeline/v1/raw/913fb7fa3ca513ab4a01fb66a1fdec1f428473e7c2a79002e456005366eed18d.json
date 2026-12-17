@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 67,
+        "relevancia": 0,
+        "tema": "Direito e Defesa do Consumidor"
+      },
+      {
+        "codTema": 62,
+        "relevancia": 1,
+        "tema": "Ciência, Tecnologia e Inovação"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665807/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:51:51.702Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665807/temas"
+}

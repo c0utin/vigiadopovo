@@ -1,0 +1,77 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-16T13:55:11",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2583713-27",
+      "idEvento": 83379,
+      "idOrgao": 5503,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-11-10T13:02",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5783/2025",
+          "id": 2651990,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651990"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-11-10T13:02",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 5783/2025-Requerimento de Retirada de Matéria da Pauta - PL 5783/2025",
+          "id": 2652011,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652011"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-10-28T12:16",
+          "ementa": "Parecer do Relator, Dep. Sargento Fahur (PL-PR), pela aprovação.",
+          "id": 2649475,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649475"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 139,
+          "dataApresentacao": "2025-11-11T14:09",
+          "ementa": "Dispõe sobre a concessão de porte de arma de fogo aos profissionais da área médica em exercício e dá outras providências.",
+          "id": 2583713,
+          "numero": 5783,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713"
+        }
+      ],
+      "siglaOrgao": "CSPCCO",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-10-29T09:03:48",
+        "descricao": "Parecer do Relator, Dep. Sargento Fahur (PL-PR), pela aprovação.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649475"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2583713-27",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2583713-27",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:55:33.566Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2583713-27"
+}

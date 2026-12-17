@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-25T11:46",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui a Política Nacional de Cuidado Integral à Pessoa com Distonia e à sua Família; altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; e dispõe sobre a dedução, do imposto sobre a renda da pessoa física, da contribuição patronal incidente sobre a remuneração de cuidador de pessoa com deficiência.",
+      "ementaDetalhada": null,
+      "id": 2659671,
+      "justificativa": null,
+      "keywords": "alteração; Consolidação das Leis do Trabalho (CLT) (1943); Distonia; Falta ao trabalho; Cuidador familiar; Pessoa com deficiência; acompanhamento; parente; Família; Dedução tributária; Imposto sobre a Renda da Pessoa Física (IRPF); critério único; Trabalhador doméstico; Cuidador de deficientes; Empregador doméstico; Contribuição previdenciária patronal; Benefício fiscal; Tributação; Renúncia fiscal",
+      "numero": 5963,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": null,
+        "codTipoTramitacao": "110",
+        "dataHora": "2026-12-16T12:30",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Distribuição",
+        "despacho": "Às Comissões deSaúde;Trabalho;Defesa dos Direitos das Pessoas com Deficiência;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 8,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659671",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659671/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3204749",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659671",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:53:19.453Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659671"
+}

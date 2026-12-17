@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 3,
+        "nome": "Comissão Especial destinada a estudar e analisar formas de prevenção e auxílio a desastres e calamidades naturais que vêm assolando o Território Nacional",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "COMISSÃO ESPECIAL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539635"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:51:46.328Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/autores"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-19T15:02",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 11.664, de 29 de abril de 2008, para tornar disponível, no Sistema Único de Saúde (SUS), o teste molecular para detecção do ácido desoxirribonucleico (DNA) do papilomavírus humano (HPV), com possibilidade de autocoleta do material, a ser examinado.",
+      "ementaDetalhada": null,
+      "id": 2655688,
+      "justificativa": null,
+      "keywords": "alteração; Lei federal; Teste molecular; Ácido desoxirribonucleico (DNA); Teste de detecção; Papiloma Vírus Humano (HPV); Material biológico; Mulher; Sistema Único de Saúde (SUS)",
+      "numero": 892,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": null,
+        "codTipoTramitacao": "110",
+        "dataHora": "2026-12-16T11:10",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Distribuição",
+        "despacho": "Às Comissões deSaúde;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Prioridade (Art. 151, II, RICD).",
+        "regime": "Prioridade (Art. 151, II, RICD)",
+        "sequencia": 8,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655688",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655688/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199590",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655688",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:53:36.783Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655688"
+}

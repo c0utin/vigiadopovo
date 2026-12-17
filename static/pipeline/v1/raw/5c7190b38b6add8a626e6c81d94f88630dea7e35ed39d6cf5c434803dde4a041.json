@@ -1,0 +1,53 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:34:26",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Duarte Jr. (AVANTE/MA).",
+        "id": "2647400-37",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-37",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:33:04",
+        "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.538, de 2026, adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.",
+        "id": "2647400-34",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-34",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-10-13",
+        "dataHoraRegistro": "2026-10-13T17:41:30",
+        "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2647475-6",
+        "proposicaoObjeto": "REQ 4289/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647475-6",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83047",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647475"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:54:48.711Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400/votacoes"
+}

@@ -1,0 +1,86 @@
+{
+  "body": {
+    "dados": [
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T12:41",
+        "ementa": "Altera a Lei nº 14.476, de 14 de dezembro de 2022, para aperfeiçoar a gestão dos recursos e das operações do Novo Fungetur, e a Lei nº 11.771, de 17 de setembro de 2008, para fortalecer o desenvolvimento de segmentos da cadeia produtiva do turismo.",
+        "id": 2667211,
+        "numero": 6387,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667211"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T11:48",
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para ampliar a proteção penal de crianças e adolescentes.",
+        "id": 2667185,
+        "numero": 6386,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667185"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T11:23",
+        "ementa": "Reduz a zero a alíquota do Imposto Seletivo (IS) aplicável aos automóveis adquiridos por representantes comerciais autônomos para o exercício de sua atividade profissional.",
+        "id": 2667180,
+        "numero": 6385,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T11:07",
+        "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+        "id": 2667175,
+        "numero": 6384,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667175"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T11:07",
+        "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+        "id": 2667174,
+        "numero": 6383,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667174"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T09:59",
+        "ementa": "Institui o Programa Nacional de Incentivo ao Trabalho da Pessoa Idosa – EmpregabilIDADE e o Selo Nacional Empresa Amiga da Pessoa Idosa, e altera a Lei nº 10.741, de 1º de outubro de 2003\n(Estatuto da Pessoa Idosa), e a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos).",
+        "id": 2667133,
+        "numero": 6382,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667133"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=2&itens=6",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=1&itens=6",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=969&itens=6",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:51:39.176Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id"
+}

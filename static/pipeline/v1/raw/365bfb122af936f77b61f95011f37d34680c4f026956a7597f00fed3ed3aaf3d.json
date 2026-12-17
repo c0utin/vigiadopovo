@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2024,
+      "codTipo": 139,
+      "dataApresentacao": "2024-09-09T17:53",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
+      "ementaDetalhada": "",
+      "id": 2457270,
+      "justificativa": null,
+      "keywords": "Regulamentação profissional, brigadista florestal, profissão, combate, incêndio florestal.",
+      "numero": 3485,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 1293,
+        "codTipoTramitacao": "104",
+        "dataHora": "2026-12-16T12:00",
+        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+        "descricaoTramitacao": "Desapensação",
+        "despacho": "Desapensação do Projeto de Lei nº 3.621, de 2024, apensado, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 3.485, de 2024, adotado pelo relator da Comissão de Trabalho. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 58,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204495",
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218749"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2474145",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:56:05.682Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270"
+}

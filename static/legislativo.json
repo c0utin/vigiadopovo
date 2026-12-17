@@ -1,8 +1,162 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-16T19:30:02.416Z",
+  "collectedAt": "2026-12-17T15:51:37.178Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2666734,
+      "label": "PL 6344/2026",
+      "ementa": "Altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética, para estabelecer diretrizes de prevenção, diagnóstico precoce e acompanhamento do diabetes gestacional no Sistema Único de Saúde.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666734",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2666723,
+      "label": "PL 6340/2026",
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para qualificar o incêndio florestal doloso, incluí-lo no rol de crimes hediondos e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666723",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2666639,
+      "label": "PL 6339/2026",
+      "ementa": "Altera a Lei n. 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666639",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2666639-19",
+        "2666639-17",
+        "2666641-6"
+      ]
+    },
+    {
+      "id": 2666637,
+      "label": "PL 6338/2026",
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), e a Lei nº 11.473, de 10 de maio de 2007, para dispor sobre crimes de trânsito, disciplinar o perdimento do veículo automotor utilizado na prática de crime, e atualizar a indenização devida a servidores vitimados em ações de segurança pública (Lei “PRF Anderson Kremer”).",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666637",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
+          "relevance": 3
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:61",
+          "name": "Viação, Transporte e Mobilidade",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
+          "relevance": 2
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2666619,
+      "label": "PL 6329/2026",
+      "ementa": "Altera as Leis nºs 12.608, de 10 de abril de 2012, e 12.340, de 1º de dezembro de 2010, para fortalecer a capacidade institucional dos entes federativos e a cooperação federativa em proteção e defesa civil, disciplinar o regime de coordenação em desastres de grande intensidade e a Força Nacional de Proteção e Defesa Civil, ampliar a proteção da população atingida por desastres, incorporar a adaptação à mudança do clima à Política Nacional de Proteção e Defesa Civil e aperfeiçoar os mecanismos de financiamento das ações de proteção e defesa civil.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666619",
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/temas",
+          "relevance": 2
+        }
+      ],
+      "votingIds": []
+    },
+    {
+      "id": 2666578,
+      "label": "PL 6327/2026",
+      "ementa": "Acrescenta o Capítulo XI ao Título II do Livro I da Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência), para dispor sobre o direito da pessoa com deficiência ao cuidado, sobre os direitos das trabalhadoras e dos trabalhadores do cuidado e sobre os instrumentos de promoção do cuidado da pessoa com deficiência.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666578",
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666578/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666578/temas",
+          "relevance": 1
+        }
+      ],
+      "votingIds": []
+    },
     {
       "id": 2665915,
       "label": "PL 6324/2026",
@@ -966,6 +1120,8 @@
         }
       ],
       "votingIds": [
+        "2662557-19",
+        "2662557-16",
         "2662728-10"
       ]
     },
@@ -4392,6 +4548,29 @@
       ]
     },
     {
+      "id": 2623375,
+      "label": "PL 2297/2026",
+      "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), e o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre o ressarcimento, pelo monitorado, dos custos da monitoração eletrônica, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623375",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623375/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623375/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2623375-25"
+      ]
+    },
+    {
       "id": 2620905,
       "label": "PDL 274/2026",
       "ementa": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre os Estados Partes do MERCOSUL e Estados Associados, assinado na cidade de Assunção, República do Paraguai, em 20 de julho de 2022",
@@ -4551,6 +4730,29 @@
       ]
     },
     {
+      "id": 2613341,
+      "label": "PL 1589/2026",
+      "ementa": "Acrescenta art. 25-A à Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer prazo máximo para realização de perícia e disciplinar a restituição de arma de fogo regularmente registrada apreendida em investigação na qual haja alegação formal de legítima defesa.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613341",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2613341-28"
+      ]
+    },
+    {
       "id": 2612566,
       "label": "PL 1453/2026",
       "ementa": "Altera a legislação relativa ao sistema financeiro nacional para dispor sobre a obrigatoriedade de oferta de mecanismo de autenticação em dois fatores com validação por pessoa de confiança para clientes idosos.",
@@ -4620,6 +4822,35 @@
       ]
     },
     {
+      "id": 2604351,
+      "label": "PL 733/2026",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar as penas do crime de estupro de vulnerável e instituir causas de aumento específicas; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para reforçar o tratamento penal do estupro de vulnerável; e altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para prever tratamento hormonal inibidor da libido (castração química), mediante controle judicial e avaliação médica, e monitoramento eletrônico obrigatório como condição na execução penal e no período de egresso, em crimes sexuais contra crianças e adolescentes.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604351",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604351/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604351/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604351/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2604351-21"
+      ]
+    },
+    {
       "id": 2602370,
       "label": "PL 464/2026",
       "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei  nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa) para dispor sobre a responsabilização por interdição abusiva",
@@ -4683,6 +4914,29 @@
       ]
     },
     {
+      "id": 2589639,
+      "label": "PL 6049/2025",
+      "ementa": "Dispõe sobre a concessão de porte de arma de fogo, aos profissionais da área de segurança digital e segurança da informação, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589639",
+      "labels": [
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589639/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589639/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2589639-25"
+      ]
+    },
+    {
       "id": 2589379,
       "label": "PDL 1029/2025",
       "ementa": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e o Governo da República Francesa, assinado em Brasília, em 28 de março de 2024.",
@@ -4711,6 +4965,53 @@
         "2589379-29",
         "2589379-27",
         "2589379-18"
+      ]
+    },
+    {
+      "id": 2587814,
+      "label": "PL 5975/2025",
+      "ementa": "Dispõe sobre a concessão de porte de arma de fogo aos zootecnistas e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587814",
+      "labels": [
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:64",
+          "name": "Agricultura, Pecuária, Pesca e Extrativismo",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2587814-24"
+      ]
+    },
+    {
+      "id": 2585360,
+      "label": "PL 5877/2025",
+      "ementa": "Altera os arts. 1º, 5º e 7º da Lei nº 11.473, de 10 de maio de 2007, para incluir as Guardas ou Policias Municipais entre as instituições com possibilidade de compor a Força Nacional de Segurança Pública.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2585360",
+      "labels": [
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2585360-46",
+        "2585360-27"
       ]
     },
     {
@@ -4746,6 +5047,35 @@
         "2584437-18",
         "2584437-17",
         "2595870-8"
+      ]
+    },
+    {
+      "id": 2583713,
+      "label": "PL 5783/2025",
+      "ementa": "Dispõe sobre a concessão de porte de arma de fogo aos profissionais da área médica em exercício e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583713",
+      "labels": [
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:57",
+          "name": "Defesa e Segurança",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "2583713-27"
       ]
     },
     {
@@ -5087,6 +5417,11 @@
         }
       ],
       "votingIds": [
+        "2457270-56",
+        "2457270-52",
+        "2457270-50",
+        "2457270-48",
+        "2457270-45",
         "2457270-31",
         "2661968-8"
       ]
@@ -5751,6 +6086,30 @@
       ]
     },
     {
+      "id": 1598853,
+      "label": "PL 2560/2015",
+      "ementa": "Dispõe sobre agendamento de horário para o apenado ser atendido na rede pública ou privada de saúde.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1598853",
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853/temas",
+          "relevance": 0
+        }
+      ],
+      "votingIds": [
+        "1598853-53",
+        "1598853-36"
+      ]
+    },
+    {
       "id": 1194323,
       "label": "PL 5989/2026",
       "ementa": "Dispõe sobre a criação de Varas do Trabalho na jurisdição do Tribunal Regional do Trabalho da 4ª Região e dá outras providências.",
@@ -5853,311 +6212,103 @@
       ]
     },
     {
-      "id": 2666734,
-      "label": "PL 6344/2026",
-      "ementa": "Altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética, para estabelecer diretrizes de prevenção, diagnóstico precoce e acompanhamento do diabetes gestacional no Sistema Único de Saúde.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666734",
+      "id": 2667211,
+      "label": "PL 6387/2026",
+      "ementa": "Altera a Lei nº 14.476, de 14 de dezembro de 2022, para aperfeiçoar a gestão dos recursos e das operações do Novo Fungetur, e a Lei nº 11.771, de 17 de setembro de 2008, para fortalecer o desenvolvimento de segmentos da cadeia produtiva do turismo.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667211",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2666723,
-      "label": "PL 6340/2026",
-      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para qualificar o incêndio florestal doloso, incluí-lo no rol de crimes hediondos e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666723",
+      "id": 2667185,
+      "label": "PL 6386/2026",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para ampliar a proteção penal de crianças e adolescentes.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667185",
       "labels": [],
       "votingIds": []
     },
     {
-      "id": 2666639,
-      "label": "PL 6339/2026",
-      "ementa": "Altera a Lei n. 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666639",
-      "labels": [
-        {
-          "id": "camara:tema:34",
-          "name": "Administração Pública",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/temas",
-          "relevance": 1
-        },
-        {
-          "id": "camara:tema:70",
-          "name": "Finanças Públicas e Orçamento",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2666639-19",
-        "2666639-17",
-        "2666641-6"
-      ]
-    },
-    {
-      "id": 2666637,
-      "label": "PL 6338/2026",
-      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), e a Lei nº 11.473, de 10 de maio de 2007, para dispor sobre crimes de trânsito, disciplinar o perdimento do veículo automotor utilizado na prática de crime, e atualizar a indenização devida a servidores vitimados em ações de segurança pública (Lei “PRF Anderson Kremer”).",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666637",
-      "labels": [
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
-          "relevance": 1
-        },
-        {
-          "id": "camara:tema:61",
-          "name": "Viação, Transporte e Mobilidade",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
-          "relevance": 0
-        }
-      ],
+      "id": 2667180,
+      "label": "PL 6385/2026",
+      "ementa": "Reduz a zero a alíquota do Imposto Seletivo (IS) aplicável aos automóveis adquiridos por representantes comerciais autônomos para o exercício de sua atividade profissional.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667180",
+      "labels": [],
       "votingIds": []
     },
     {
-      "id": 2666619,
-      "label": "PL 6329/2026",
-      "ementa": "Altera as Leis nºs 12.608, de 10 de abril de 2012, e 12.340, de 1º de dezembro de 2010, para fortalecer a capacidade institucional dos entes federativos e a cooperação federativa em proteção e defesa civil, disciplinar o regime de coordenação em desastres de grande intensidade e a Força Nacional de Proteção e Defesa Civil, ampliar a proteção da população atingida por desastres, incorporar a adaptação à mudança do clima à Política Nacional de Proteção e Defesa Civil e aperfeiçoar os mecanismos de financiamento das ações de proteção e defesa civil.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666619",
-      "labels": [
-        {
-          "id": "camara:tema:34",
-          "name": "Administração Pública",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/temas",
-          "relevance": 2
-        },
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:70",
-          "name": "Finanças Públicas e Orçamento",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/temas",
-          "relevance": 1
-        }
-      ],
+      "id": 2667175,
+      "label": "PL 6384/2026",
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175",
+      "labels": [],
       "votingIds": []
     },
     {
-      "id": 2666578,
-      "label": "PL 6327/2026",
-      "ementa": "Acrescenta o Capítulo XI ao Título II do Livro I da Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência), para dispor sobre o direito da pessoa com deficiência ao cuidado, sobre os direitos das trabalhadoras e dos trabalhadores do cuidado e sobre os instrumentos de promoção do cuidado da pessoa com deficiência.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666578",
+      "id": 2667174,
+      "label": "PL 6383/2026",
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174",
+      "labels": [],
+      "votingIds": []
+    },
+    {
+      "id": 2667133,
+      "label": "PL 6382/2026",
+      "ementa": "Institui o Programa Nacional de Incentivo ao Trabalho da Pessoa Idosa – EmpregabilIDADE e o Selo Nacional Empresa Amiga da Pessoa Idosa, e altera a Lei nº 10.741, de 1º de outubro de 2003\n(Estatuto da Pessoa Idosa), e a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos).",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667133",
       "labels": [
         {
           "id": "camara:tema:44",
           "name": "Direitos Humanos e Minorias",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666578/temas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667133/temas",
           "relevance": 0
         },
         {
           "id": "camara:tema:58",
           "name": "Trabalho e Emprego",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666578/temas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667133/temas",
           "relevance": 1
         }
       ],
       "votingIds": []
     },
     {
-      "id": 2623375,
-      "label": "PL 2297/2026",
-      "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), e o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre o ressarcimento, pelo monitorado, dos custos da monitoração eletrônica, e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623375",
+      "id": 2631311,
+      "label": "PL 3024/2026",
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631311",
       "labels": [
         {
-          "id": "camara:tema:43",
-          "name": "Direito Penal e Processual Penal",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623375/temas",
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311/temas",
           "relevance": 0
         },
         {
-          "id": "camara:tema:70",
-          "name": "Finanças Públicas e Orçamento",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623375/temas",
+          "id": "camara:tema:41",
+          "name": "Cidades e Desenvolvimento Urbano",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:42",
+          "name": "Direito Civil e Processual Civil",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311/temas",
           "relevance": 0
         }
       ],
       "votingIds": [
-        "2623375-25"
-      ]
-    },
-    {
-      "id": 2589639,
-      "label": "PL 6049/2025",
-      "ementa": "Dispõe sobre a concessão de porte de arma de fogo, aos profissionais da área de segurança digital e segurança da informação, e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589639",
-      "labels": [
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589639/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:58",
-          "name": "Trabalho e Emprego",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589639/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2589639-25"
-      ]
-    },
-    {
-      "id": 2587814,
-      "label": "PL 5975/2025",
-      "ementa": "Dispõe sobre a concessão de porte de arma de fogo aos zootecnistas e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587814",
-      "labels": [
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:58",
-          "name": "Trabalho e Emprego",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:64",
-          "name": "Agricultura, Pecuária, Pesca e Extrativismo",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2587814-24"
-      ]
-    },
-    {
-      "id": 1598853,
-      "label": "PL 2560/2015",
-      "ementa": "Dispõe sobre agendamento de horário para o apenado ser atendido na rede pública ou privada de saúde.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1598853",
-      "labels": [
-        {
-          "id": "camara:tema:43",
-          "name": "Direito Penal e Processual Penal",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:56",
-          "name": "Saúde",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "1598853-53",
-        "1598853-36"
-      ]
-    },
-    {
-      "id": 2585360,
-      "label": "PL 5877/2025",
-      "ementa": "Altera os arts. 1º, 5º e 7º da Lei nº 11.473, de 10 de maio de 2007, para incluir as Guardas ou Policias Municipais entre as instituições com possibilidade de compor a Força Nacional de Segurança Pública.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2585360",
-      "labels": [
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2585360-46",
-        "2585360-27"
-      ]
-    },
-    {
-      "id": 2613341,
-      "label": "PL 1589/2026",
-      "ementa": "Acrescenta art. 25-A à Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer prazo máximo para realização de perícia e disciplinar a restituição de arma de fogo regularmente registrada apreendida em investigação na qual haja alegação formal de legítima defesa.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613341",
-      "labels": [
-        {
-          "id": "camara:tema:43",
-          "name": "Direito Penal e Processual Penal",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613341/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2613341-28"
-      ]
-    },
-    {
-      "id": 2583713,
-      "label": "PL 5783/2025",
-      "ementa": "Dispõe sobre a concessão de porte de arma de fogo aos profissionais da área médica em exercício e dá outras providências.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583713",
-      "labels": [
-        {
-          "id": "camara:tema:56",
-          "name": "Saúde",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:58",
-          "name": "Trabalho e Emprego",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2583713-27"
-      ]
-    },
-    {
-      "id": 2604351,
-      "label": "PL 733/2026",
-      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar as penas do crime de estupro de vulnerável e instituir causas de aumento específicas; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para reforçar o tratamento penal do estupro de vulnerável; e altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para prever tratamento hormonal inibidor da libido (castração química), mediante controle judicial e avaliação médica, e monitoramento eletrônico obrigatório como condição na execução penal e no período de egresso, em crimes sexuais contra crianças e adolescentes.",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604351",
-      "labels": [
-        {
-          "id": "camara:tema:43",
-          "name": "Direito Penal e Processual Penal",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604351/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:44",
-          "name": "Direitos Humanos e Minorias",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604351/temas",
-          "relevance": 0
-        },
-        {
-          "id": "camara:tema:57",
-          "name": "Defesa e Segurança",
-          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604351/temas",
-          "relevance": 0
-        }
-      ],
-      "votingIds": [
-        "2604351-21"
+        "2631311-58",
+        "2631311-55",
+        "2631311-53",
+        "2631311-50",
+        "2631311-48",
+        "2631311-42",
+        "2631311-40",
+        "2631311-36",
+        "2631311-18",
+        "2631311-17",
+        "2652980-7"
       ]
     }
   ],
@@ -75050,6 +75201,76 @@
       "ballots": []
     },
     {
+      "id": "2457270-45",
+      "date": "2026-12-16",
+      "description": "Aprovado o Substitutivo ao Projeto de Lei nº 3.485, de 2024, adotado pelo relator da Comissão de Trabalho, ressalvados os destaques.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-45",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-45/votos",
+      "approval": 1,
+      "propositionIds": [
+        2457270
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2457270-48",
+      "date": "2026-12-16",
+      "description": "Rejeitada a Emenda de Plenário ao Substitutivo.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-48",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-48/votos",
+      "approval": 0,
+      "propositionIds": [
+        2457270
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2457270-50",
+      "date": "2026-12-16",
+      "description": "Mantido o texto.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-50",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-50/votos",
+      "approval": null,
+      "propositionIds": [
+        2457270
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2457270-52",
+      "date": "2026-12-16",
+      "description": "Mantido o texto.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-52",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-52/votos",
+      "approval": null,
+      "propositionIds": [
+        2457270
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2457270-56",
+      "date": "2026-12-16",
+      "description": "Aprovada a Redação Final assinada pelo relator, Dep. Airton Faleiro (PT-PA).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-56",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-56/votos",
+      "approval": 1,
+      "propositionIds": [
+        2457270
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2458624-17",
       "date": "2026-12-08",
       "description": "Aprovado o requerimento nº 4618/2026, Da Sra. Célia Xakriabá, que solicita urgência (art. 155) para o PL 3485/2024.",
@@ -85286,6 +85507,146 @@
       "ballots": []
     },
     {
+      "id": "2631311-17",
+      "date": "2026-12-02",
+      "description": "Realizar o encaminhamento do PL-3024/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "organ": "CCP",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-17",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-17/votos",
+      "approval": 1,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-18",
+      "date": "2026-12-02",
+      "description": "Realizar o encaminhamento do PL-3024/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "organ": "CCP",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-18",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-18/votos",
+      "approval": 1,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-36",
+      "date": "2026-12-16",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-36",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-36/votos",
+      "approval": 0,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-40",
+      "date": "2026-12-16",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-40",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-40/votos",
+      "approval": 0,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-42",
+      "date": "2026-12-16",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-42",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-42/votos",
+      "approval": 0,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-48",
+      "date": "2026-12-16",
+      "description": "Rejeitado o Requerimento.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-48",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-48/votos",
+      "approval": 0,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-50",
+      "date": "2026-12-16",
+      "description": "Aprovado o Substitutivo ao Projeto de Lei nº 3.024, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania, ressalvados os destaques.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-50",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-50/votos",
+      "approval": 1,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-53",
+      "date": "2026-12-16",
+      "description": "Rejeitadas as Emendas de Plenário ao Substitutivo.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-53",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-53/votos",
+      "approval": 0,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-55",
+      "date": "2026-12-16",
+      "description": "Mantido o texto.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-55",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-55/votos",
+      "approval": null,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2631311-58",
+      "date": "2026-12-16",
+      "description": "Rejeitada a Emenda nº 1.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-58",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-58/votos",
+      "approval": 0,
+      "propositionIds": [
+        2631311
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
       "id": "2632454-7",
       "date": "2026-11-03",
       "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
@@ -85883,6 +86244,20 @@
       "approval": 1,
       "propositionIds": [
         2652524
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2652980-7",
+      "date": "2026-12-02",
+      "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652980-7",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652980-7/votos",
+      "approval": 1,
+      "propositionIds": [
+        2631311
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []
@@ -128328,6 +128703,34 @@
       "approval": 1,
       "propositionIds": [
         2646595
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2662557-16",
+      "date": "2026-12-16",
+      "description": "Aprovado o Substitutivo ao Projeto de Lei nº 6.147, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16/votos",
+      "approval": 1,
+      "propositionIds": [
+        2662557
+      ],
+      "ballotCoverage": "no-individual-records",
+      "ballots": []
+    },
+    {
+      "id": "2662557-19",
+      "date": "2026-12-16",
+      "description": "Aprovada a Redação Final assinada pelo relator, Dep. Wilson Santiago (REPUBLICANOS/PB).",
+      "organ": "PLEN",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-19",
+      "ballotsUrl": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-19/votos",
+      "approval": 1,
+      "propositionIds": [
+        2662557
       ],
       "ballotCoverage": "no-individual-records",
       "ballots": []

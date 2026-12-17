@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-11-27T11:02",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos Internacionais e dá outras providências.",
+      "ementaDetalhada": null,
+      "id": 2660404,
+      "justificativa": null,
+      "keywords": "alteração; Lei Caó (1989); Lei de Migração (2017); Lei Geral do Processo Administrativo (1999); Lei federal; política pública; combate; Discriminação; preconceito; Estigma social; Racismo; Perseguição política; Xenofobia; Supremacismo; Genocídio; Migrante; Refugiado; Apátrida; Estrangeiro; Repatriação; Deportação; Expulsão de estrangeiro; Devido processo legal; Refúgio; Soberania nacional; Direitos humanos; Liberdade de expressão; classificação; Organização terrorista; Terrorismo",
+      "numero": 5995,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação do Plenário",
+        "codSituacao": null,
+        "codTipoTramitacao": "110",
+        "dataHora": "2026-12-16T11:26",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Distribuição",
+        "despacho": "Às Comissões deSegurança Pública e Combate ao Crime Organizado;Relações Exteriores e de Defesa Nacional;Direitos Humanos, Minorias e Igualdade Racial eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 7,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206416",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:53:04.694Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404"
+}

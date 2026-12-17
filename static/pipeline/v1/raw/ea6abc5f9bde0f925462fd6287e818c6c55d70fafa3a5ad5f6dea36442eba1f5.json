@@ -1,0 +1,66 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-14",
+        "dataHoraRegistro": "2026-12-14T19:44:39",
+        "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+        "id": "2476576-50",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476576-50",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-11-24",
+        "dataHoraRegistro": "2026-11-24T15:18:44",
+        "descricao": "Aprovada a Redação Final.",
+        "id": "2476576-40",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCJC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476576-40",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83357",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-11-10",
+        "dataHoraRegistro": "2026-11-10T19:38:42",
+        "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.724, de 2024, da Comissão de Constituição e Justiça e de Cidadania.",
+        "id": "2476576-30",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476576-30",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83243",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2025-07-02",
+        "dataHoraRegistro": "2025-07-02T12:48:43",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2476576-21",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCJC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476576-21",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/76975",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476576/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:55:47.047Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476576/votacoes"
+}

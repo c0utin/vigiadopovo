@@ -1,0 +1,24 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 56,
+        "relevancia": 0,
+        "tema": "Saúde"
+      },
+      {
+        "codTema": 39,
+        "relevancia": 1,
+        "tema": "Esporte e Lazer"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:52:46.705Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182/temas"
+}

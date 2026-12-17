@@ -1,7 +1,582 @@
 {
-  "collectedAt": "2026-12-16T19:30:02.416Z",
+  "collectedAt": "2026-12-17T15:51:37.178Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2667211,
+      "label": "PL 6387/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 14.476, de 14 de dezembro de 2022, para aperfeiçoar a gestão dos recursos e das operações do Novo Fungetur, e a Lei nº 11.771, de 17 de setembro de 2008, para fortalecer o desenvolvimento de segmentos da cadeia produtiva do turismo.",
+      "presentedAt": "2026-12-17T12:41",
+      "status": {
+        "dataHora": "2026-12-17T12:41",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6387/2026 (Projeto de Lei), pelo Comissão de Turismo, que \"Altera a Lei nº 14.476, de 14 de dezembro de 2022, para aperfeiçoar a gestão dos recursos e das operações do Novo Fungetur, e a Lei nº 11.771, de 17 de setembro de 2008, para fortalecer o desenvolvimento de segmentos da cadeia produtiva do turismo\"."
+      },
+      "authors": [
+        {
+          "name": "Comissão de Turismo",
+          "type": "COMISSÃO PERMANENTE"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667211",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667211",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219031",
+      "votes": [],
+      "sourceHash": "27b5c7a5174690c67849833b12979624d63c689133332d3b689f6e199e009469",
+      "summary": null
+    },
+    {
+      "id": 2667185,
+      "label": "PL 6386/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para ampliar a proteção penal de crianças e adolescentes.",
+      "presentedAt": "2026-12-17T11:48",
+      "status": {
+        "dataHora": "2026-12-17T11:48",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6386/2026 (Projeto de Lei), pela Deputada Delegada Adriana Accorsi (PT/GO -Fdr PT-PCdoB-PV), que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para ampliar a proteção penal de crianças e adolescentes. \"."
+      },
+      "authors": [
+        {
+          "name": "Delegada Adriana Accorsi",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667185",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667185",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218978",
+      "votes": [],
+      "sourceHash": "fbb492349aa47195e3b7c54a36fb7e6aa6d981ec6073e62d5226f1ee99f7f8e1",
+      "summary": null
+    },
+    {
+      "id": 2667180,
+      "label": "PL 6385/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Reduz a zero a alíquota do Imposto Seletivo (IS) aplicável aos automóveis adquiridos por representantes comerciais autônomos para o exercício de sua atividade profissional.",
+      "presentedAt": "2026-12-17T11:23",
+      "status": {
+        "dataHora": "2026-12-17T11:23",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6385/2026 (Projeto de Lei), pelo Deputado Cabo Gilberto Silva (PL/PB), que \"Reduz a zero a alíquota do Imposto Seletivo (IS) aplicável aos automóveis adquiridos por representantes comerciais autônomos para o exercício de sua atividade profissional\"."
+      },
+      "authors": [
+        {
+          "name": "Cabo Gilberto Silva",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667180",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218959",
+      "votes": [],
+      "sourceHash": "8bf9b49a2a3defed6c45eb4312e1eb372c58dc4fc81c51f94a0bc0e62ef26d9a",
+      "summary": null
+    },
+    {
+      "id": 2667175,
+      "label": "PL 6384/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "presentedAt": "2026-12-17T11:07",
+      "status": {
+        "dataHora": "2026-12-17T11:07",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6384/2026 (Projeto de Lei), pelos Deputado Pedro Uczai (PT/SC -Fdr PT-PCdoB-PV) e outros, que \"Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional\"."
+      },
+      "authors": [
+        {
+          "name": "Airton Faleiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Alfredinho",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ana Pimentel",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Arlindo Chinaglia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Benedita da Silva",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Bohn Gass",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Camila Jara",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Carlos Veras",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Carlos Zarattini",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dandara",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Delegada Adriana Accorsi",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Denise Pessôa",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dilvanda Faro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dorinaldo Malafaia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dr. Francisco",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Erika Kokay",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Fernando Mineiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Gilmar Machado",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Gleisi Hoffmann",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Helder Salomão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ivoneide Caetano",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jack Rocha",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "João Daniel",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jorge Solla",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Joseildo Ramos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Juliana Cardoso",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Kiko Celeguim",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Leonardo Monteiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Lindbergh Farias",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Marcon",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Maria do Rosário",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Merlong Solano",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Miguel Ângelo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Nilto Tatto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Padre João",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Paulão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Paulo Lemos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Pedro Uczai",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Reginaldo Lopes",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Reimont",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rogério Correia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rui Falcão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Tadeu Veneri",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Valmir Assunção",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Vander Loubet",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Waldenor Pereira",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Welter",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Zé Neto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Zeca Dirceu",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667175",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218950",
+      "votes": [],
+      "sourceHash": "328ebe724fda39c8403441e384277e0cd3a44b424656e99b28ff85a0261c6ed4",
+      "summary": null
+    },
+    {
+      "id": 2667174,
+      "label": "PL 6383/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "presentedAt": "2026-12-17T11:07",
+      "status": {
+        "dataHora": "2026-12-17T11:07",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6383/2026 (Projeto de Lei), pelos Deputado Pedro Uczai (PT/SC -Fdr PT-PCdoB-PV) e outros, que \"Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal\"."
+      },
+      "authors": [
+        {
+          "name": "Afonso Florence",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Airton Faleiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Alfredinho",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ana Pimentel",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Arlindo Chinaglia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Benedita da Silva",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Bohn Gass",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Camila Jara",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Carlos Veras",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Carlos Zarattini",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dandara",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Delegada Adriana Accorsi",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Denise Pessôa",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dilvanda Faro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dorinaldo Malafaia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Dr. Francisco",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Erika Kokay",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Fernando Mineiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Gilmar Machado",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Gleisi Hoffmann",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Helder Salomão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Ivoneide Caetano",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jack Rocha",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "João Daniel",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Jorge Solla",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "José Airton Félix Cirilo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Joseildo Ramos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Juliana Cardoso",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Kiko Celeguim",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Leonardo Monteiro",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Lindbergh Farias",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Luiz Couto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Marcon",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Maria do Rosário",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Miguel Ângelo",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Nilto Tatto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Padre João",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Paulão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Paulo Guedes",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Paulo Lemos",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Pedro Uczai",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Reginaldo Lopes",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Reimont",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rogério Correia",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rubens Pereira Júnior",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Rui Falcão",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Tadeu Veneri",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Valmir Assunção",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Vander Loubet",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Waldenor Pereira",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Welter",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Zé Neto",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Zeca Dirceu",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667174",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218949",
+      "votes": [],
+      "sourceHash": "18eddfba0744ef1e3391f2fbfd66d8e4127d0dc102c9dc16d8cbb2ce7edae311",
+      "summary": null
+    },
+    {
+      "id": 2667133,
+      "label": "PL 6382/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Programa Nacional de Incentivo ao Trabalho da Pessoa Idosa – EmpregabilIDADE e o Selo Nacional Empresa Amiga da Pessoa Idosa, e altera a Lei nº 10.741, de 1º de outubro de 2003\n(Estatuto da Pessoa Idosa), e a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos).",
+      "presentedAt": "2026-12-17T09:59",
+      "status": {
+        "dataHora": "2026-12-17T09:59",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6382/2026 (Projeto de Lei), pelo Deputado Marcelo Crivella (REPUBLIC/RJ), que \"Institui o Programa Nacional de Incentivo ao Trabalho da Pessoa Idosa – EmpregabilIDADE e o Selo Nacional Empresa Amiga da Pessoa Idosa, e altera a Lei nº 10.741, de 1º de outubro de 2003(Estatuto da Pessoa Idosa), e a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos)\"."
+      },
+      "authors": [
+        {
+          "name": "Marcelo Crivella",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667133/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667133/temas",
+          "relevance": 1
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667133",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667133",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218872",
+      "votes": [],
+      "sourceHash": "93f3672b37152a42b67b07798e8e073f51a1c320b37411a13968c2cad2caca3a",
+      "summary": null
+    },
     {
       "id": 2666734,
       "label": "PL 6344/2026",
@@ -21,7 +596,20 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:56",
+          "name": "Saúde",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734/temas",
+          "relevance": 0
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666734",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218251",
@@ -48,7 +636,26 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723/temas",
+          "relevance": 2
+        },
+        {
+          "id": "camara:tema:48",
+          "name": "Meio Ambiente e Desenvolvimento Sustentável",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723/temas",
+          "relevance": 1
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666723",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218235",
@@ -139,6 +746,12 @@
       ],
       "labels": [
         {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
+          "relevance": 3
+        },
+        {
           "id": "camara:tema:57",
           "name": "Defesa e Segurança",
           "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
@@ -149,6 +762,12 @@
           "name": "Viação, Transporte e Mobilidade",
           "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
           "relevance": 0
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666637/temas",
+          "relevance": 2
         }
       ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666637",
@@ -182,7 +801,7 @@
           "id": "camara:tema:34",
           "name": "Administração Pública",
           "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/temas",
-          "relevance": 2
+          "relevance": 1
         },
         {
           "id": "camara:tema:57",
@@ -194,7 +813,7 @@
           "id": "camara:tema:70",
           "name": "Finanças Públicas e Orçamento",
           "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666619/temas",
-          "relevance": 1
+          "relevance": 2
         }
       ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666619",
@@ -730,7 +1349,7 @@
       "presentedAt": "2026-12-11T17:09",
       "status": {
         "dataHora": "2026-12-11T17:09",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6255/2026 (Projeto de Lei), pelo Deputado Marcelo Queiroz (PSDB/RJ), que \"Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor\"."
@@ -890,7 +1509,7 @@
       "presentedAt": "2026-12-11T15:08",
       "status": {
         "dataHora": "2026-12-11T15:08",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6251/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a licença para acompanhamento e assistência de filho ou dependente em tratamento de saúde e assegurar a validade do atestado de acompanhamento para fins trabalhistas\"."
@@ -1188,7 +1807,7 @@
       "presentedAt": "2026-12-10T13:36",
       "status": {
         "dataHora": "2026-12-10T13:36",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6241/2026 (Projeto de Lei), pela Deputada Rogéria Santos (REPUBLIC/BA), que \"Institui o Dia Nacional da Mãe Atípica, a ser celebrado anualmente no dia 30 de novembro\"."
@@ -1398,7 +2017,7 @@
       "presentedAt": "2026-12-09T14:07",
       "status": {
         "dataHora": "2026-12-09T14:07",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6227/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera as Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, para dispor que o aposentado pelo Regime Geral de Previdência Social – RGPS que exerce ou volte a exercer atividade abrangida por este Regime fica dispensado das respectivas contribuições\"."
@@ -1438,7 +2057,7 @@
       "presentedAt": "2026-12-09T14:06",
       "status": {
         "dataHora": "2026-12-09T14:06",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6226/2026 (Projeto de Lei), pelo Deputado Coronel Meira (PL/PE), que \"Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança da sociedade e do Estado, e assegurar a transparência das informações relativas à aplicação de recursos públicos\"."
@@ -1512,7 +2131,7 @@
       "presentedAt": "2026-12-08T17:28",
       "status": {
         "dataHora": "2026-12-08T17:28",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6195/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Institui o Programa Nacional de Apoio ao Estudante com Deficiência nas instituições públicas de ensino, em todos os níveis e modalidades educacionais\"."
@@ -1678,7 +2297,7 @@
       "presentedAt": "2026-12-08T17:19",
       "status": {
         "dataHora": "2026-12-08T17:19",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6191/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Altera a Lei nº 10.880/2004 para assegurar transporte escolar acessível\"."
@@ -1727,7 +2346,7 @@
         "descricaoSituacao": "Transformado em Norma Jurídica",
         "descricaoTramitacao": "Transformação em Norma Jurídica",
         "siglaOrgao": "MESA",
-        "despacho": "Transformado na Lei Ordinária 15588/2026. DOU 16/12/2026 PÁG 03 COL 01."
+        "despacho": "Transformado na Lei Ordinária 15588/2026. DOU 16/12/2026 PÁG 03 COL 01.RETIFICAÇÃO: DOU 17/12/2026 PÁG 02 COL 02."
       },
       "authors": [
         {
@@ -2187,11 +2806,11 @@
       "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
       "presentedAt": "2026-12-07T15:46",
       "status": {
-        "dataHora": "2026-12-16T13:58",
-        "descricaoSituacao": "Aguardando Deliberação",
-        "descricaoTramitacao": "Recebimento - Relator(a)",
-        "siglaOrgao": "MESA",
-        "despacho": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Wilson Santiago (REPUBLIC/PB)."
+        "dataHora": "2026-12-16T12:00",
+        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+        "descricaoTramitacao": "Encaminhamento (Plenário)",
+        "siglaOrgao": "PLEN",
+        "despacho": "A matéria vai ao Senado Federal (PL 6.147-A/2026)."
       },
       "authors": [
         {
@@ -2217,6 +2836,20 @@
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211125",
       "votes": [
+        {
+          "id": "2662557-19",
+          "date": "2026-12-16",
+          "description": "Aprovada a Redação Final assinada pelo relator, Dep. Wilson Santiago (REPUBLICANOS/PB).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-19"
+        },
+        {
+          "id": "2662557-16",
+          "date": "2026-12-16",
+          "description": "Aprovado o Substitutivo ao Projeto de Lei nº 6.147, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16"
+        },
         {
           "id": "2662728-10",
           "date": "2026-12-11",
@@ -2963,11 +3596,11 @@
       "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
       "presentedAt": "2026-12-02T12:54",
       "status": {
-        "dataHora": "2026-12-15T20:41",
-        "descricaoSituacao": "Pronta para Pauta",
-        "descricaoTramitacao": "Recebimento - Relator(a)",
-        "siglaOrgao": "MESA",
-        "despacho": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Doutor Luizinho (PP/RJ)."
+        "dataHora": "2026-12-16T12:00",
+        "descricaoSituacao": "Aguardando Deliberação",
+        "descricaoTramitacao": "Encerramentos",
+        "siglaOrgao": "PLEN",
+        "despacho": "Matéria não apreciada em face do encerramento da Sessão."
       },
       "authors": [
         {
@@ -6179,11 +6812,11 @@
       "ementa": "Institui o Programa Ótica SUS, no âmbito do Sistema Único de Saúde, para ampliar o acesso da população a meios de correção visual mediante credenciamento de estabelecimentos ópticos e cofinanciamento público.",
       "presentedAt": "2026-11-17T11:08",
       "status": {
-        "dataHora": "2026-12-09T00:00",
+        "dataHora": "2026-12-17T00:00",
         "descricaoSituacao": "Aguardando Parecer",
-        "descricaoTramitacao": "Abertura de Prazo",
+        "descricaoTramitacao": "Encerramento de Prazo",
         "siglaOrgao": "CSAUDE",
-        "despacho": "Prazo para Emendas ao Projeto (5 sessões a partir de 10/12/2026)."
+        "despacho": "Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 09/12/2026 a 17/12/2026). Não foram apresentadas emendas."
       },
       "authors": [
         {
@@ -10317,6 +10950,130 @@
       "summary": null
     },
     {
+      "id": 2631311,
+      "label": "PL 3024/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "presentedAt": "2026-06-10T15:11",
+      "status": {
+        "dataHora": "2026-12-17T00:00",
+        "descricaoSituacao": "Aguardando Deliberação",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "siglaOrgao": "CCP",
+        "despacho": "Encaminhada à publicação. Parecer Proferido em Plenário  Publicado em avulso e no DCD de 17/12/2026, Letra A."
+      },
+      "authors": [
+        {
+          "name": "Leur Lomanto Júnior",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:34",
+          "name": "Administração Pública",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:41",
+          "name": "Cidades e Desenvolvimento Urbano",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:42",
+          "name": "Direito Civil e Processual Civil",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631311",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144391",
+      "votes": [
+        {
+          "id": "2631311-58",
+          "date": "2026-12-16",
+          "description": "Rejeitada a Emenda nº 1.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-58"
+        },
+        {
+          "id": "2631311-55",
+          "date": "2026-12-16",
+          "description": "Mantido o texto.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-55"
+        },
+        {
+          "id": "2631311-53",
+          "date": "2026-12-16",
+          "description": "Rejeitadas as Emendas de Plenário ao Substitutivo.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-53"
+        },
+        {
+          "id": "2631311-50",
+          "date": "2026-12-16",
+          "description": "Aprovado o Substitutivo ao Projeto de Lei nº 3.024, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania, ressalvados os destaques.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-50"
+        },
+        {
+          "id": "2631311-48",
+          "date": "2026-12-16",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-48"
+        },
+        {
+          "id": "2631311-42",
+          "date": "2026-12-16",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-42"
+        },
+        {
+          "id": "2631311-40",
+          "date": "2026-12-16",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-40"
+        },
+        {
+          "id": "2631311-36",
+          "date": "2026-12-16",
+          "description": "Rejeitado o Requerimento.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-36"
+        },
+        {
+          "id": "2631311-18",
+          "date": "2026-12-02",
+          "description": "Realizar o encaminhamento do PL-3024/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "organ": "CCP",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-18"
+        },
+        {
+          "id": "2631311-17",
+          "date": "2026-12-02",
+          "description": "Realizar o encaminhamento do PL-3024/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+          "organ": "CCP",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-17"
+        },
+        {
+          "id": "2652980-7",
+          "date": "2026-12-02",
+          "description": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652980-7"
+        }
+      ],
+      "sourceHash": "8c620581c99e812e601eee8bba40db9adee4b784e006b54f9f0aa46bf86fbdff",
+      "summary": null
+    },
+    {
       "id": 2631193,
       "label": "MSC 513/2026",
       "type": "Mensagem de Acordos, convênios, tratados e atos internacionais",
@@ -13688,11 +14445,11 @@
       "ementa": "Dispõe sobre criação, regulamentação e medidas de valorização, proteção e promoção da profissão de Brigadistas Florestais.",
       "presentedAt": "2024-09-18T14:37",
       "status": {
-        "dataHora": "2026-12-08T13:55",
-        "descricaoSituacao": "Tramitando em Conjunto",
-        "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
-        "siglaOrgao": "PLEN",
-        "despacho": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 3485/2024, por ter sido aprovado o REQ 4618/2026 que está apensado ao primeiro."
+        "dataHora": "2026-12-16T12:00",
+        "descricaoSituacao": "Arquivada",
+        "descricaoTramitacao": "Desapensação",
+        "siglaOrgao": "MESA",
+        "despacho": "Desapensação deste do PL nº 3.485, de 2024, principal, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 3.485, de 2024, adotado pelo relator da Comissão de Trabalho. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)"
       },
       "authors": [
         {
@@ -13749,11 +14506,11 @@
       "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
       "presentedAt": "2024-09-09T17:53",
       "status": {
-        "dataHora": "2026-12-16T15:50",
-        "descricaoSituacao": "Pronta para Pauta",
-        "descricaoTramitacao": "Recebimento - Relator(a)",
+        "dataHora": "2026-12-16T12:00",
+        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+        "descricaoTramitacao": "Desapensação",
         "siglaOrgao": "MESA",
-        "despacho": "Apresentação do PRLP n. 3 PLEN (Parecer Preliminar de Plenário), pelo Deputado Airton Faleiro (PT/PA -Fdr PT-PCdoB-PV)."
+        "despacho": "Desapensação do Projeto de Lei nº 3.621, de 2024, apensado, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 3.485, de 2024, adotado pelo relator da Comissão de Trabalho. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)"
       },
       "authors": [
         {
@@ -13789,6 +14546,41 @@
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2474145",
       "votes": [
+        {
+          "id": "2457270-56",
+          "date": "2026-12-16",
+          "description": "Aprovada a Redação Final assinada pelo relator, Dep. Airton Faleiro (PT-PA).",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-56"
+        },
+        {
+          "id": "2457270-52",
+          "date": "2026-12-16",
+          "description": "Mantido o texto.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-52"
+        },
+        {
+          "id": "2457270-50",
+          "date": "2026-12-16",
+          "description": "Mantido o texto.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-50"
+        },
+        {
+          "id": "2457270-48",
+          "date": "2026-12-16",
+          "description": "Rejeitada a Emenda de Plenário ao Substitutivo.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-48"
+        },
+        {
+          "id": "2457270-45",
+          "date": "2026-12-16",
+          "description": "Aprovado o Substitutivo ao Projeto de Lei nº 3.485, de 2024, adotado pelo relator da Comissão de Trabalho, ressalvados os destaques.",
+          "organ": "PLEN",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-45"
+        },
         {
           "id": "2457270-31",
           "date": "2026-12-08",
@@ -16093,11 +16885,11 @@
       "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
       "presentedAt": "2019-10-08T10:21",
       "status": {
-        "dataHora": "2026-12-15T00:00",
-        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
-        "descricaoTramitacao": "Recebimento - Redação Final",
+        "dataHora": "2026-12-16T00:00",
+        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+        "descricaoTramitacao": "Expedição de Documento",
         "siglaOrgao": "MESA",
-        "despacho": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Luiz Gastão (PSD/CE)."
+        "despacho": "Remessa ao Senado Federal por meio do Of. nº 329/2026/SGM-P."
       },
       "authors": [
         {

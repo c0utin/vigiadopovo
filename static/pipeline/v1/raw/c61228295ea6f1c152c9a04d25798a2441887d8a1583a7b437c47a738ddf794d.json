@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-16T15:50",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para qualificar o incêndio florestal doloso, incluí-lo no rol de crimes hediondos e dá outras providências.",
+      "ementaDetalhada": null,
+      "id": 2666723,
+      "justificativa": null,
+      "keywords": "alteração; Lei dos Crimes Ambientais (1998); Lei dos Crimes Hediondos (1990); Incêndio florestal; Incêndio qualificado; Crime doloso; Crime hediondo; Crime ambiental; Aumento da pena; Reclusão; Pena de multa; Unidade de conservação; Autor intelectual; Financiador; Terras indígenas; Terras quilombolas; Área de Preservação Permanente (APP); Reserva legal; Crime culposo; Embargo ambiental; Recuperação de área degradada; Compensação ambiental; Responsabilidade solidária; Crédito rural",
+      "numero": 6340,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-16T15:50",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6340/2026 (Projeto de Lei), pelo Deputado Helder Salomão (PT/ES -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para qualificar o incêndio florestal doloso, incluí-lo no rol de crimes hediondos e dá outras providências\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218235",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:51:43.197Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666723"
+}

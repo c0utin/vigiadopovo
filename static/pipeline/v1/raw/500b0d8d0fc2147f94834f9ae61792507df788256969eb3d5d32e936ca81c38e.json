@@ -1,0 +1,77 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-17T01:04:41",
+      "dataHoraUltimaAberturaVotacao": "2026-12-17T01:04:26",
+      "descUltimaAberturaVotacao": "Votação em turno único.",
+      "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 6.147, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+      "efeitosRegistrados": [],
+      "id": "2662557-16",
+      "idEvento": 85774,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-16T13:58",
+          "ementa": "Parecer Preliminar de Plenário ao Projeto de Lei nº 6.147, DE 2026 que \"Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.\"",
+          "id": 2666648,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666648"
+        },
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-16T12:00",
+          "ementa": "Leitura realizada em Plenário pelo Dep. Augusto Coutinho (REPUBLIC/PE) do parecer do Relator pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 6.147, de 2026; e, no mérito, pela sua aprovação, na forma do Substitutivo de Plenário adotado.",
+          "id": 2667080,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667080"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-12-08T11:17",
+          "ementa": "Requer regime de urgência para apreciação do Projeto de Lei nº 6.147 de 2026, que “altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.”",
+          "id": 2662728,
+          "numero": 4636,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662728"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 139,
+          "dataApresentacao": "2026-12-07T15:46",
+          "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+          "id": 2662557,
+          "numero": 6147,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-17T01:00:55",
+        "descricao": "Leitura realizada em Plenário pelo Dep. Augusto Coutinho (REPUBLIC/PE) do parecer do Relator pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 6.147, de 2026; e, no mérito, pela sua aprovação, na forma do Substitutivo de Plenário adotado.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667080"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:52:30.949Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16"
+}

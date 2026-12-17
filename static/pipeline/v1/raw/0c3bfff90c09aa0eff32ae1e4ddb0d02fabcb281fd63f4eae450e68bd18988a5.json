@@ -1,0 +1,82 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-08",
+      "dataHoraRegistro": "2026-12-08T19:54:29",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+      "efeitosRegistrados": [
+        {
+          "dataHoraResultado": "2026-12-08T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Aprovado o requerimento nº 4527/2026, Dos Srs. Paulo Pimenta e Adolfo Viana, que solicita urgência (art. 155) para o MSC 513/2026.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação da MSC n. 513/2026 (Mensagem de Acordos, convênios, tratados e atos internacionais), pelo Poder Executivo, que: \"Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024\".",
+          "tituloProposicao": "MSC 513/2026",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193",
+          "uriProposicaoCitada": null
+        },
+        {
+          "dataHoraResultado": "2026-12-08T13:55",
+          "dataHoraUltimaAberturaVotacao": null,
+          "dataHoraUltimaApresentacaoProposicao": null,
+          "descResultado": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4527/2026.",
+          "descUltimaAberturaVotacao": null,
+          "descUltimaApresentacaoProposicao": "Apresentação da MSC n. 513/2026 (Mensagem de Acordos, convênios, tratados e atos internacionais), pelo Poder Executivo, que: \"Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024\".",
+          "tituloProposicao": "MSC 513/2026",
+          "tituloProposicaoCitada": null,
+          "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193",
+          "uriProposicaoCitada": null
+        }
+      ],
+      "id": "2659341-7",
+      "idEvento": 85671,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-11-24T18:50",
+          "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência da Mensagem nº 513, de 2026.",
+          "id": 2659341,
+          "numero": 4527,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659341"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 411,
+          "dataApresentacao": "2026-06-10T10:11",
+          "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024",
+          "id": 2631193,
+          "numero": 513,
+          "siglaTipo": "MSC",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631193"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": null,
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2659341-7",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85671",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2659341-7",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:55:00.595Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2659341-7"
+}

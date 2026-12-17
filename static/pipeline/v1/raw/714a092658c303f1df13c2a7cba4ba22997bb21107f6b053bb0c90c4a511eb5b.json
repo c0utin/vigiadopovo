@@ -1,0 +1,77 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-16T13:55:26",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2585360-46",
+      "idEvento": 83379,
+      "idOrgao": 5503,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-12-01T11:59",
+          "ementa": "Altera os arts. 1º, 5º e 7º da Lei nº 11.473, de 10 de maio de 2007, para incluir as Guardas ou Polícias Municipais entre as instituições com possibilidade de compor a Força Nacional de Segurança Pública.",
+          "id": 2660848,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660848"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-12-01T09:41",
+          "ementa": "Parecer do Relator, Dep. Evair Vieira de Melo (REPUBLIC-ES), pela aprovação, com substitutivo.",
+          "id": 2660845,
+          "numero": 2,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660845"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-10-27T10:49",
+          "ementa": "Parecer do Relator, Dep. Evair Vieira de Melo (REPUBLIC-ES), pela aprovação do PL 5877/25 e da Emenda 1/26 da Comissão de Relações Exteriores e de Defesa Nacional.",
+          "id": 2648972,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2648972"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 139,
+          "dataApresentacao": "2025-11-17T15:54",
+          "ementa": "Altera os arts. 1º, 5º e 7º da Lei nº 11.473, de 10 de maio de 2007, para incluir as Guardas ou Policias Municipais entre as instituições com possibilidade de compor a Força Nacional de Segurança Pública.",
+          "id": 2585360,
+          "numero": 5877,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360"
+        }
+      ],
+      "siglaOrgao": "CSPCCO",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-01T11:59:00",
+        "descricao": "Parecer do Relator, Dep. Evair Vieira de Melo (REPUBLIC-ES), pela aprovação, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660845"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2585360-46",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2585360-46",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:55:29.987Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2585360-46"
+}

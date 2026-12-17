@@ -1,0 +1,92 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:08:50",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Luiz Gastão (PSD/CE).",
+        "id": "2224115-98",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-98",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": null,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:07:49",
+        "descricao": "Mantido o texto.",
+        "id": "2224115-96",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-96",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-15T22:04:24",
+        "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.389, de 2019, adotada pelo relator da Comissão de Finanças e Tributação, ressalvado o destaque.",
+        "id": "2224115-93",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-93",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-11-17",
+        "dataHoraRegistro": "2026-11-17T16:29:26",
+        "descricao": "Realizar o encaminhamento do PL-5389/2019 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "id": "2224115-66",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-66",
+        "uriEvento": null,
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-11-17",
+        "dataHoraRegistro": "2026-11-17T16:29:25",
+        "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2604279-9",
+        "proposicaoObjeto": "REQ 1078/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2604279-9",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83363",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604279"
+      },
+      {
+        "aprovacao": 1,
+        "data": "2024-08-13",
+        "dataHoraRegistro": "2024-08-13T16:18:21",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2224115-51",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CASP",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-51",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/73875",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539388",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2224115/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:56:45.735Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2224115/votacoes"
+}

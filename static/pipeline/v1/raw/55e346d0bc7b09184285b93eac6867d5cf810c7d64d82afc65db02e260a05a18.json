@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-10-09T16:33",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+      "ementaDetalhada": null,
+      "id": 2647400,
+      "justificativa": null,
+      "keywords": "alteração; Lei Berenice Piana (2012); Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista; Saúde mental; prevenção; Depressão; Automutilação; Suicídio; Adolescência; Adulto; profissional; Pessoa com deficiência; Direitos do deficiente; Mercado de trabalho; Adaptação razoável; Comunicação; Apoio emocional; Inclusão sensorial; capacitação; campanha educativa",
+      "numero": 5538,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 1293,
+        "codTipoTramitacao": "1243",
+        "dataHora": "2026-12-15T11:00",
+        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+        "descricaoTramitacao": "Encaminhamento (Plenário)",
+        "despacho": "A matéria vai ao Senado Federal (PL 5.538-A/2026).",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 37,
+        "siglaOrgao": "PLEN",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220686",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183407",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:54:48.257Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647400"
+}

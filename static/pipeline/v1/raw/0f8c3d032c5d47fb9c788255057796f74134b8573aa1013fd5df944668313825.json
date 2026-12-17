@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-08",
+      "dataHoraRegistro": "2026-12-08T15:37:14",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2589379-18",
+      "idEvento": 85622,
+      "idOrgao": 2003,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-12-03T15:30",
+          "ementa": "Parecer do Relator, Dep. Rubens Pereira Júnior (PT-MA), pela constitucionalidade, juridicidade e técnica legislativa.",
+          "id": 2662036,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662036"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 554,
+          "dataApresentacao": "2025-11-27T20:14",
+          "ementa": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e o Governo da República Francesa, assinado em Brasília, em 28 de março de 2024.",
+          "id": 2589379,
+          "numero": 1029,
+          "siglaTipo": "PDL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589379"
+        }
+      ],
+      "siglaOrgao": "CCJC",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-03T16:44:26",
+        "descricao": "Parecer do Relator, Dep. Rubens Pereira Júnior (PT-MA), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662036"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589379-18",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85622",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589379-18",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-17T15:55:27.887Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589379-18"
+}
