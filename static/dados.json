@@ -1,7 +1,177 @@
 {
-  "collectedAt": "2026-12-17T15:51:37.178Z",
+  "collectedAt": "2026-12-18T15:50:06.380Z",
   "coverage": "Câmara dos Deputados · amostra de proposições e votações",
   "propositions": [
+    {
+      "id": 2667468,
+      "label": "PL 6468/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui a Política Antirracista nas instituições de ensino superior, públicas e privadas, compreendendo universidades, institutos federais (IFs), centros federais de educação tecnológica (CEFETs) e faculdades, e estabelece diretrizes para a prevenção e o enfrentamento do racismo, a promoção da igualdade racial, o acolhimento das vítimas e a apuração de práticas discriminatórias no ambiente universitário.",
+      "presentedAt": "2026-12-18T11:44",
+      "status": {
+        "dataHora": "2026-12-18T11:44",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6468/2026 (Projeto de Lei), pelos Deputada Talíria Petrone (PSOL/RJ -Fdr PSOL-REDE) e Deputado Orlando Silva PCdoB     , que \"Institui a Política Antirracista nas instituições de ensino superior, públicas e privadas, compreendendo universidades, institutos federais (IFs), centros federais de educação tecnológica (CEFETs) e faculdades, e estabelece diretrizes para a prevenção e o enfrentamento do racismo, a promoção da igualdade racial, o acolhimento das vítimas e a apuração de práticas discriminatórias no ambiente universitário\"."
+      },
+      "authors": [
+        {
+          "name": "Orlando Silva",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Talíria Petrone",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667468",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667468",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219591",
+      "votes": [],
+      "sourceHash": "5b807c19322e3614a6d71545d44547c0ce8cbe4c6bf11b7b0f91d1a122eb8a7d",
+      "summary": null
+    },
+    {
+      "id": 2667467,
+      "label": "PL 6467/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui a Política Nacional de Previsibilidade Regulatória para os Combustíveis Renováveis do Ciclo Diesel, estabelece mecanismos de estabilidade regulatória para a ampliação gradual da participação de biodiesel, diesel verde e da parcela renovável do diesel coprocessado no óleo diesel comercializado no País e dá outras providências.",
+      "presentedAt": "2026-12-18T11:40",
+      "status": {
+        "dataHora": "2026-12-18T11:40",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6467/2026 (Projeto de Lei), pelos Deputados Arnaldo Jardim (CIDADANIA/SP) e Zé Vitor PL        , que \"Institui a Política Nacional de Previsibilidade Regulatória para os Combustíveis Renováveis do Ciclo Diesel, estabelece mecanismos de estabilidade regulatória para a ampliação gradual da participação de biodiesel, diesel verde e da parcela renovável do diesel coprocessado no óleo diesel comercializado no País e dá outras providências\"."
+      },
+      "authors": [
+        {
+          "name": "Arnaldo Jardim",
+          "type": "Deputado(a)"
+        },
+        {
+          "name": "Zé Vitor",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667467",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667467",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219585",
+      "votes": [],
+      "sourceHash": "d996db57ff37ccd7e9dd728ddc0217445cc5b3c21b8ad3c0bf364a18ff5e7b73",
+      "summary": null
+    },
+    {
+      "id": 2667448,
+      "label": "PL 6466/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Dia Nacional de Goiás e do Goiano e da Goiana",
+      "presentedAt": "2026-12-17T22:48",
+      "status": {
+        "dataHora": "2026-12-17T22:48",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6466/2026 (Projeto de Lei), pelo Deputado José Nelto (UNIÃO/GO), que \"Institui o Dia Nacional de Goiás e do Goiano e da Goiana\"."
+      },
+      "authors": [
+        {
+          "name": "José Nelto",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667448",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667448",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219532",
+      "votes": [],
+      "sourceHash": "c2c4e0a47fb12f4eecb455acf2d2ff388b898426c0791dd9f0bffadfaedc64ba",
+      "summary": null
+    },
+    {
+      "id": 2667447,
+      "label": "PL 6465/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Estabelece normas gerais sobre a estabilização de risco nas intervenções policiais, disciplina sua orientação por manuais operacionais institucionais, estabelece parâmetros para a fundada suspeita e para as ordens policiais de segurança, tipifica o embaraço material à intervenção policial e a desobediência a ordem policial de segurança e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, o Decreto-Lei nº 3.689, de 3 de outubro de 1941, e a Lei nº 13.675, de 11 de junho de 2018.",
+      "presentedAt": "2026-12-17T21:23",
+      "status": {
+        "dataHora": "2026-12-17T21:23",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6465/2026 (Projeto de Lei), pelo Deputado Coronel Meira (PL/PE), que \"Estabelece normas gerais sobre a estabilização de risco nas intervenções policiais, disciplina sua orientação por manuais operacionais institucionais, estabelece parâmetros para a fundada suspeita e para as ordens policiais de segurança, tipifica o embaraço material à intervenção policial e a desobediência a ordem policial de segurança e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, o Decreto-Lei nº 3.689, de 3 de outubro de 1941, e a Lei nº 13.675, de 11 de junho de 2018\"."
+      },
+      "authors": [
+        {
+          "name": "Coronel Meira",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667447",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667447",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219531",
+      "votes": [],
+      "sourceHash": "d6f4771d2bdd4c71ae93c647e51919c86b098e5caadb1b9ba1f6d43dfbf8be3f",
+      "summary": null
+    },
+    {
+      "id": 2667441,
+      "label": "PL 6464/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a conduta de direcionar feixe de laser contra aeronave tripulada, e dispõe sobre a comercialização de apontadores laser.",
+      "presentedAt": "2026-12-17T20:39",
+      "status": {
+        "dataHora": "2026-12-17T20:39",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6464/2026 (Projeto de Lei), pelo Deputado Cabo Gilberto Silva (PL/PB), que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a conduta de direcionar feixe de laser contra aeronave tripulada, e dispõe sobre a comercialização de apontadores laser\"."
+      },
+      "authors": [
+        {
+          "name": "Cabo Gilberto Silva",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667441",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667441",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219486",
+      "votes": [],
+      "sourceHash": "4f969e5838c92346826fa825f0222b9ed99553a09c19d3f4e53eddea12fbb4e6",
+      "summary": null
+    },
+    {
+      "id": 2667434,
+      "label": "PL 6463/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Institui o Marco Legal das Tecnologias Quânticas e da Inteligência Artificial Quântica, dispõe sobre a transição para a criptografia pós-quântica e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais).",
+      "presentedAt": "2026-12-17T19:52",
+      "status": {
+        "dataHora": "2026-12-17T19:52",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Apresentação do PL n. 6463/2026 (Projeto de Lei), pelo Deputado Rodrigo Valadares (PL/SE), que \"Institui o Marco Legal das Tecnologias Quânticas e da Inteligência Artificial Quântica, dispõe sobre a transição para a criptografia pós-quântica e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais)\"."
+      },
+      "authors": [
+        {
+          "name": "Rodrigo Valadares",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667434",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667434",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219455",
+      "votes": [],
+      "sourceHash": "a70c42966e9eb76c468dc46e264efd6c84468d8877bef42d1b045a6fe56e99bc",
+      "summary": null
+    },
     {
       "id": 2667211,
       "label": "PL 6387/2026",
@@ -48,7 +218,20 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:43",
+          "name": "Direito Penal e Processual Penal",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667185/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:44",
+          "name": "Direitos Humanos e Minorias",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667185/temas",
+          "relevance": 1
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667185",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667185",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218978",
@@ -75,7 +258,20 @@
           "type": "Deputado(a)"
         }
       ],
-      "labels": [],
+      "labels": [
+        {
+          "id": "camara:tema:58",
+          "name": "Trabalho e Emprego",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180/temas",
+          "relevance": 0
+        }
+      ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667180",
       "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180",
       "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218959",
@@ -934,6 +1130,18 @@
           "name": "Comunicações",
           "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665900/temas",
           "relevance": 0
+        },
+        {
+          "id": "camara:tema:41",
+          "name": "Cidades e Desenvolvimento Urbano",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665900/temas",
+          "relevance": 1
+        },
+        {
+          "id": "camara:tema:70",
+          "name": "Finanças Públicas e Orçamento",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665900/temas",
+          "relevance": 2
         }
       ],
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665900",
@@ -1469,7 +1677,7 @@
       "presentedAt": "2026-12-11T15:08",
       "status": {
         "dataHora": "2026-12-11T15:08",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6252/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar\"."
@@ -1549,7 +1757,7 @@
       "presentedAt": "2026-12-11T15:08",
       "status": {
         "dataHora": "2026-12-11T15:08",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6250/2026 (Projeto de Lei), pela Deputada Renata Abreu (PODE/SP), que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena no crime de apologia de crime ou criminoso praticado na internet, mediante contratação de anúncio ou impulsionamento\"."
@@ -1588,11 +1796,11 @@
       "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro.",
       "presentedAt": "2026-12-10T17:47",
       "status": {
-        "dataHora": "2026-12-10T17:47",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
-        "descricaoTramitacao": "Apresentação de Proposição",
+        "dataHora": "2026-12-18T12:01",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoTramitacao": "Apresentação de Requerimento",
         "siglaOrgao": "MESA",
-        "despacho": "Apresentação do PL n. 6248/2026 (Projeto de Lei), pelo Deputado Eros Biondini (PL/MG), que \"Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro\"."
+        "despacho": "Apresentação do REQ n. 4710/2026 (Requerimento de Apensação), pelo Deputado Eros Biondini (PL/MG), que \"Requer a tramitação conjunta do Projeto de Lei nº 6.248, de 2026, ao Projeto de Lei nº 4.281, de 2023, nos termos do art. 142 do Regimento Interno da Câmara dos Deputados\"."
       },
       "authors": [
         {
@@ -1629,7 +1837,7 @@
       "presentedAt": "2026-12-10T17:14",
       "status": {
         "dataHora": "2026-12-10T17:14",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6246/2026 (Projeto de Lei), pela Deputada Laura Carneiro (PSD/RJ), que \"Institui o Programa Nacional de Conversão de Pastagens Degradadas em Sistemas de Produção Agropecuários e Florestais Sustentáveis (PNCPD)\"."
@@ -1767,7 +1975,7 @@
       "presentedAt": "2026-12-10T14:18",
       "status": {
         "dataHora": "2026-12-10T14:18",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6242/2026 (Projeto de Lei), pelo Deputado Lucio Mosquini (PL/RO), que \"Altera a Lei nº 11.952, de 25 de junho de 2009, Lei nº 4.947, de 6 de abril de 1966, e a Lei 9.393, de 19 de dezembro de 1996 para admitir a regularização fundiária de ocupante que seja proprietário de imóvel rural recebido por doação de ascendente ou por herança\"."
@@ -2091,7 +2299,7 @@
       "presentedAt": "2026-12-08T17:30",
       "status": {
         "dataHora": "2026-12-08T17:30",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6196/2026 (Projeto de Lei), pelo Deputado Saullo Vianna (MDB/AM), que \"Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar\"."
@@ -2342,11 +2550,11 @@
       "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
       "presentedAt": "2026-12-07T21:55",
       "status": {
-        "dataHora": "2026-12-15T00:00",
+        "dataHora": "2026-12-17T00:00",
         "descricaoSituacao": "Transformado em Norma Jurídica",
-        "descricaoTramitacao": "Transformação em Norma Jurídica",
+        "descricaoTramitacao": "Publicação de Documento",
         "siglaOrgao": "MESA",
-        "despacho": "Transformado na Lei Ordinária 15588/2026. DOU 16/12/2026 PÁG 03 COL 01.RETIFICAÇÃO: DOU 17/12/2026 PÁG 02 COL 02."
+        "despacho": "Recebido o Ofício nº 1045/2026-CC-PR que encaminha a Mensagem nº 974, de 2026."
       },
       "authors": [
         {
@@ -2567,7 +2775,7 @@
       "presentedAt": "2026-12-07T18:26",
       "status": {
         "dataHora": "2026-12-07T18:26",
-        "descricaoSituacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
         "descricaoTramitacao": "Apresentação de Proposição",
         "siglaOrgao": "MESA",
         "despacho": "Apresentação do PL n. 6154/2026 (Projeto de Lei), pelo Deputado Luiz Gastão (PSD/CE), que \"Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC\"."
@@ -7982,11 +8190,11 @@
       "ementa": "Dispõe sobre a incidência do Imposto de Renda Retido na Fonte sobre os rendimentos de títulos e valores mobiliários.",
       "presentedAt": "2026-11-13T18:29",
       "status": {
-        "dataHora": "2026-12-10T00:00",
+        "dataHora": "2026-12-17T14:20",
         "descricaoSituacao": "Aguardando Parecer",
-        "descricaoTramitacao": "Abertura de Prazo",
+        "descricaoTramitacao": "Encerramento de Prazo",
         "siglaOrgao": "CAPADR",
-        "despacho": "Prazo para Emendas ao Projeto (5 sessões a partir de 11/12/2026)"
+        "despacho": "Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 10/12/2026 a 17/12/2026). Não foram apresentadas emendas."
       },
       "authors": [
         {
@@ -10497,11 +10705,11 @@
       "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
       "presentedAt": "2026-10-09T16:33",
       "status": {
-        "dataHora": "2026-12-15T11:00",
-        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
-        "descricaoTramitacao": "Encaminhamento (Plenário)",
-        "siglaOrgao": "PLEN",
-        "despacho": "A matéria vai ao Senado Federal (PL 5.538-A/2026)."
+        "dataHora": "2026-12-18T00:00",
+        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+        "descricaoTramitacao": "Expedição de Documento",
+        "siglaOrgao": "MESA",
+        "despacho": "Remessa ao Senado Federal por meio do Of. nº 337/2026/SGM-P."
       },
       "authors": [
         {
@@ -10960,7 +11168,7 @@
         "descricaoSituacao": "Aguardando Deliberação",
         "descricaoTramitacao": "Publicação de Proposição",
         "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Parecer Proferido em Plenário  Publicado em avulso e no DCD de 17/12/2026, Letra A."
+        "despacho": "Encaminhada à publicação. Parecer Proferido em Plenário, Emendas de Plenário e Parecer às Emendas de Plenário Publicados em avulso e no DCD de 17/12/2026, Letra A."
       },
       "authors": [
         {
@@ -11136,6 +11344,66 @@
       "summary": null
     },
     {
+      "id": 2629875,
+      "label": "PL 2835/2026",
+      "type": "Projeto de Lei",
+      "ementa": "Declara o Museu do Flamengo como bem de interesse cultural e turístico do Brasil e o incluí na Rota do Turismo Nacional",
+      "presentedAt": "2026-06-02T18:10",
+      "status": {
+        "dataHora": "2026-12-18T10:54",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CCULT",
+        "despacho": "Recebimento pelo(a) CCULT."
+      },
+      "authors": [
+        {
+          "name": "Marcos Braz",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:35",
+          "name": "Arte, Cultura e Religião",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:39",
+          "name": "Esporte e Lazer",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:60",
+          "name": "Turismo",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:72",
+          "name": "Homenagens e Datas Comemorativas",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629875",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3141567",
+      "votes": [
+        {
+          "id": "2629875-20",
+          "date": "2026-12-17",
+          "description": "Aprovado o Parecer.",
+          "organ": "CTUR",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629875-20"
+        }
+      ],
+      "sourceHash": "11859fe7976872122eb25c41d440921f52538cb0ce5c738b6a90afede6354aff",
+      "summary": null
+    },
+    {
       "id": 2629310,
       "label": "PDL 557/2026",
       "type": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
@@ -11210,11 +11478,11 @@
       "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
       "presentedAt": "2026-05-28T18:32",
       "status": {
-        "dataHora": "2026-12-04T00:00",
-        "descricaoSituacao": "Aguardando Encaminhamento",
-        "descricaoTramitacao": "Publicação de Proposição",
-        "siglaOrgao": "CCP",
-        "despacho": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026."
+        "dataHora": "2026-12-18T11:28",
+        "descricaoSituacao": "Aguardando Sanção",
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "siglaOrgao": "MESA",
+        "despacho": "Remessa do Ofício nº   901/2026/PS-GSE ao Senado Federal, comunicando envio à sanção."
       },
       "authors": [
         {
@@ -12383,6 +12651,54 @@
         }
       ],
       "sourceHash": "984389f36e0b343bbd218c8b60747732f99849807ba9cbb3341b9ceed265c9e9",
+      "summary": null
+    },
+    {
+      "id": 2599424,
+      "label": "PL 6821/2025",
+      "type": "Projeto de Lei",
+      "ementa": "Institui a Política Nacional de Promoção do Turismo Religioso, determina a realização de campanhas anuais no Brasil e no exterior, estabelece a cooperação internacional e a realização de feiras especializadas, e dá outras providências.",
+      "presentedAt": "2025-12-22T20:23",
+      "status": {
+        "dataHora": "2026-12-18T12:18",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "siglaOrgao": "CFT",
+        "despacho": "Recebimento pelo(a) CFT."
+      },
+      "authors": [
+        {
+          "name": "Duda Ramos",
+          "type": "Deputado(a)"
+        }
+      ],
+      "labels": [
+        {
+          "id": "camara:tema:35",
+          "name": "Arte, Cultura e Religião",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424/temas",
+          "relevance": 0
+        },
+        {
+          "id": "camara:tema:60",
+          "name": "Turismo",
+          "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424/temas",
+          "relevance": 0
+        }
+      ],
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599424",
+      "apiUrl": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424",
+      "documentUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072337",
+      "votes": [
+        {
+          "id": "2599424-25",
+          "date": "2026-12-17",
+          "description": "Aprovado o Parecer.",
+          "organ": "CTUR",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2599424-25"
+        }
+      ],
+      "sourceHash": "a908fda8ef6c18a5226a6c8ea6cff2f7e6721ed4325c3610164c4642666bbc80",
       "summary": null
     },
     {
@@ -14506,11 +14822,11 @@
       "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
       "presentedAt": "2024-09-09T17:53",
       "status": {
-        "dataHora": "2026-12-16T12:00",
-        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
-        "descricaoTramitacao": "Desapensação",
+        "dataHora": "2026-12-17T00:00",
+        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+        "descricaoTramitacao": "Expedição de Documento",
         "siglaOrgao": "MESA",
-        "despacho": "Desapensação do Projeto de Lei nº 3.621, de 2024, apensado, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 3.485, de 2024, adotado pelo relator da Comissão de Trabalho. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)"
+        "despacho": "Remessa ao Senado Federal por meio do Of. nº 350/2026/SGM-P."
       },
       "authors": [
         {
@@ -15929,11 +16245,11 @@
       "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
       "presentedAt": "2023-05-05T09:26",
       "status": {
-        "dataHora": "2026-12-15T11:00",
-        "descricaoSituacao": "Aguardando Envio ao Senado Federal",
-        "descricaoTramitacao": "Encaminhamento (Plenário)",
-        "siglaOrgao": "PLEN",
-        "despacho": "A matéria vai ao Senado Federal (PL 2.374-C/2023)."
+        "dataHora": "2026-12-18T00:00",
+        "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+        "descricaoTramitacao": "Expedição de Documento",
+        "siglaOrgao": "MESA",
+        "despacho": "Remessa ao Senado Federal por meio do Of. nº 336/2026/SGM-P."
       },
       "authors": [
         {

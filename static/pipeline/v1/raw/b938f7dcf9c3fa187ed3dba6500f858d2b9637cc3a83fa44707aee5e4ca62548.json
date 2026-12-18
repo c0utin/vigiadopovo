@@ -1,0 +1,67 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-16T13:55:52",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2623375-25",
+      "idEvento": 83379,
+      "idOrgao": 5503,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-09-25T16:47",
+          "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), e o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre o ressarcimento, pelo monitorado, dos custos da monitoração eletrônica, e dá outras providências.",
+          "id": 2647146,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647146"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-09-25T15:16",
+          "ementa": "Parecer do Relator, Dep. Capitão Alden (PL-BA), pela aprovação do PL 2297/26 e do PL 3213/26, apensado, com substitutivo.",
+          "id": 2647145,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647145"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 139,
+          "dataApresentacao": "2026-05-11T14:11",
+          "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), e o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre o ressarcimento, pelo monitorado, dos custos da monitoração eletrônica, e dá outras providências.",
+          "id": 2623375,
+          "numero": 2297,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623375"
+        }
+      ],
+      "siglaOrgao": "CSPCCO",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-09-25T16:47:02",
+        "descricao": "Parecer do Relator, Dep. Capitão Alden (PL-BA), pela aprovação do PL 2297/26 e do PL 3213/26, apensado, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647145"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2623375-25",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2623375-25",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:53:51.155Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2623375-25"
+}

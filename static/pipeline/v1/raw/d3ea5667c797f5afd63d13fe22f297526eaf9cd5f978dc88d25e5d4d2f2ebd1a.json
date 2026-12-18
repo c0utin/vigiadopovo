@@ -1,0 +1,457 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-17T01:36:56",
+      "dataHoraUltimaAberturaVotacao": "2026-12-17T01:32:51",
+      "descUltimaAberturaVotacao": "Votação em turno único.",
+      "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.024, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania, ressalvados os destaques.",
+      "efeitosRegistrados": [],
+      "id": "2631311-50",
+      "idEvento": 85774,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-12-17T01:14",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2667087,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667087"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1001,
+          "dataApresentacao": "2026-12-17T01:13",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2667088,
+          "numero": 1,
+          "siglaTipo": "PRLE",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667088"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1054,
+          "dataApresentacao": "2026-12-16T20:21",
+          "ementa": "Votação Nominal do Destaque de Emenda - PL 3024/2026-Destaque de Emenda - PL 3024/2026",
+          "id": 2667006,
+          "numero": 16,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667006"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1011,
+          "dataApresentacao": "2026-12-16T20:21",
+          "ementa": "Destaque de Emenda - PL 3024/2026",
+          "id": 2667004,
+          "numero": 5,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667004"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1054,
+          "dataApresentacao": "2026-12-16T20:21",
+          "ementa": "Votação Nominal do Destaque de Emenda - PL 3024/2026-Destaque de Emenda - PL 3024/2026",
+          "id": 2667003,
+          "numero": 15,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667003"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1011,
+          "dataApresentacao": "2026-12-16T20:21",
+          "ementa": "Destaque de Emenda - PL 3024/2026",
+          "id": 2667002,
+          "numero": 4,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667002"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-16T20:20",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2667005,
+          "numero": 3,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667005"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T20:03",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666991,
+          "numero": 12,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666991"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T20:03",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666990,
+          "numero": 11,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666990"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T20:03",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666989,
+          "numero": 10,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666989"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T20:03",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666988,
+          "numero": 9,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666988"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1054,
+          "dataApresentacao": "2026-12-16T16:41",
+          "ementa": "Votação Nominal do Destaque de Emenda - PL 3024/2026-Destaque de Emenda - PL 3024/2026",
+          "id": 2666767,
+          "numero": 14,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666767"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1011,
+          "dataApresentacao": "2026-12-16T16:41",
+          "ementa": "Destaque de Emenda - PL 3024/2026",
+          "id": 2666766,
+          "numero": 3,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666766"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1054,
+          "dataApresentacao": "2026-12-16T16:41",
+          "ementa": "Votação Nominal do Destaque de Emenda - PL 3024/2026-Destaque de Emenda - PL 3024/2026",
+          "id": 2666764,
+          "numero": 13,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666764"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1011,
+          "dataApresentacao": "2026-12-16T16:41",
+          "ementa": "Destaque de Emenda - PL 3024/2026",
+          "id": 2666763,
+          "numero": 2,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666763"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T16:33",
+          "ementa": "Emenda Modificativa ao PL 3024-2026 - Tokenização imobiliária - Gratuidade dos emolumentos",
+          "id": 2666762,
+          "numero": 8,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666762"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T16:33",
+          "ementa": "Emenda Supressiva a ao PL 3024-2026 - Tokenização imobiliária - Emolumentos",
+          "id": 2666761,
+          "numero": 7,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666761"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T16:32",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666760,
+          "numero": 6,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666760"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T16:31",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666759,
+          "numero": 5,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666759"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T16:31",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666758,
+          "numero": 4,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666758"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T16:31",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666757,
+          "numero": 3,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666757"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T16:31",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666755,
+          "numero": 2,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666755"
+        },
+        {
+          "ano": 0,
+          "codTipo": 870,
+          "dataApresentacao": "2026-12-16T16:31",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2666754,
+          "numero": 1,
+          "siglaTipo": "EMP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666754"
+        },
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-16T12:00",
+          "ementa": "Parecer proferido em Plenário pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária da matéria em aumento ou diminuição da receita e da despesa pública, não cabendo pronunciamento quanto à adequação financeira ou orçamentária do Projeto de Lei 3.024 de 2026; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.024, de 2026; e, no mérito, pela aprovação na forma do Substitutivo adotado.",
+          "id": 2667086,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667086"
+        },
+        {
+          "ano": 0,
+          "codTipo": 442,
+          "dataApresentacao": "2026-12-16T12:00",
+          "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária de todas as Emendas de Plenário apresentadas; e, no mérito, pela rejeição de todas as Emendas de Plenário apresentadas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário apresentadas; e, no mérito, pela rejeição de todas as Emendas de Plenário apresentadas.",
+          "id": 2667090,
+          "numero": 1,
+          "siglaTipo": "PEP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667090"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-16T10:29",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3024/2026-Requerimento de Retirada de Matéria da Pauta - PL 3024/2026",
+          "id": 2666522,
+          "numero": 12,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666522"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-16T10:29",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3024/2026",
+          "id": 2666521,
+          "numero": 11,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666521"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1053,
+          "dataApresentacao": "2026-12-15T18:48",
+          "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3024/2026-Destaque para Votação em Separado - PL 3024/2026",
+          "id": 2665780,
+          "numero": 10,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665780"
+        },
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-15T18:48",
+          "ementa": "Destaque para Votação em Separado - PL 3024/2026",
+          "id": 2665779,
+          "numero": 1,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665779"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-15T18:19",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2665737,
+          "numero": 2,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665737"
+        },
+        {
+          "ano": 0,
+          "codTipo": 332,
+          "dataApresentacao": "2026-12-15T18:08",
+          "ementa": "Requerimento de Votação Nominal - PL 3024/2026",
+          "id": 2665724,
+          "numero": 9,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665724"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-15T18:08",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3024/2026-Requerimento de Retirada de Matéria da Pauta - PL 3024/2026",
+          "id": 2665723,
+          "numero": 8,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665723"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1043,
+          "dataApresentacao": "2026-12-15T18:08",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 3024/2026-Requerimento de Adiamento da Votação Matéria Urgente - PL 3024/2026",
+          "id": 2665722,
+          "numero": 7,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665722"
+        },
+        {
+          "ano": 0,
+          "codTipo": 467,
+          "dataApresentacao": "2026-12-15T18:08",
+          "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 3024/2026",
+          "id": 2665721,
+          "numero": 6,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665721"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1041,
+          "dataApresentacao": "2026-12-15T18:08",
+          "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 3024/2026-Requerimento de Adiamento da Discussão Matéria Urgente - PL 3024/2026",
+          "id": 2665719,
+          "numero": 5,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665719"
+        },
+        {
+          "ano": 0,
+          "codTipo": 892,
+          "dataApresentacao": "2026-12-15T18:08",
+          "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 3024/2026",
+          "id": 2665718,
+          "numero": 4,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665718"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-15T18:08",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3024/2026",
+          "id": 2665717,
+          "numero": 3,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665717"
+        },
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2026-12-15T17:19",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3024/2026",
+          "id": 2665679,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665679"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1051,
+          "dataApresentacao": "2026-12-15T17:19",
+          "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3024/2026-Requerimento de Retirada de Matéria da Pauta - PL 3024/2026",
+          "id": 2665680,
+          "numero": 2,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665680"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-15T12:55",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2665456,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665456"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-11-11T17:25",
+          "ementa": "Requer regime de urgência para apreciação do Projeto de Lei nº 3.024 de 2026, que “altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.”",
+          "id": 2652980,
+          "numero": 4438,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652980"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 139,
+          "dataApresentacao": "2026-06-10T15:11",
+          "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+          "id": 2631311,
+          "numero": 3024,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-17T01:30:07",
+        "descricao": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela:\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária de todas as Emendas de Plenário apresentadas; e, no mérito, pela rejeição de todas as Emendas de Plenário apresentadas.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário apresentadas; e, no mérito, pela rejeição de todas as Emendas de Plenário apresentadas.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667090"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-50",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-50",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:11.299Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-50"
+}

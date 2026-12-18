@@ -1,0 +1,40 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-15",
+        "dataHoraRegistro": "2026-12-16T13:55:26",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2585360-46",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CSPCCO",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2585360-46",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-06-17",
+        "dataHoraRegistro": "2026-06-17T11:42:24",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2585360-27",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CREDN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2585360-27",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82522",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2018",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:54:14.902Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585360/votacoes"
+}

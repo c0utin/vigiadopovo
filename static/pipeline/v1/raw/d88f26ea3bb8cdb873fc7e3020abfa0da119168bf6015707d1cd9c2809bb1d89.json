@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-16T16:09",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética, para estabelecer diretrizes de prevenção, diagnóstico precoce e acompanhamento do diabetes gestacional no Sistema Único de Saúde.",
+      "ementaDetalhada": null,
+      "id": 2666734,
+      "justificativa": null,
+      "keywords": "alteração; Lei federal; Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética; Prevenção de doenças; Diagnóstico precoce; acompanhamento; Sistema Único de Saúde (SUS); Diabetes gestacional; Educação em saúde; Pré-natal; Gravidez; Atenção primária à saúde; Puerpério; Rede de Atenção à Saúde (RAS); Diabetes tipo 2",
+      "numero": 6344,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-16T16:09",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6344/2026 (Projeto de Lei), pela Deputada Ana Paula Lima (PT/SC -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética, para estabelecer diretrizes de prevenção, diagnóstico precoce e acompanhamento do diabetes gestacional no Sistema Único de Saúde\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218251",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:19.208Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666734"
+}

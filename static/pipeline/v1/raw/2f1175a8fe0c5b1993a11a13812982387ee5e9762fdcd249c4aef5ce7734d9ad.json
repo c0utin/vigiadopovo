@@ -1,0 +1,34 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTema": 35,
+        "relevancia": 0,
+        "tema": "Arte, Cultura e Religião"
+      },
+      {
+        "codTema": 39,
+        "relevancia": 0,
+        "tema": "Esporte e Lazer"
+      },
+      {
+        "codTema": 72,
+        "relevancia": 0,
+        "tema": "Homenagens e Datas Comemorativas"
+      },
+      {
+        "codTema": 60,
+        "relevancia": 0,
+        "tema": "Turismo"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/temas",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:56:11.497Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/temas"
+}

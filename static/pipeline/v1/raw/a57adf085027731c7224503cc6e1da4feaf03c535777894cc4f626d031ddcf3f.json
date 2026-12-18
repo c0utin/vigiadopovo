@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 40000,
+        "nome": "Senado Federal - Humberto Costa",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Órgão do Poder Legislativo",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/78"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665140/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:34.674Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665140/autores"
+}

@@ -1,0 +1,27 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-17",
+        "dataHoraRegistro": "2026-12-17T11:38:20",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2599424-25",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CTUR",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2599424-25",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85784",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:56:12.440Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424/votacoes"
+}

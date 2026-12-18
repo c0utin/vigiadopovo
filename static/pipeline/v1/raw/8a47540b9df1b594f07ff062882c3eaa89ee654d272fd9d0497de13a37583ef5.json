@@ -1,0 +1,53 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-16",
+        "dataHoraRegistro": "2026-12-16T15:27:54",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rafael Prudente (MDB/DF).",
+        "id": "2666639-19",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2666639-19",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-16",
+        "dataHoraRegistro": "2026-12-16T15:27:37",
+        "descricao": "Aprovado o Projeto de Lei nº 6.339, de 2026.",
+        "id": "2666639-17",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2666639-17",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-16",
+        "dataHoraRegistro": "2026-12-16T13:51:35",
+        "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+        "id": "2666641-6",
+        "proposicaoObjeto": "REQ 4697/2026",
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2666641-6",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666641"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:21.859Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666639/votacoes"
+}

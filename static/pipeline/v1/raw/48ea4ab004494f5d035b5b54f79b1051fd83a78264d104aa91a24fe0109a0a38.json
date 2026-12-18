@@ -1,0 +1,30 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Arnaldo Jardim",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391"
+      },
+      {
+        "codTipo": 10000,
+        "nome": "Zé Vitor",
+        "ordemAssinatura": 2,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204517"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667467/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:56:06.788Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667467/autores"
+}

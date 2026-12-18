@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Delegada Adriana Accorsi",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220565"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667185/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:12.987Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667185/autores"
+}

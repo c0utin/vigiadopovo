@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 10000,
+        "nome": "Marcos Braz",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "Deputado(a)",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/236375"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:56:10.996Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/autores"
+}

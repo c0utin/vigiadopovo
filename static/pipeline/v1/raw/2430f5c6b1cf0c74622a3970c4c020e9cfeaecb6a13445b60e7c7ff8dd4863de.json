@@ -1,0 +1,137 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-15T22:04:24",
+      "dataHoraUltimaAberturaVotacao": "2026-12-15T22:03:57",
+      "descUltimaAberturaVotacao": "Votação em turno único.",
+      "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.389, de 2019, adotada pelo relator da Comissão de Finanças e Tributação, ressalvado o destaque.",
+      "efeitosRegistrados": [],
+      "id": "2224115-93",
+      "idEvento": 85757,
+      "idOrgao": 180,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 846,
+          "dataApresentacao": "2026-12-15T11:57",
+          "ementa": "Destaque para Votação em Separado - PL 5389/2019",
+          "id": 2665412,
+          "numero": 1,
+          "siglaTipo": "DTQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665412"
+        },
+        {
+          "ano": 0,
+          "codTipo": 1053,
+          "dataApresentacao": "2026-12-15T11:57",
+          "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5389/2019-Destaque para Votação em Separado - PL 5389/2019",
+          "id": 2665413,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665413"
+        },
+        {
+          "ano": 0,
+          "codTipo": 192,
+          "dataApresentacao": "2026-12-15T11:00",
+          "ementa": "Parecer proferido em Plenário pelo Relator Dep. Luiz Gastão (PSD/CE) pela:\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei nº 5.389, de 2019, e do Substitutivo da Comissão de Administração e Serviço Público, na forma da Subemenda Substitutiva adotada.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.389, de 2019, do Substitutivo da Comissão de Administração e Serviço Público e da Subemenda Substitutiva adotada pelo relator da Comissão de Finanças e Tributação.",
+          "id": 2665914,
+          "numero": 1,
+          "siglaTipo": "PPP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665914"
+        },
+        {
+          "ano": 0,
+          "codTipo": 197,
+          "dataApresentacao": "2026-12-15T00:00",
+          "ementa": "Redação Final ao PL 5389/2019",
+          "id": 2666749,
+          "numero": 1,
+          "siglaTipo": "RDF",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666749"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-08T15:30",
+          "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+          "id": 2662964,
+          "numero": 3,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662964"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-07T10:22",
+          "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+          "id": 2662438,
+          "numero": 2,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662438"
+        },
+        {
+          "ano": 0,
+          "codTipo": 891,
+          "dataApresentacao": "2026-12-02T18:47",
+          "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+          "id": 2661645,
+          "numero": 1,
+          "siglaTipo": "PRLP",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661645"
+        },
+        {
+          "ano": 2026,
+          "codTipo": 392,
+          "dataApresentacao": "2026-02-24T17:59",
+          "ementa": "Requer regime de urgência para apreciação do Projeto de Lei nº 5.389, de 2019, que “Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+          "id": 2604279,
+          "numero": 1078,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604279"
+        },
+        {
+          "ano": 2022,
+          "codTipo": 313,
+          "dataApresentacao": "2022-05-18T10:38",
+          "ementa": "Requer a inclusão na co-autoria do PL nº 5389/2019, que altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+          "id": 2323647,
+          "numero": 787,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2323647"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2019,
+          "codTipo": 139,
+          "dataApresentacao": "2019-10-08T10:21",
+          "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+          "id": 2224115,
+          "numero": 5389,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2224115"
+        }
+      ],
+      "siglaOrgao": "PLEN",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-15T21:46:11",
+        "descricao": "Parecer proferido em Plenário pelo Relator Dep. Luiz Gastão (PSD/CE) pela:\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei nº 5.389, de 2019, e do Substitutivo da Comissão de Administração e Serviço Público, na forma da Subemenda Substitutiva adotada.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.389, de 2019, do Substitutivo da Comissão de Administração e Serviço Público e da Subemenda Substitutiva adotada pelo relator da Comissão de Finanças e Tributação.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665914"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-93",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-93",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:55:26.721Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-93"
+}

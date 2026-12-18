@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2025,
+      "codTipo": 139,
+      "dataApresentacao": "2025-12-22T20:23",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui a Política Nacional de Promoção do Turismo Religioso, determina a realização de campanhas anuais no Brasil e no exterior, estabelece a cooperação internacional e a realização de feiras especializadas, e dá outras providências.",
+      "ementaDetalhada": "",
+      "id": 2599424,
+      "justificativa": null,
+      "keywords": "Criação, política pública, promoção, Turismo religioso, campanha educativa, cooperação internacional, divulgação, Patrimônio religioso, diretrizes.",
+      "numero": 6821,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 907,
+        "codTipoTramitacao": "500",
+        "dataHora": "2026-12-18T12:18",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "despacho": "Recebimento pelo(a) CFT.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 28,
+        "siglaOrgao": "CFT",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/107970",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072337",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:56:11.683Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424"
+}

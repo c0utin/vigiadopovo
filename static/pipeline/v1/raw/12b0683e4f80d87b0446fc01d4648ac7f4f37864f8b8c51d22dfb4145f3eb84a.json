@@ -1,0 +1,22 @@
+{
+  "body": {
+    "dados": [
+      {
+        "codTipo": 2,
+        "nome": "Comissão de Turismo",
+        "ordemAssinatura": 1,
+        "proponente": 1,
+        "tipo": "COMISSÃO PERMANENTE",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667211/autores",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:11.932Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667211/autores"
+}

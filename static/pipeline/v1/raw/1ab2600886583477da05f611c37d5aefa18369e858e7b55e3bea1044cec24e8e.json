@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2025,
+      "codTipo": 139,
+      "dataApresentacao": "2025-11-11T14:09",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Dispõe sobre a concessão de porte de arma de fogo aos profissionais da área médica em exercício e dá outras providências.",
+      "ementaDetalhada": "",
+      "id": 2583713,
+      "justificativa": null,
+      "keywords": "Autorização para o porte de arma de fogo, médico, profissional de saúde, segurança, exercício profissional, defesa pessoal, proteção pessoal.",
+      "numero": 5783,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 910,
+        "codTipoTramitacao": "336",
+        "dataHora": "2026-12-15T14:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Aprovação do Parecer",
+        "despacho": "Aprovado o Parecer.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 26,
+        "siglaOrgao": "CSPCCO",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204387",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3044031",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:54:18.126Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583713"
+}

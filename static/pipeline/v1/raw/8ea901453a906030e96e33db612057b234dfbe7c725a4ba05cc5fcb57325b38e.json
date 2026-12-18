@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-17T11:23",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Reduz a zero a alíquota do Imposto Seletivo (IS) aplicável aos automóveis adquiridos por representantes comerciais autônomos para o exercício de sua atividade profissional.",
+      "ementaDetalhada": null,
+      "id": 2667180,
+      "justificativa": null,
+      "keywords": "redução; Alíquota; Alíquota zero; Imposto seletivo; Automóvel; Representante comercial autônomo; Benefício fiscal; Pessoa física; Conselho Regional de Representantes Comerciais (CORE); Atividade profissional; Eficiência energética; Programa Brasileiro de Etiquetagem Veicular (PBEV); reconhecimento; Secretaria Especial da Receita Federal do Brasil",
+      "numero": 6385,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-17T11:23",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6385/2026 (Projeto de Lei), pelo Deputado Cabo Gilberto Silva (PL/PB), que \"Reduz a zero a alíquota do Imposto Seletivo (IS) aplicável aos automóveis adquiridos por representantes comerciais autônomos para o exercício de sua atividade profissional\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218959",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:13.788Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667180"
+}

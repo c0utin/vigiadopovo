@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-10T17:47",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro.",
+      "ementaDetalhada": null,
+      "id": 2664406,
+      "justificativa": null,
+      "keywords": "criação; Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto; Data comemorativa; Outubro; proteção; Pré-natal; Nascituro; Direitos do nascituro; Gestante; Mulher; Maternidade; Vida humana; prevenção; Aborto; conscientização",
+      "numero": 6248,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": 1200,
+        "codTipoTramitacao": "194",
+        "dataHora": "2026-12-18T12:01",
+        "descricaoSituacao": "Aguardando Autorização do Despacho",
+        "descricaoTramitacao": "Apresentação de Requerimento",
+        "despacho": "Apresentação do REQ n. 4710/2026 (Requerimento de Apensação), pelo Deputado Eros Biondini (PL/MG), que \"Requer a tramitação conjunta do Projeto de Lei nº 6.248, de 2026, ao Projeto de Lei nº 4.281, de 2023, nos termos do art. 142 do Regimento Interno da Câmara dos Deputados\".",
+        "regime": ".",
+        "sequencia": 7,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219604"
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214372",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:42.005Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406"
+}

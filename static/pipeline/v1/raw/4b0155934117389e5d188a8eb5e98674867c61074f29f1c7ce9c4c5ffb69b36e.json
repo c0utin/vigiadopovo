@@ -1,0 +1,87 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2023-12-13",
+      "dataHoraRegistro": "2023-12-13T12:23:32",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2360367-23",
+      "idEvento": 71547,
+      "idOrgao": 2009,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 328,
+          "dataApresentacao": "2023-12-06T09:40",
+          "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2374/2023",
+          "id": 2409903,
+          "numero": 1,
+          "siglaTipo": "RPD",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409903"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2023-11-13T15:11",
+          "ementa": "Parecer do Relator, Dep. Prof. Reginaldo Veras (PV-DF), pela aprovação, com emendas.",
+          "id": 2403783,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2403783"
+        },
+        {
+          "ano": 0,
+          "codTipo": 257,
+          "dataApresentacao": "2023-11-13T15:11",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2403784,
+          "numero": 1,
+          "siglaTipo": "EMR",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2403784"
+        },
+        {
+          "ano": 0,
+          "codTipo": 257,
+          "dataApresentacao": "2023-11-13T15:11",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2403786,
+          "numero": 2,
+          "siglaTipo": "EMR",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2403786"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2023,
+          "codTipo": 139,
+          "dataApresentacao": "2023-05-05T09:26",
+          "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+          "id": 2360367,
+          "numero": 2374,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367"
+        }
+      ],
+      "siglaOrgao": "CE",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2023-11-14T12:41:18",
+        "descricao": "Parecer do Relator, Dep. Prof. Reginaldo Veras (PV-DF), pela aprovação, com emendas.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2403783"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-23",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/71547",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2009"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-23",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:55:06.675Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-23"
+}

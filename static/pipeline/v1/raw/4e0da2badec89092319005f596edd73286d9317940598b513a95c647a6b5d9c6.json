@@ -1,0 +1,130 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-17",
+        "dataHoraRegistro": "2026-12-17T11:39:15",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2629875-20",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CTUR",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629875-20",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85784",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-17",
+        "dataHoraRegistro": "2026-12-17T11:38:20",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2599424-25",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CTUR",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2599424-25",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85784",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-17",
+        "dataHoraRegistro": "2026-12-17T11:36:42",
+        "descricao": "Aprovado o Requerimento, com alteração.",
+        "id": "2664904-2",
+        "proposicaoObjeto": "REQ 36/2026 CTUR",
+        "siglaOrgao": "CTUR",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2664904-2",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85784",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066",
+        "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664904"
+      },
+      {
+        "aprovacao": 0,
+        "data": "2026-12-16",
+        "dataHoraRegistro": "2026-12-17T01:41:30",
+        "descricao": "Rejeitada a Emenda nº 1.",
+        "id": "2631311-58",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-58",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": null,
+        "data": "2026-12-16",
+        "dataHoraRegistro": "2026-12-17T01:39:27",
+        "descricao": "Mantido o texto.",
+        "id": "2631311-55",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-55",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 0,
+        "data": "2026-12-16",
+        "dataHoraRegistro": "2026-12-17T01:38:31",
+        "descricao": "Rejeitadas as Emendas de Plenário ao Substitutivo.",
+        "id": "2631311-53",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-53",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-16",
+        "dataHoraRegistro": "2026-12-17T01:36:56",
+        "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.024, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania, ressalvados os destaques.",
+        "id": "2631311-50",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-50",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 0,
+        "data": "2026-12-16",
+        "dataHoraRegistro": "2026-12-17T01:32:47",
+        "descricao": "Rejeitado o Requerimento.",
+        "id": "2631311-48",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631311-48",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-18&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-18&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=2&itens=8",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-18&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=8",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-18&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=260&itens=8",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:09.975Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-01&dataFim=2026-12-18&itens=8&ordem=DESC&ordenarPor=dataHoraRegistro"
+}

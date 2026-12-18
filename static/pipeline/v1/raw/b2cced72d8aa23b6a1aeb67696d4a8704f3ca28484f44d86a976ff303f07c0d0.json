@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-12-17T19:52",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Institui o Marco Legal das Tecnologias Quânticas e da Inteligência Artificial Quântica, dispõe sobre a transição para a criptografia pós-quântica e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais).",
+      "ementaDetalhada": null,
+      "id": 2667434,
+      "justificativa": null,
+      "keywords": null,
+      "numero": 6463,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Indefinida",
+        "codSituacao": null,
+        "codTipoTramitacao": "100",
+        "dataHora": "2026-12-17T19:52",
+        "descricaoSituacao": null,
+        "descricaoTramitacao": "Apresentação de Proposição",
+        "despacho": "Apresentação do PL n. 6463/2026 (Projeto de Lei), pelo Deputado Rodrigo Valadares (PL/SE), que \"Institui o Marco Legal das Tecnologias Quânticas e da Inteligência Artificial Quântica, dispõe sobre a transição para a criptografia pós-quântica e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais)\".",
+        "regime": ".",
+        "sequencia": 1,
+        "siglaOrgao": "MESA",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+        "uriUltimoRelator": null,
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667434",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667434/autores",
+      "uriOrgaoNumerador": null,
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219455",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667434",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:56:09.862Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667434"
+}

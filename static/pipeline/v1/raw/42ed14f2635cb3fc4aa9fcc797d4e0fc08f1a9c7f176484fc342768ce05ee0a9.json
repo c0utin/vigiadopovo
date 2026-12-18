@@ -1,0 +1,46 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-17",
+      "dataHoraRegistro": "2026-12-17T11:36:42",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Requerimento, com alteração.",
+      "efeitosRegistrados": [],
+      "id": "2664904-2",
+      "idEvento": 85784,
+      "idOrgao": 6066,
+      "objetosPossiveis": [
+        {
+          "ano": 2026,
+          "codTipo": 448,
+          "dataApresentacao": "2026-12-14T11:41",
+          "ementa": "Requer a apreciação, pela Comissão de Turismo, de anteprojeto de lei que aperfeiçoa a gestão dos recursos e das operações do Novo Fungetur.",
+          "id": 2664904,
+          "numero": 36,
+          "siglaTipo": "REQ",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664904"
+        }
+      ],
+      "proposicoesAfetadas": [],
+      "siglaOrgao": "CTUR",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": null,
+        "descricao": "Apresentação do REQ n. 36/2026 (Requerimento (Outros)), pela Deputada Daniela Reinehr (PL/SC), que \"Requer a apreciação, pela Comissão de Turismo, de anteprojeto de lei que aperfeiçoa a gestão dos recursos e das operações do Novo Fungetur\".",
+        "uriProposicaoCitada": null
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2664904-2",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85784",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2664904-2",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:10.537Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2664904-2"
+}

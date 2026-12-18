@@ -1,0 +1,86 @@
+{
+  "body": {
+    "dados": [
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-18T11:44",
+        "ementa": "Institui a Política Antirracista nas instituições de ensino superior, públicas e privadas, compreendendo universidades, institutos federais (IFs), centros federais de educação tecnológica (CEFETs) e faculdades, e estabelece diretrizes para a prevenção e o enfrentamento do racismo, a promoção da igualdade racial, o acolhimento das vítimas e a apuração de práticas discriminatórias no ambiente universitário.",
+        "id": 2667468,
+        "numero": 6468,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667468"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-18T11:40",
+        "ementa": "Institui a Política Nacional de Previsibilidade Regulatória para os Combustíveis Renováveis do Ciclo Diesel, estabelece mecanismos de estabilidade regulatória para a ampliação gradual da participação de biodiesel, diesel verde e da parcela renovável do diesel coprocessado no óleo diesel comercializado no País e dá outras providências.",
+        "id": 2667467,
+        "numero": 6467,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667467"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T22:48",
+        "ementa": "Institui o Dia Nacional de Goiás e do Goiano e da Goiana",
+        "id": 2667448,
+        "numero": 6466,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667448"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T21:23",
+        "ementa": "Estabelece normas gerais sobre a estabilização de risco nas intervenções policiais, disciplina sua orientação por manuais operacionais institucionais, estabelece parâmetros para a fundada suspeita e para as ordens policiais de segurança, tipifica o embaraço material à intervenção policial e a desobediência a ordem policial de segurança e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, o Decreto-Lei nº 3.689, de 3 de outubro de 1941, e a Lei nº 13.675, de 11 de junho de 2018.",
+        "id": 2667447,
+        "numero": 6465,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667447"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T20:39",
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a conduta de direcionar feixe de laser contra aeronave tripulada, e dispõe sobre a comercialização de apontadores laser.",
+        "id": 2667441,
+        "numero": 6464,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667441"
+      },
+      {
+        "ano": 2026,
+        "codTipo": 139,
+        "dataApresentacao": "2026-12-17T19:52",
+        "ementa": "Institui o Marco Legal das Tecnologias Quânticas e da Inteligência Artificial Quântica, dispõe sobre a transição para a criptografia pós-quântica e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais).",
+        "id": 2667434,
+        "numero": 6463,
+        "siglaTipo": "PL",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667434"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id",
+        "rel": "self"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=2&itens=6",
+        "rel": "next"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=1&itens=6",
+        "rel": "first"
+      },
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&ordem=DESC&ordenarPor=id&pagina=982&itens=6",
+        "rel": "last"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:08.736Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&ano=2026&itens=6&ordem=DESC&ordenarPor=id"
+}

@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-17",
+      "dataHoraRegistro": "2026-12-17T11:39:15",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2629875-20",
+      "idEvento": 85784,
+      "idOrgao": 6066,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-12-16T16:46",
+          "ementa": "Parecer do Relator, Dep. Ricardo Abrão (PSDB-RJ), pela aprovação.",
+          "id": 2666852,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666852"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2026,
+          "codTipo": 139,
+          "dataApresentacao": "2026-06-02T18:10",
+          "ementa": "Declara o Museu do Flamengo como bem de interesse cultural e turístico do Brasil e o incluí na Rota do Turismo Nacional",
+          "id": 2629875,
+          "numero": 2835,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875"
+        }
+      ],
+      "siglaOrgao": "CTUR",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-12-16T18:17:57",
+        "descricao": "Parecer do Relator, Dep. Ricardo Abrão (PSDB-RJ), pela aprovação.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666852"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629875-20",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85784",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629875-20",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:10.163Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629875-20"
+}

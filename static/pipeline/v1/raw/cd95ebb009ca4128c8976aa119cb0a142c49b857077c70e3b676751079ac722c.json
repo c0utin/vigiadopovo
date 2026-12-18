@@ -1,0 +1,53 @@
+{
+  "body": {
+    "dados": [
+      {
+        "aprovacao": 1,
+        "data": "2026-12-14",
+        "dataHoraRegistro": "2026-12-14T19:49:14",
+        "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+        "id": "2612008-27",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2612008-27",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-14",
+        "dataHoraRegistro": "2026-12-14T19:48:55",
+        "descricao": "Aprovado o Projeto de Decreto Legislativo nº 157, de 2026.",
+        "id": "2612008-25",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "PLEN",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2612008-25",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+        "uriProposicaoObjeto": null
+      },
+      {
+        "aprovacao": 1,
+        "data": "2026-12-08",
+        "dataHoraRegistro": "2026-12-08T15:37:14",
+        "descricao": "Aprovado o Parecer.",
+        "id": "2612008-17",
+        "proposicaoObjeto": null,
+        "siglaOrgao": "CCJC",
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2612008-17",
+        "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85622",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+        "uriProposicaoObjeto": null
+      }
+    ],
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612008/votacoes",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:54:01.010Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612008/votacoes"
+}

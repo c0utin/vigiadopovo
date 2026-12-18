@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2015,
+      "codTipo": 139,
+      "dataApresentacao": "2015-08-06T16:14",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Dispõe sobre agendamento de horário para o apenado ser atendido na rede pública ou privada de saúde.",
+      "ementaDetalhada": "Altera a lei nº 7.210, de 1984.",
+      "id": 1598853,
+      "justificativa": null,
+      "keywords": "Alteração, Lei de Execução Penal, atendimento médico, apenado, preso, internado, agendamento, horário, rede pública de saúde, rede privada de saúde.",
+      "numero": 2560,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 910,
+        "codTipoTramitacao": "336",
+        "dataHora": "2026-12-15T14:00",
+        "descricaoSituacao": "Aguardando Encaminhamento",
+        "descricaoTramitacao": "Aprovação do Parecer",
+        "despacho": "Aprovado o Parecer.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 53,
+        "siglaOrgao": "CSPCCO",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/73692",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2014",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1368062",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:55:54.799Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1598853"
+}

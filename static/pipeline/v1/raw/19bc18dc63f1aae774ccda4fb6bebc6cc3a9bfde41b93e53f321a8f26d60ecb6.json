@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-06-02T18:10",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Declara o Museu do Flamengo como bem de interesse cultural e turístico do Brasil e o incluí na Rota do Turismo Nacional",
+      "ementaDetalhada": "",
+      "id": 2629875,
+      "justificativa": null,
+      "keywords": "Declaração, Museu Flamengo, Patrimônio cultural, Patrimônio turístico, valorização, memória, esporte, turismo cultural, acervo histórico, Clube de Regatas do Flamengo.",
+      "numero": 2835,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 907,
+        "codTipoTramitacao": "500",
+        "dataHora": "2026-12-18T10:54",
+        "descricaoSituacao": "Aguardando Designação de Relator(a)",
+        "descricaoTramitacao": "Recebimento",
+        "despacho": "Recebimento pelo(a) CCULT.",
+        "regime": "Ordinário (Art. 151, III, RICD)",
+        "sequencia": 23,
+        "siglaOrgao": "CCULT",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/536996",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/221329",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3141567",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:56:10.779Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629875"
+}

@@ -1,0 +1,50 @@
+{
+  "body": {
+    "dados": {
+      "ano": 2026,
+      "codTipo": 139,
+      "dataApresentacao": "2026-06-10T15:11",
+      "descricaoTipo": "Projeto de Lei",
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "ementaDetalhada": null,
+      "id": 2631311,
+      "justificativa": null,
+      "keywords": "Alteração, Lei dos Registros Públicos (1973), regulamentação, representação, ambiente virtual, direitos, imóvel, anterioridade, registro, averbação, matrícula, registro de imóvel, Sistema de Registro Eletrônico de Imóveis (SREI), diretrizes.",
+      "numero": 3024,
+      "siglaTipo": "PL",
+      "statusProposicao": {
+        "ambito": "Regimental",
+        "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+        "codSituacao": 903,
+        "codTipoTramitacao": "604",
+        "dataHora": "2026-12-17T00:00",
+        "descricaoSituacao": "Aguardando Deliberação",
+        "descricaoTramitacao": "Publicação de Proposição",
+        "despacho": "Encaminhada à publicação. Parecer Proferido em Plenário, Emendas de Plenário e Parecer às Emendas de Plenário Publicados em avulso e no DCD de 17/12/2026, Letra A.",
+        "regime": "Urgência (Art. 155, RICD)",
+        "sequencia": 63,
+        "siglaOrgao": "CCP",
+        "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+        "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/141531",
+        "url": null
+      },
+      "texto": null,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311",
+      "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311/autores",
+      "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriPropAnterior": null,
+      "uriPropPosterior": null,
+      "uriPropPrincipal": null,
+      "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144391",
+      "urnFinal": null
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:53:43.039Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311"
+}

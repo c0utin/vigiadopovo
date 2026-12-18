@@ -1,0 +1,57 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-15",
+      "dataHoraRegistro": "2026-12-16T13:55:38",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2587814-24",
+      "idEvento": 83379,
+      "idOrgao": 5503,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-08-28T15:50",
+          "ementa": "Parecer do Relator, Dep. Sargento Fahur (PL-PR), pela aprovação.",
+          "id": 2644811,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2644811"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 139,
+          "dataApresentacao": "2025-11-25T20:46",
+          "ementa": "Dispõe sobre a concessão de porte de arma de fogo aos zootecnistas e dá outras providências.",
+          "id": 2587814,
+          "numero": 5975,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2587814"
+        }
+      ],
+      "siglaOrgao": "CSPCCO",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-08-28T16:08:30",
+        "descricao": "Parecer do Relator, Dep. Sargento Fahur (PL-PR), pela aprovação.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2644811"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2587814-24",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83379",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/5503"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2587814-24",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:54:14.008Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2587814-24"
+}

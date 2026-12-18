@@ -1,0 +1,67 @@
+{
+  "body": {
+    "dados": {
+      "aprovacao": 1,
+      "data": "2026-12-17",
+      "dataHoraRegistro": "2026-12-17T11:38:20",
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaAberturaVotacao": null,
+      "descricao": "Aprovado o Parecer.",
+      "efeitosRegistrados": [],
+      "id": "2599424-25",
+      "idEvento": 85784,
+      "idOrgao": 6066,
+      "objetosPossiveis": [
+        {
+          "ano": 0,
+          "codTipo": 255,
+          "dataApresentacao": "2026-11-25T12:11",
+          "ementa": "Institui a Política Nacional de Promoção do Turismo Religioso, determina a realização de campanhas anuais no Brasil e no exterior, estabelece a cooperação internacional e a realização de feiras especializadas, e dá outras providências.",
+          "id": 2659677,
+          "numero": 1,
+          "siglaTipo": "SBT",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659677"
+        },
+        {
+          "ano": 0,
+          "codTipo": 190,
+          "dataApresentacao": "2026-11-25T11:56",
+          "ementa": "Parecer da Relatora, Dep. Ana Paula Leão (PP-MG), pela aprovação, com substitutivo.",
+          "id": 2659673,
+          "numero": 1,
+          "siglaTipo": "PRL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659673"
+        }
+      ],
+      "proposicoesAfetadas": [
+        {
+          "ano": 2025,
+          "codTipo": 139,
+          "dataApresentacao": "2025-12-22T20:23",
+          "ementa": "Institui a Política Nacional de Promoção do Turismo Religioso, determina a realização de campanhas anuais no Brasil e no exterior, estabelece a cooperação internacional e a realização de feiras especializadas, e dá outras providências.",
+          "id": 2599424,
+          "numero": 6821,
+          "siglaTipo": "PL",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2599424"
+        }
+      ],
+      "siglaOrgao": "CTUR",
+      "ultimaApresentacaoProposicao": {
+        "dataHoraRegistro": "2026-11-25T12:11:31",
+        "descricao": "Parecer da Relatora, Dep. Ana Paula Leão (PP-MG), pela aprovação, com substitutivo.",
+        "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659673"
+      },
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2599424-25",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85784",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066"
+    },
+    "links": [
+      {
+        "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2599424-25",
+        "rel": "self"
+      }
+    ]
+  },
+  "collectedAt": "2026-12-18T15:50:10.350Z",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2599424-25"
+}
